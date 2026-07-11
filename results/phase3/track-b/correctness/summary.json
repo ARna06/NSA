@@ -1,0 +1,15 @@
+{
+  "fsa_exact_topk16_rows": 12,
+  "fsa_exact_topk16_status": "pass",
+  "gqa16_regression": "pass",
+  "max_relative_rmse": {
+    "dk": 0.003438021056354046,
+    "dq": 0.0031531653366982937,
+    "dv": 0.0026557440869510174,
+    "output": 0.0023156143724918365
+  },
+  "original_baseline_expected_failures": "1 passed, 4 xfailed",
+  "track_b_pytest": "4 passed",
+  "track_b_rows": 48,
+  "track_b_status": "pass"
+}

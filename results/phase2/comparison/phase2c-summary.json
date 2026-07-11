@@ -1,0 +1,38 @@
+{
+  "benchmark_status": {
+    "fla": {
+      "pass": 18,
+      "unsupported": 36
+    },
+    "flex": {
+      "pass": 54
+    },
+    "fsa": {
+      "pass": 45,
+      "unsupported": 9
+    }
+  },
+  "correctness_max_relative_rmse": {
+    "fla": 0.003420223481953144,
+    "flex": 0.0028017465956509113,
+    "fsa": 0.003770900657400489
+  },
+  "correctness_status": {
+    "fla": {
+      "pass": 36,
+      "unsupported_by_baseline": 72
+    },
+    "flex": {
+      "pass": 108
+    },
+    "fsa": {
+      "pass": 90,
+      "unsupported": 18
+    }
+  },
+  "rows": {
+    "correctness": 108,
+    "latency": 162,
+    "memory": 162
+  }
+}

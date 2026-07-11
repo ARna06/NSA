@@ -1,0 +1,2 @@
+name,status,forward_ms,backward_total_ms,dq_ms,dk_dv_ms,preprocessing_ms,peak_allocated_mib,peak_reserved_mib,error
+unsupported_gqa4_2k,unsupported_by_baseline,0.5817600190639496,,0.7808800041675568,,0.13630399852991104,53.8125,64.0,dK/dV tl.dot reduction requires GQA group size >= 16

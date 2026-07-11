@@ -1,0 +1,1320 @@
+[
+  {
+    "baseline": {
+      "evidence": "directly measured",
+      "gpu_span_ms": 458.102459,
+      "iterations": 5,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 62.471536,
+          "median_ms": 59.467765,
+          "min_ms": 58.328246,
+          "registers_per_thread": 255,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 27.519741,
+          "median_ms": 27.517597,
+          "min_ms": 27.513565,
+          "registers_per_thread": 242,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.386878,
+          "median_ms": 1.386654,
+          "min_ms": 1.386558,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_kernel_mask": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            64
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.387423,
+          "median_ms": 1.386814,
+          "min_ms": 1.38675,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "reduce_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 10,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.29651,
+          "median_ms": 0.6918875,
+          "min_ms": 0.088096,
+          "registers_per_thread": 54,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "vectorized_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.023743,
+          "median_ms": 0.02352,
+          "min_ms": 0.023392,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        }
+      },
+      "label": "baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 2.176,
+      "runtime_synchronizations": [],
+      "total_cpu_gap_us": 860.75,
+      "total_cpu_launch_us": 120.81800000000001,
+      "total_gpu_gap_us": 50.208000000000006
+    },
+    "evidence": "directly measured",
+    "pattern": "uniform",
+    "remediated": {
+      "evidence": "directly measured",
+      "gpu_span_ms": 236.442868,
+      "iterations": 5,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.001792,
+          "median_ms": 0.001696,
+          "min_ms": 0.001664,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002016,
+          "median_ms": 0.001888,
+          "min_ms": 0.001856,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.013472,
+          "median_ms": 0.01312,
+          "min_ms": 0.013088,
+          "registers_per_thread": 70,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block": [
+            384,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            449,
+            1,
+            1
+          ],
+          "instances": 40,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.038272,
+          "median_ms": 0.030576,
+          "min_ms": 0.027648,
+          "registers_per_thread": 80,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 12
+        },
+        "DeviceReduceKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            512,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002848,
+          "median_ms": 0.002848,
+          "min_ms": 0.002816,
+          "registers_per_thread": 30,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002336,
+          "median_ms": 0.002272,
+          "min_ms": 0.00208,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceScanInitKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.001728,
+          "median_ms": 0.001696,
+          "min_ms": 0.001664,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceScanKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002016,
+          "median_ms": 0.002016,
+          "min_ms": 0.001952,
+          "registers_per_thread": 48,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceSelectSweepKernel": {
+          "block": [
+            384,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            497,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.010976,
+          "median_ms": 0.009952,
+          "min_ms": 0.00992,
+          "registers_per_thread": 40,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 12
+        },
+        "elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 25,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.009472,
+          "median_ms": 0.002336,
+          "min_ms": 0.001632,
+          "registers_per_thread": 18,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "elementwise_kernel_with_index": {
+          "block": [
+            64,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002016,
+          "median_ms": 0.001792,
+          "min_ms": 0.001664,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 2
+        },
+        "fill_reverse_indices_kernel": {
+          "block": [
+            1024,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2018,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.010208,
+          "median_ms": 0.010176,
+          "min_ms": 0.010144,
+          "registers_per_thread": 26,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 32
+        },
+        "index_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.018272,
+          "median_ms": 0.01776,
+          "min_ms": 0.017696,
+          "registers_per_thread": 36,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "kernelHistogram1D": {
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16392,
+          "grid": [
+            90,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.203008,
+          "median_ms": 0.202112,
+          "min_ms": 0.198208,
+          "registers_per_thread": 40,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 16
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 16.281739,
+          "median_ms": 16.04382,
+          "min_ms": 15.803628,
+          "registers_per_thread": 255,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 27.517373,
+          "median_ms": 27.515037,
+          "min_ms": 27.511005,
+          "registers_per_thread": 242,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.386846,
+          "median_ms": 1.386622,
+          "min_ms": 1.386335,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "reduce_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 25,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.29571,
+          "median_ms": 0.012832,
+          "min_ms": 0.003552,
+          "registers_per_thread": 54,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block": [
+            256,
+            2,
+            1
+          ],
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00272,
+          "median_ms": 0.002688,
+          "min_ms": 0.002624,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 16
+        },
+        "unrolled_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 15,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.006464,
+          "median_ms": 0.00256,
+          "min_ms": 0.001984,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "vectorized_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "instances": 100,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.014048,
+          "median_ms": 0.007856,
+          "min_ms": 0.001632,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        }
+      },
+      "label": "remediated_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 32.352,
+      "runtime_synchronizations": [
+        {
+          "instances": 15,
+          "name": "cudaStreamSynchronize_v3020",
+          "total_ms": 214.47672
+        }
+      ],
+      "total_cpu_gap_us": 219025.32299999995,
+      "total_cpu_launch_us": 1024.520000000001,
+      "total_gpu_gap_us": 1050.6229999999998
+    }
+  },
+  {
+    "baseline": {
+      "evidence": "directly measured",
+      "gpu_span_ms": 829.299602,
+      "iterations": 5,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 134.499052,
+          "median_ms": 134.40843,
+          "min_ms": 133.320207,
+          "registers_per_thread": 255,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 27.498401,
+          "median_ms": 27.486434,
+          "min_ms": 27.480834,
+          "registers_per_thread": 242,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.38691,
+          "median_ms": 1.386655,
+          "min_ms": 1.386366,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_kernel_mask": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            64
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.386814,
+          "median_ms": 1.386782,
+          "min_ms": 1.38675,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "reduce_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 10,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.298783,
+          "median_ms": 0.6915994999999999,
+          "min_ms": 0.087072,
+          "registers_per_thread": 54,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "vectorized_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.02352,
+          "median_ms": 0.02352,
+          "min_ms": 0.023424,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        }
+      },
+      "label": "baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 2.24,
+      "runtime_synchronizations": [],
+      "total_cpu_gap_us": 917.1729999999999,
+      "total_cpu_launch_us": 115.705,
+      "total_gpu_gap_us": 56.64000000000002
+    },
+    "evidence": "directly measured",
+    "pattern": "sink",
+    "remediated": {
+      "evidence": "directly measured",
+      "gpu_span_ms": 414.349245,
+      "iterations": 5,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.001952,
+          "median_ms": 0.001856,
+          "min_ms": 0.001664,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.001888,
+          "median_ms": 0.001856,
+          "min_ms": 0.001824,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.011264,
+          "median_ms": 0.010848,
+          "min_ms": 0.010816,
+          "registers_per_thread": 70,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block": [
+            384,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            449,
+            1,
+            1
+          ],
+          "instances": 40,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.038016,
+          "median_ms": 0.030432,
+          "min_ms": 0.027712,
+          "registers_per_thread": 80,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 12
+        },
+        "DeviceReduceKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            512,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00288,
+          "median_ms": 0.002848,
+          "min_ms": 0.002816,
+          "registers_per_thread": 30,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00208,
+          "median_ms": 0.002048,
+          "min_ms": 0.001888,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 8
+        },
+        "DeviceScanInitKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.001728,
+          "median_ms": 0.001728,
+          "min_ms": 0.001728,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceScanKernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002144,
+          "median_ms": 0.002112,
+          "min_ms": 0.002112,
+          "registers_per_thread": 48,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "DeviceSelectSweepKernel": {
+          "block": [
+            384,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            497,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.010944,
+          "median_ms": 0.009632,
+          "min_ms": 0.009215,
+          "registers_per_thread": 40,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 12
+        },
+        "elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 25,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00944,
+          "median_ms": 0.002688,
+          "min_ms": 0.0016,
+          "registers_per_thread": 18,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "elementwise_kernel_with_index": {
+          "block": [
+            64,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.002048,
+          "median_ms": 0.001776,
+          "min_ms": 0.001728,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 2
+        },
+        "fill_reverse_indices_kernel": {
+          "block": [
+            1024,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2018,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.010112,
+          "median_ms": 0.010048,
+          "min_ms": 0.010016,
+          "registers_per_thread": 26,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 32
+        },
+        "index_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.018272,
+          "median_ms": 0.01808,
+          "min_ms": 0.0176,
+          "registers_per_thread": 36,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "kernelHistogram1D": {
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16392,
+          "grid": [
+            90,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.210239,
+          "median_ms": 0.20064,
+          "min_ms": 0.197568,
+          "registers_per_thread": 40,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 16
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 51.776744,
+          "median_ms": 51.648007,
+          "min_ms": 51.480584,
+          "registers_per_thread": 255,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 27.49277,
+          "median_ms": 27.485314,
+          "min_ms": 27.477698,
+          "registers_per_thread": 242,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.386847,
+          "median_ms": 1.386687,
+          "min_ms": 1.386398,
+          "registers_per_thread": 16,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "reduce_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 25,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 1.298591,
+          "median_ms": 0.013152,
+          "min_ms": 0.003136,
+          "registers_per_thread": 54,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block": [
+            256,
+            2,
+            1
+          ],
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00304,
+          "median_ms": 0.003008,
+          "min_ms": 0.003008,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 16
+        },
+        "unrolled_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 15,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.00656,
+          "median_ms": 0.0024,
+          "min_ms": 0.001984,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        },
+        "vectorized_elementwise_kernel": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "instances": 100,
+          "launch_geometry_evidence": "directly measured",
+          "local_memory_per_thread": 0,
+          "max_ms": 0.014176,
+          "median_ms": 0.007776,
+          "min_ms": 0.001664,
+          "registers_per_thread": 32,
+          "resource_evidence": "statically derived",
+          "timing_evidence": "directly measured",
+          "warps_per_block": 4
+        }
+      },
+      "label": "remediated_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 32.576,
+      "runtime_synchronizations": [
+        {
+          "instances": 15,
+          "name": "cudaStreamSynchronize_v3020",
+          "total_ms": 357.002514
+        }
+      ],
+      "total_cpu_gap_us": 361541.838,
+      "total_cpu_launch_us": 909.7579999999999,
+      "total_gpu_gap_us": 1100.2230000000009
+    }
+  }
+]

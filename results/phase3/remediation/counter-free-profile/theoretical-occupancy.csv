@@ -1,0 +1,4 @@
+evidence,kernel,threads_per_block,warps_per_block,registers_per_thread,registers_per_block_allocated,dynamic_shared_bytes_per_block,block_limit_registers,block_limit_shared_memory,block_limit_threads,block_limit_warps,block_limit_blocks,theoretical_resident_blocks_per_sm,theoretical_resident_warps_per_sm,theoretical_occupancy_percent,warning
+modeled,dQ,128,4,242,31744,61440,2,3,16,16,32,2,8,12.5,Theoretical resource ceiling only; achieved occupancy is unmeasured
+modeled,baseline_dK_dV,128,4,255,32768,61440,2,3,16,16,32,2,8,12.5,Theoretical resource ceiling only; achieved occupancy is unmeasured
+modeled,remediated_A1_dK_dV,128,4,255,32768,86272,2,2,16,16,32,2,8,12.5,Theoretical resource ceiling only; achieved occupancy is unmeasured

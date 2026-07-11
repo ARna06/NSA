@@ -1,0 +1,17 @@
+xxxx.                                                                    [100%]
+=============================== warnings summary ===============================
+../../miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:365: 14 warnings
+  /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+../../miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:1488
+  /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+XFAIL phase1/test_expected_failures.py::test_dkv_gqa_below_16_is_unsupported[1] - baseline dK/dV tl.dot reduction requires GQA group size >= 16
+XFAIL phase1/test_expected_failures.py::test_dkv_gqa_below_16_is_unsupported[2] - baseline dK/dV tl.dot reduction requires GQA group size >= 16
+XFAIL phase1/test_expected_failures.py::test_dkv_gqa_below_16_is_unsupported[4] - baseline dK/dV tl.dot reduction requires GQA group size >= 16
+XFAIL phase1/test_expected_failures.py::test_dkv_gqa_below_16_is_unsupported[8] - baseline dK/dV tl.dot reduction requires GQA group size >= 16
+1 passed, 4 xfailed, 15 warnings in 5.01s

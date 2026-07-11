@@ -1,0 +1,126 @@
+{
+  "classification": "PASS WITH LIMITATIONS",
+  "hard_failures": [],
+  "limitations": [
+    "No Nsight Compute report exists: NCU failed with ERR_NVGPUCTRPERM because RmProfilingAdminOnly=1. Achieved occupancy, active/eligible/issued warps, DRAM and L2 metrics, tensor-core utilization, warp stalls, transaction efficiency, and runtime spill traffic remain unmeasured.",
+    "Phase 2C correctness covers the same implementation/GQA/dimension/pattern/count semantic classes over three seeds, but uses T=129, Hkv=1, and topk=4; performance uses Hkv=4, topk=16, and up to T=64K. Exact topk=16 competitor performance shapes were not separately oracle-gated.",
+    "FSA and Flex end-to-end values add independently measured preprocessing and backward medians rather than timing one integrated call. The charged work is documented and consistent, but the result is an approximation to an integrated latency distribution.",
+    "Flash Sparse Attention results apply to upstream commit 7ff144fd7ff485dc4220d439f31cc1708b64fef3 plus the recorded one-line lse_ptrs compatibility patch, not pristine upstream source.",
+    "The outer repository commit does not track the Phase 1/2 harness sources. Their current hashes are captured in verification-raw, but historical source provenance is weaker than a committed tree.",
+    "A fresh process starting directly with sink-heavy indices triggered a Triton autotuner illegal memory access. Verification sink timings succeeded only after an unrecorded identical-shape uniform compile/autotune before copying sink indices into the existing buffers.",
+    "The independent oracle was rerun on the Phase 1 exact-shape partial-block cases, not on full 8K/32K tensors; full-length reference evaluation was not attempted."
+  ],
+  "verified_claims": [
+    "The FLA nested worktree is clean at bd67af59b90afa34b25f61d2922e612d10dba3bd; no production Triton kernel differs from the baseline commit.",
+    "All required Phase 2 artifact categories are present, non-empty, readable, and parseable except the explicitly blocked NCU report category.",
+    "All three raw Nsight Systems reports are usable: each was independently re-exported to SQLite under verification-raw.",
+    "The independent Phase 1 PyTorch gather and masked-softmax oracle rerun passed all non-duplicate GQA16 O, dQ, dK, and dV thresholds over seeds 17, 41, and 97.",
+    "FP64 gradcheck and FP64/FP32 finite-difference checks pass.",
+    "GQA1/2/4/8 dK/dV remain explicitly unsupported, and duplicate dK/dV remains explicitly incorrect and outside the performance contract.",
+    "Fresh 8K/32K uniform and sink-heavy timings used three independent warmed processes, synchronized CUDA-event samples, and separate plus included preprocessing accounting.",
+    "Every comparable rerun median agrees with Phase 2 within 2.3%; the largest between-round coefficient of variation is 3.3%.",
+    "dQ and preprocessing scale approximately linearly, while dK/dV is the principal long-context deterioration and contributes 79.6% of the measured 32K-to-64K backward increase.",
+    "Nsight Systems directly attributes the long-duration growth to dK/dV and rules out material CPU launch or synchronization gaps.",
+    "Static selected-kernel resources are invariant between 8K and 64K; selected dK/dV uses 255 registers, 61440 bytes shared memory, and a small fixed ptxas spill allocation.",
+    "The selected 64K dK/dV PTX contains no atom instruction, so atomic contention is not the baseline mechanism.",
+    "Clock and telemetry data show no hardware, thermal, or software thermal slowdown correlation with the cliff.",
+    "Phase 2C uses a shared input/selection generator, exact causal masks, unique active IDs, explicit unsupported shapes, recorded source/environment state, and charged preprocessing/workspace.",
+    "The selected Phase 3 A1 prototype is singular, restricted, falsifiable, API-isolated, correctness-gated, baseline-gated, workspace-accounted, and has explicit success and rollback criteria."
+  ],
+  "unverified_claims": [
+    "Exact achieved occupancy and active/eligible/issued warp behavior.",
+    "DRAM bandwidth, L2 throughput and hit rate, cache-locality contribution, and memory transaction efficiency.",
+    "Tensor-core and SM utilization, instruction mix, and warp stall distribution.",
+    "Runtime spill traffic volume beyond static ptxas allocation.",
+    "Hardware-counter proof of CTA imbalance; selection concentration plus latency support it as an inference.",
+    "Exact topk=16 oracle correctness for FSA and Flex performance cases.",
+    "Duplicate semantics for competitors, which are intentionally excluded from every performance row."
+  ],
+  "contradicted_claims": [],
+  "rerun_results": {
+    "correctness": {
+      "seeds": [17, 41, 97],
+      "classification_counts": {
+        "supported_correct": 2,
+        "unsupported_by_baseline": 4,
+        "incorrect_duplicate": 2
+      },
+      "max_nonduplicate_relative_rmse": {
+        "O": 0.002344471402466297,
+        "dQ": 0.003103854600340128,
+        "dK": 0.0034048401284962893,
+        "dV": 0.0026731924153864384
+      },
+      "fp64_gradcheck": "pass",
+      "fp64_finite_difference": "pass",
+      "fp32_finite_difference": "pass"
+    },
+    "timings_ms": [
+      {
+        "T": 8192,
+        "pattern": "uniform",
+        "preprocessing": 0.723039984703064,
+        "dQ": 6.940959930419922,
+        "dK_dV": 11.931967735290527,
+        "total_backward": 19.94655990600586,
+        "max_stage_round_cv_percent": 3.2727416775765454
+      },
+      {
+        "T": 8192,
+        "pattern": "sink-heavy",
+        "preprocessing": 0.7225279808044434,
+        "dQ": 6.9655680656433105,
+        "dK_dV": 26.60380744934082,
+        "total_backward": 34.27337646484375,
+        "max_stage_round_cv_percent": 0.6563910069323508
+      },
+      {
+        "T": 32768,
+        "pattern": "uniform",
+        "preprocessing": 2.8208959102630615,
+        "dQ": 28.94220733642578,
+        "dK_dV": 62.75532913208008,
+        "total_backward": 93.1157455444336,
+        "max_stage_round_cv_percent": 1.3621255370986167
+      },
+      {
+        "T": 32768,
+        "pattern": "sink-heavy",
+        "preprocessing": 2.8211519718170166,
+        "dQ": 28.74627113342285,
+        "dK_dV": 133.95785522460938,
+        "total_backward": 164.9051513671875,
+        "max_stage_round_cv_percent": 0.4516281019291034
+      }
+    ],
+    "protocol": {
+      "device": "CUDA_VISIBLE_DEVICES=0",
+      "independent_rounds": 3,
+      "samples_per_stage_per_round": 7,
+      "warmups_per_stage": 3,
+      "warmup_excluded": true,
+      "synchronized": true,
+      "preprocessing": "reported separately and included in total backward"
+    },
+    "scaling_32k_to_64k": {
+      "preprocessing_ratio": 2.0052502482145425,
+      "dQ_ratio": 2.0683357821814825,
+      "dK_dV_ratio": 3.254902216935074,
+      "total_backward_ratio": 2.945325910833748,
+      "dK_dV_fraction_of_total_increase_percent": 79.61217629513827
+    }
+  },
+  "phase3_readiness": {
+    "ready": true,
+    "status": "ready for explicit approval with limitations retained",
+    "conditions": [
+      "Keep the initial contract restricted to unique BF16 GQA16 paper-shape inputs at T=32K/64K with T=16K as the adjacent control.",
+      "Run the complete Phase 1 correctness and expected-failure gates before accepting performance.",
+      "Include reverse-map preprocessing and workspace in every success measurement.",
+      "Compare against unchanged FLA at 91.184 ms for 32K and 271.891 ms for 64K, requiring at least 10% end-to-end improvement.",
+      "Do not claim hardware-counter mechanisms until NCU permission is available.",
+      "Retain the original public dispatch and rollback path byte-for-byte."
+    ]
+  },
+  "approved_phase3_track": "Track A / A1: deterministic compact reverse-query map with unchanged KV-block-owned dK/dV math and no splitting"
+}

@@ -1,0 +1,8 @@
+CUDA_VISIBLE_DEVICES=<unset>
+NVIDIA H100 NVL, 570.124.06, 33, P0, 345 MHz, 2619 MHz, 0 %, 14 MiB
+research
+3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]
+2.11.0+cu128 12.8 3.6.0
+fsa
+3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]
+2.8.0+cu128 12.8 3.4.0

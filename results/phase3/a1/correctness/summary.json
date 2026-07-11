@@ -1,0 +1,19 @@
+{
+  "a1_matrix_rows": 36,
+  "a1_matrix_status": "pass",
+  "duplicates": "outside A1; original expected behavior preserved",
+  "gate1_pytest": "14 passed",
+  "max_relative_rmse": {
+    "dk": 0.003348792903125286,
+    "dq": 0.002891571493819356,
+    "dv": 0.0026730939280241728,
+    "output": 0.002345945220440626
+  },
+  "phase1_expected_failures": "1 passed, 4 xfailed",
+  "phase1_regression_cases": 8,
+  "seeds": [
+    17,
+    41,
+    97
+  ]
+}

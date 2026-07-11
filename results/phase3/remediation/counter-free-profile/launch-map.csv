@@ -1,0 +1,21 @@
+evidence,length,path,stage,kernel,grid_x,grid_y,grid_z,total_ctas,threads_per_cta,warps_per_cta,total_launched_warps,num_stages,registers_per_thread_from_nsys_launch_metadata,dynamic_shared_bytes,B,Hkv,Hq,GQA,Dqk,Dv,block_size,topk,BK,BV
+statically derived,8192,both,delta,parallel_nsa_bwd_kernel_preprocess,524288,1,1,524288,128,4,2097152,3,16,16,1,4,64,16,192,128,64,16,256,128
+statically derived,8192,both,dQ,parallel_nsa_bwd_kernel_dq,8192,1,4,32768,128,4,131072,3,242,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,8192,baseline,reverse_mask,parallel_nsa_kernel_mask,8192,1,64,524288,128,4,2097152,,16,0,1,4,64,16,192,128,64,16,256,128
+statically derived,8192,baseline,dK_dV,parallel_nsa_bwd_kernel_dkv,1,128,4,512,128,4,2048,3,255,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,8192,remediated,dK_dV,parallel_nsa_bwd_kernel_dkv_a1,1,128,4,512,128,4,2048,3,255,86272,1,4,64,16,192,128,64,16,256,128
+statically derived,16384,both,delta,parallel_nsa_bwd_kernel_preprocess,1048576,1,1,1048576,128,4,4194304,3,16,16,1,4,64,16,192,128,64,16,256,128
+statically derived,16384,both,dQ,parallel_nsa_bwd_kernel_dq,16384,1,4,65536,128,4,262144,3,242,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,16384,baseline,reverse_mask,parallel_nsa_kernel_mask,16384,1,64,1048576,128,4,4194304,,16,0,1,4,64,16,192,128,64,16,256,128
+statically derived,16384,baseline,dK_dV,parallel_nsa_bwd_kernel_dkv,1,256,4,1024,128,4,4096,3,255,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,16384,remediated,dK_dV,parallel_nsa_bwd_kernel_dkv_a1,1,256,4,1024,128,4,4096,3,255,86272,1,4,64,16,192,128,64,16,256,128
+statically derived,32768,both,delta,parallel_nsa_bwd_kernel_preprocess,2097152,1,1,2097152,128,4,8388608,3,16,16,1,4,64,16,192,128,64,16,256,128
+statically derived,32768,both,dQ,parallel_nsa_bwd_kernel_dq,32768,1,4,131072,128,4,524288,3,242,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,32768,baseline,reverse_mask,parallel_nsa_kernel_mask,32768,1,64,2097152,128,4,8388608,,16,0,1,4,64,16,192,128,64,16,256,128
+statically derived,32768,baseline,dK_dV,parallel_nsa_bwd_kernel_dkv,1,512,4,2048,128,4,8192,3,255,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,32768,remediated,dK_dV,parallel_nsa_bwd_kernel_dkv_a1,1,512,4,2048,128,4,8192,3,255,86272,1,4,64,16,192,128,64,16,256,128
+statically derived,65536,both,delta,parallel_nsa_bwd_kernel_preprocess,4194304,1,1,4194304,128,4,16777216,3,16,16,1,4,64,16,192,128,64,16,256,128
+statically derived,65536,both,dQ,parallel_nsa_bwd_kernel_dq,65536,1,4,262144,128,4,1048576,3,242,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,65536,baseline,reverse_mask,parallel_nsa_kernel_mask,65536,1,64,4194304,128,4,16777216,,16,0,1,4,64,16,192,128,64,16,256,128
+statically derived,65536,baseline,dK_dV,parallel_nsa_bwd_kernel_dkv,1,1024,4,4096,128,4,16384,3,255,61440,1,4,64,16,192,128,64,16,256,128
+statically derived,65536,remediated,dK_dV,parallel_nsa_bwd_kernel_dkv_a1,1,1024,4,4096,128,4,16384,3,255,86272,1,4,64,16,192,128,64,16,256,128

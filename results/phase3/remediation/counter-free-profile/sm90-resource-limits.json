@@ -1,0 +1,13 @@
+{
+  "evidence": "statically derived",
+  "limits": {
+    "max_blocks_per_sm": 32,
+    "max_threads_per_sm": 2048,
+    "max_warps_per_sm": 64,
+    "registers_32bit_per_sm": 65536,
+    "shared_bytes_per_sm": 233472,
+    "warp_size": 32
+  },
+  "occupancy_warning": "These limits do not measure achieved occupancy",
+  "source": "NVIDIA CUDA C Programming Guide compute-capability table"
+}

@@ -1,0 +1,296 @@
+{
+  "evidence": "statically derived",
+  "kernels": {
+    "parallel_nsa_bwd_kernel_dkv": {
+      "artifacts": {
+        "ptx": "compiler/triton-dump/C3K4PSXIYAF2ZUC7HL555RRPSKWTZ2JVDRBXOKTY4ODDZHUVQGJA/parallel_nsa_bwd_kernel_dkv.ptx",
+        "sass": "compiler/triton-dump/C3K4PSXIYAF2ZUC7HL555RRPSKWTZ2JVDRBXOKTY4ODDZHUVQGJA/parallel_nsa_bwd_kernel_dkv.sass",
+        "ttgir": "compiler/triton-dump/C3K4PSXIYAF2ZUC7HL555RRPSKWTZ2JVDRBXOKTY4ODDZHUVQGJA/parallel_nsa_bwd_kernel_dkv.ttgir",
+        "ttir": "compiler/triton-dump/C3K4PSXIYAF2ZUC7HL555RRPSKWTZ2JVDRBXOKTY4ODDZHUVQGJA/parallel_nsa_bwd_kernel_dkv.ttir"
+      },
+      "evidence": "statically derived",
+      "metadata": {
+        "allowed_dot_input_precisions": [
+          "tf32",
+          "tf32x3",
+          "ieee",
+          "bf16x3",
+          "bf16x6"
+        ],
+        "arch": "sm90",
+        "backend_name": "cuda",
+        "debug": false,
+        "default_dot_input_precision": "tf32",
+        "deprecated_fp8_dot_operand_dtypes": [
+          "fp8e4b15"
+        ],
+        "enable_fp_fusion": true,
+        "enable_reflect_ftz": true,
+        "extern_libs": [
+          [
+            "libdevice",
+            "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/backends/nvidia/lib/libdevice.10.bc"
+          ]
+        ],
+        "global_scratch_align": 1,
+        "global_scratch_size": 0,
+        "hash": "fe9acaf5f6223902887c11d3ff0da300d838d274ce06e84a02951394db0f7062",
+        "instrumentation_mode": "",
+        "ir_override": null,
+        "launch_cooperative_grid": false,
+        "launch_pdl": false,
+        "max_num_imprecise_acc_default": 1073741824,
+        "maxnreg": null,
+        "name": "parallel_nsa_bwd_kernel_dkv",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "profile_scratch_align": 1,
+        "profile_scratch_size": 0,
+        "ptx_options": null,
+        "ptx_version": null,
+        "sanitize_overflow": true,
+        "shared": 61440,
+        "supported_fp8_dtypes": [
+          "fp8e4b15",
+          "fp8e4nv",
+          "fp8e5"
+        ],
+        "target": {
+          "arch": 90,
+          "backend": "cuda",
+          "warp_size": 32
+        },
+        "tensordesc_meta": [],
+        "tmem_size": 0,
+        "triton_version": "3.6.0",
+        "warp_size": 32
+      },
+      "metadata_file": "compiler/triton-cache/72NMV5PWEI4QFCD4CHJ76DNDADMDRUTUZYDOQSQCSUJZJWYPOBRA/parallel_nsa_bwd_kernel_dkv.json",
+      "ptx_static_instruction_sites": {
+        "atomic": 0,
+        "ld_global": 35,
+        "ld_local": 0,
+        "ld_shared": 0,
+        "mma_sync": 0,
+        "st_global": 24,
+        "st_local": 0,
+        "st_shared": 54,
+        "wgmma": 38
+      },
+      "ptxas_selected_variant": {
+        "evidence": "statically derived",
+        "registers_per_thread": 255,
+        "source": "compiler/ptxas-compile.log",
+        "spill_load_bytes": 164,
+        "spill_store_bytes": 172,
+        "stack_bytes": 168
+      },
+      "sass_static_instruction_sites": {
+        "atom": 0,
+        "hgmma": 26,
+        "hmma": 0,
+        "ldg": 35,
+        "ldl": 41,
+        "stg": 24,
+        "stl": 43,
+        "wgmma": 0
+      }
+    },
+    "parallel_nsa_bwd_kernel_dkv_a1": {
+      "artifacts": {
+        "ptx": "compiler/triton-dump/5BV7N35J3GXMBQCN3W2RQIJ7T4C7ATDEGSLJN4GHBN75JJL2INNQ/parallel_nsa_bwd_kernel_dkv_a1.ptx",
+        "sass": "compiler/triton-dump/5BV7N35J3GXMBQCN3W2RQIJ7T4C7ATDEGSLJN4GHBN75JJL2INNQ/parallel_nsa_bwd_kernel_dkv_a1.sass",
+        "ttgir": "compiler/triton-dump/5BV7N35J3GXMBQCN3W2RQIJ7T4C7ATDEGSLJN4GHBN75JJL2INNQ/parallel_nsa_bwd_kernel_dkv_a1.ttgir",
+        "ttir": "compiler/triton-dump/5BV7N35J3GXMBQCN3W2RQIJ7T4C7ATDEGSLJN4GHBN75JJL2INNQ/parallel_nsa_bwd_kernel_dkv_a1.ttir"
+      },
+      "evidence": "statically derived",
+      "metadata": {
+        "allowed_dot_input_precisions": [
+          "tf32",
+          "tf32x3",
+          "ieee",
+          "bf16x3",
+          "bf16x6"
+        ],
+        "arch": "sm90",
+        "backend_name": "cuda",
+        "debug": false,
+        "default_dot_input_precision": "tf32",
+        "deprecated_fp8_dot_operand_dtypes": [
+          "fp8e4b15"
+        ],
+        "enable_fp_fusion": true,
+        "enable_reflect_ftz": true,
+        "extern_libs": [
+          [
+            "libdevice",
+            "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/backends/nvidia/lib/libdevice.10.bc"
+          ]
+        ],
+        "global_scratch_align": 1,
+        "global_scratch_size": 0,
+        "hash": "f135ca8f11e2f440849c5c5e516a0a963a8b45412d82b3ba5937c1f8ee34fd09",
+        "instrumentation_mode": "",
+        "ir_override": null,
+        "launch_cooperative_grid": false,
+        "launch_pdl": false,
+        "max_num_imprecise_acc_default": 1073741824,
+        "maxnreg": null,
+        "name": "parallel_nsa_bwd_kernel_dkv_a1",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "profile_scratch_align": 1,
+        "profile_scratch_size": 0,
+        "ptx_options": null,
+        "ptx_version": null,
+        "sanitize_overflow": true,
+        "shared": 86272,
+        "supported_fp8_dtypes": [
+          "fp8e4b15",
+          "fp8e4nv",
+          "fp8e5"
+        ],
+        "target": {
+          "arch": 90,
+          "backend": "cuda",
+          "warp_size": 32
+        },
+        "tensordesc_meta": [],
+        "tmem_size": 0,
+        "triton_version": "3.6.0",
+        "warp_size": 32
+      },
+      "metadata_file": "compiler/triton-cache/6E24VDYR4L2EBBE4LRPFC2QKSY5IWRKBFWBLHOSZG7A7R3RU7UEQ/parallel_nsa_bwd_kernel_dkv_a1.json",
+      "ptx_static_instruction_sites": {
+        "atomic": 0,
+        "ld_global": 29,
+        "ld_local": 0,
+        "ld_shared": 8,
+        "mma_sync": 0,
+        "st_global": 24,
+        "st_local": 0,
+        "st_shared": 52,
+        "wgmma": 38
+      },
+      "ptxas_selected_variant": {
+        "evidence": "statically derived",
+        "registers_per_thread": 255,
+        "source": "compiler/ptxas-compile.log",
+        "spill_load_bytes": 184,
+        "spill_store_bytes": 184,
+        "stack_bytes": 184
+      },
+      "sass_static_instruction_sites": {
+        "atom": 0,
+        "hgmma": 26,
+        "hmma": 0,
+        "ldg": 71,
+        "ldl": 46,
+        "stg": 24,
+        "stl": 46,
+        "wgmma": 0
+      }
+    },
+    "parallel_nsa_bwd_kernel_dq": {
+      "artifacts": {
+        "ptx": "compiler/triton-dump/XX3LXJEC2AKJF3NSPNHNPSSJRB7UPAK4I6WIHVGVPB4WQJX3E3RA/parallel_nsa_bwd_kernel_dq.ptx",
+        "sass": "compiler/triton-dump/XX3LXJEC2AKJF3NSPNHNPSSJRB7UPAK4I6WIHVGVPB4WQJX3E3RA/parallel_nsa_bwd_kernel_dq.sass",
+        "ttgir": "compiler/triton-dump/XX3LXJEC2AKJF3NSPNHNPSSJRB7UPAK4I6WIHVGVPB4WQJX3E3RA/parallel_nsa_bwd_kernel_dq.ttgir",
+        "ttir": "compiler/triton-dump/XX3LXJEC2AKJF3NSPNHNPSSJRB7UPAK4I6WIHVGVPB4WQJX3E3RA/parallel_nsa_bwd_kernel_dq.ttir"
+      },
+      "evidence": "statically derived",
+      "metadata": {
+        "allowed_dot_input_precisions": [
+          "tf32",
+          "tf32x3",
+          "ieee",
+          "bf16x3",
+          "bf16x6"
+        ],
+        "arch": "sm90",
+        "backend_name": "cuda",
+        "debug": false,
+        "default_dot_input_precision": "tf32",
+        "deprecated_fp8_dot_operand_dtypes": [
+          "fp8e4b15"
+        ],
+        "enable_fp_fusion": true,
+        "enable_reflect_ftz": true,
+        "extern_libs": [
+          [
+            "libdevice",
+            "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/backends/nvidia/lib/libdevice.10.bc"
+          ]
+        ],
+        "global_scratch_align": 1,
+        "global_scratch_size": 0,
+        "hash": "3e37347ebbd6c13780ffee66a507d52c84f33da44d0831c176933f4118324915",
+        "instrumentation_mode": "",
+        "ir_override": null,
+        "launch_cooperative_grid": false,
+        "launch_pdl": false,
+        "max_num_imprecise_acc_default": 1073741824,
+        "maxnreg": null,
+        "name": "parallel_nsa_bwd_kernel_dq",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "profile_scratch_align": 1,
+        "profile_scratch_size": 0,
+        "ptx_options": null,
+        "ptx_version": null,
+        "sanitize_overflow": true,
+        "shared": 61440,
+        "supported_fp8_dtypes": [
+          "fp8e4b15",
+          "fp8e4nv",
+          "fp8e5"
+        ],
+        "target": {
+          "arch": 90,
+          "backend": "cuda",
+          "warp_size": 32
+        },
+        "tensordesc_meta": [],
+        "tmem_size": 0,
+        "triton_version": "3.6.0",
+        "warp_size": 32
+      },
+      "metadata_file": "compiler/triton-cache/HY3TI7V323ATPAH75ZTKKB6VFSCPGPNEJUEDDQLWSM7UCGBSJEKQ/parallel_nsa_bwd_kernel_dq.json",
+      "ptx_static_instruction_sites": {
+        "atomic": 0,
+        "ld_global": 36,
+        "ld_local": 0,
+        "ld_shared": 0,
+        "mma_sync": 80,
+        "st_global": 4,
+        "st_local": 0,
+        "st_shared": 50,
+        "wgmma": 0
+      },
+      "ptxas_selected_variant": {
+        "evidence": "statically derived",
+        "registers_per_thread": 242,
+        "source": "compiler/ptxas-compile.log",
+        "spill_load_bytes": 0,
+        "spill_store_bytes": 0,
+        "stack_bytes": 0
+      },
+      "sass_static_instruction_sites": {
+        "atom": 0,
+        "hgmma": 0,
+        "hmma": 80,
+        "ldg": 36,
+        "ldl": 0,
+        "stg": 4,
+        "stl": 0,
+        "wgmma": 0
+      }
+    }
+  },
+  "raw_ptxas_log_present": true,
+  "target": "sm90",
+  "triton_version": "3.6.0"
+}

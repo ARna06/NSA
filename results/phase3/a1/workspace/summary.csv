@@ -1,0 +1,13 @@
+case_id,length,pattern,edge_count,persistent_map_bytes,map_peak_incremental_bytes,baseline_total_peak_incremental_bytes,a1_total_peak_incremental_bytes,persistent_under_64_mib,a1_under_3088_mib
+t8k_local_fixed_sorted,8192,local,493568,1976336,32702976,404750336,406727168,True,True
+t8k_sink_fixed_sorted,8192,sink,493568,1976336,32702976,404750336,406727168,True,True
+t8k_uniform_fixed_sorted,8192,uniform,493568,1976336,32702976,404750336,406727168,True,True
+t16k_local_fixed_sorted,16384,local,1017856,4075536,68354560,809500672,814191104,True,True
+t16k_sink_fixed_sorted,16384,sink,1017856,4075536,68354560,809500672,814191104,True,True
+t16k_uniform_fixed_sorted,16384,uniform,1017856,4075536,67371520,809500672,813576704,True,True
+t32k_local_fixed_sorted,32768,local,2066432,8273936,137937408,1619001344,1627398656,True,True
+t32k_sink_fixed_sorted,32768,sink,2066432,8273936,138428928,1619001344,1627275776,True,True
+t32k_uniform_fixed_sorted,32768,uniform,2066432,8273936,138674688,1619124224,1627521536,True,True
+t64k_local_fixed_sorted,65536,local,4163584,16670736,277103104,3238002688,3254673920,True,False
+t64k_sink_fixed_sorted,65536,sink,4163584,16670736,277103104,3238002688,3254673920,True,False
+t64k_uniform_fixed_sorted,65536,uniform,4163584,16670736,277348864,3238002688,3254796800,True,False

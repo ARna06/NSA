@@ -1,0 +1,98 @@
+[
+  {
+    "case_id": "equal_d128_gqa1_t8k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 134235648,
+    "fsa_peak_reserved_bytes": 211812352,
+    "fsa_persistent_bytes": 1981956,
+    "gqa_ratio": 1,
+    "length": 8192,
+    "track_b_map_build_peak_incremental_bytes": 33194496,
+    "track_b_map_persistent_bytes": 1976336,
+    "track_b_peak_reserved_bytes": 356515840,
+    "track_b_total_peak_incremental_bytes": 36153856
+  },
+  {
+    "case_id": "equal_d128_gqa2_t8k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 142878208,
+    "fsa_peak_reserved_bytes": 245366784,
+    "fsa_persistent_bytes": 1981956,
+    "gqa_ratio": 2,
+    "length": 8192,
+    "track_b_map_build_peak_incremental_bytes": 32948736,
+    "track_b_map_persistent_bytes": 1976336,
+    "track_b_peak_reserved_bytes": 142606336,
+    "track_b_total_peak_incremental_bytes": 44182016
+  },
+  {
+    "case_id": "equal_d128_gqa4_t8k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 159917568,
+    "fsa_peak_reserved_bytes": 304087040,
+    "fsa_persistent_bytes": 1981956,
+    "gqa_ratio": 4,
+    "length": 8192,
+    "track_b_map_build_peak_incremental_bytes": 32948736,
+    "track_b_map_persistent_bytes": 1976336,
+    "track_b_peak_reserved_bytes": 255852544,
+    "track_b_total_peak_incremental_bytes": 69609984
+  },
+  {
+    "case_id": "equal_d128_gqa8_t8k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 193996288,
+    "fsa_peak_reserved_bytes": 440401920,
+    "fsa_persistent_bytes": 1981956,
+    "gqa_ratio": 8,
+    "length": 8192,
+    "track_b_map_build_peak_incremental_bytes": 32948736,
+    "track_b_map_persistent_bytes": 1976336,
+    "track_b_peak_reserved_bytes": 425721856,
+    "track_b_total_peak_incremental_bytes": 137243136
+  },
+  {
+    "case_id": "equal_d128_gqa1_t32k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 775241728,
+    "fsa_peak_reserved_bytes": 1430257664,
+    "fsa_persistent_bytes": 8296452,
+    "gqa_ratio": 1,
+    "length": 32768,
+    "track_b_map_build_peak_incremental_bytes": 138428928,
+    "track_b_map_persistent_bytes": 8273936,
+    "track_b_peak_reserved_bytes": 423624704,
+    "track_b_total_peak_incremental_bytes": 143262208
+  },
+  {
+    "case_id": "equal_d128_gqa2_t32k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 811413504,
+    "fsa_peak_reserved_bytes": 1564475392,
+    "fsa_persistent_bytes": 8296452,
+    "gqa_ratio": 2,
+    "length": 32768,
+    "track_b_map_build_peak_incremental_bytes": 138428928,
+    "track_b_map_persistent_bytes": 8273936,
+    "track_b_peak_reserved_bytes": 627048448,
+    "track_b_total_peak_incremental_bytes": 177340928
+  },
+  {
+    "case_id": "equal_d128_gqa4_t32k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 877320192,
+    "fsa_peak_reserved_bytes": 1849688064,
+    "fsa_persistent_bytes": 8296452,
+    "gqa_ratio": 4,
+    "length": 32768,
+    "track_b_map_build_peak_incremental_bytes": 138551808,
+    "track_b_map_persistent_bytes": 8273936,
+    "track_b_peak_reserved_bytes": 960495616,
+    "track_b_total_peak_incremental_bytes": 278807040
+  },
+  {
+    "case_id": "equal_d128_gqa8_t32k_uniform_fixed",
+    "fsa_peak_incremental_bytes": 1018585600,
+    "fsa_peak_reserved_bytes": 2390753280,
+    "fsa_persistent_bytes": 8296452,
+    "gqa_ratio": 8,
+    "length": 32768,
+    "track_b_map_build_peak_incremental_bytes": 138428928,
+    "track_b_map_persistent_bytes": 8273936,
+    "track_b_peak_reserved_bytes": 1648361472,
+    "track_b_total_peak_incremental_bytes": 549339648
+  }
+]

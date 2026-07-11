@@ -1,0 +1,2177 @@
+{
+  "mechanism": "compact reverse map plus safe GQA padding to 16 lanes",
+  "rows": [
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.008635520935058594,
+          "relative_rmse": 0.0027848645113408566
+        },
+        "dq": {
+          "max_abs_error": 0.00926506519317627,
+          "relative_rmse": 0.002802092581987381
+        },
+        "dv": {
+          "max_abs_error": 0.009701251983642578,
+          "relative_rmse": 0.002140754833817482
+        },
+        "output": {
+          "max_abs_error": 0.006867170333862305,
+          "relative_rmse": 0.0018122988985851407
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.007264494895935059,
+          "relative_rmse": 0.0026724515482783318
+        },
+        "dq": {
+          "max_abs_error": 0.006434440612792969,
+          "relative_rmse": 0.0027463180013000965
+        },
+        "dv": {
+          "max_abs_error": 0.01003408432006836,
+          "relative_rmse": 0.0021418414544314146
+        },
+        "output": {
+          "max_abs_error": 0.006430149078369141,
+          "relative_rmse": 0.0018484925385564566
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010114669799804688,
+          "relative_rmse": 0.003054950851947069
+        },
+        "dq": {
+          "max_abs_error": 0.011976778507232666,
+          "relative_rmse": 0.003103854600340128
+        },
+        "dv": {
+          "max_abs_error": 0.009602546691894531,
+          "relative_rmse": 0.0021688160486519337
+        },
+        "output": {
+          "max_abs_error": 0.0051152706146240234,
+          "relative_rmse": 0.0018540244782343507
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.008635520935058594,
+          "relative_rmse": 0.002796553773805499
+        },
+        "dq": {
+          "max_abs_error": 0.00926506519317627,
+          "relative_rmse": 0.0028099948540329933
+        },
+        "dv": {
+          "max_abs_error": 0.009701251983642578,
+          "relative_rmse": 0.002140754833817482
+        },
+        "output": {
+          "max_abs_error": 0.006867170333862305,
+          "relative_rmse": 0.0018087561475113034
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.007264494895935059,
+          "relative_rmse": 0.002674706745892763
+        },
+        "dq": {
+          "max_abs_error": 0.006434440612792969,
+          "relative_rmse": 0.002738004317507148
+        },
+        "dv": {
+          "max_abs_error": 0.01003408432006836,
+          "relative_rmse": 0.0021418414544314146
+        },
+        "output": {
+          "max_abs_error": 0.006430149078369141,
+          "relative_rmse": 0.0018450452480465174
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010114669799804688,
+          "relative_rmse": 0.0030575336422771215
+        },
+        "dq": {
+          "max_abs_error": 0.011976778507232666,
+          "relative_rmse": 0.003107521217316389
+        },
+        "dv": {
+          "max_abs_error": 0.009602546691894531,
+          "relative_rmse": 0.0021688160486519337
+        },
+        "output": {
+          "max_abs_error": 0.0051152706146240234,
+          "relative_rmse": 0.0018498902209103107
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 210,
+      "reverse_map_persistent_bytes": 872,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.008811771869659424,
+          "relative_rmse": 0.0029087846633046865
+        },
+        "dq": {
+          "max_abs_error": 0.00926506519317627,
+          "relative_rmse": 0.002846559975296259
+        },
+        "dv": {
+          "max_abs_error": 0.009735107421875,
+          "relative_rmse": 0.0021253989543765783
+        },
+        "output": {
+          "max_abs_error": 0.006867170333862305,
+          "relative_rmse": 0.0017150002531707287
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.00961601734161377,
+          "relative_rmse": 0.0026738301385194063
+        },
+        "dq": {
+          "max_abs_error": 0.006434440612792969,
+          "relative_rmse": 0.002704441547393799
+        },
+        "dv": {
+          "max_abs_error": 0.010121822357177734,
+          "relative_rmse": 0.0021148493979126215
+        },
+        "output": {
+          "max_abs_error": 0.006430149078369141,
+          "relative_rmse": 0.0017797622131183743
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.009160041809082031,
+          "relative_rmse": 0.0030634121503680944
+        },
+        "dq": {
+          "max_abs_error": 0.011976778507232666,
+          "relative_rmse": 0.0031395817641168833
+        },
+        "dv": {
+          "max_abs_error": 0.013594865798950195,
+          "relative_rmse": 0.0021913282107561827
+        },
+        "output": {
+          "max_abs_error": 0.006073951721191406,
+          "relative_rmse": 0.0017866617999970913
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.008811771869659424,
+          "relative_rmse": 0.0028861849568784237
+        },
+        "dq": {
+          "max_abs_error": 0.00926506519317627,
+          "relative_rmse": 0.0028511760756373405
+        },
+        "dv": {
+          "max_abs_error": 0.009735107421875,
+          "relative_rmse": 0.0021253989543765783
+        },
+        "output": {
+          "max_abs_error": 0.006867170333862305,
+          "relative_rmse": 0.0017126265447586775
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.00961601734161377,
+          "relative_rmse": 0.0026681197341531515
+        },
+        "dq": {
+          "max_abs_error": 0.006434440612792969,
+          "relative_rmse": 0.0027041977737098932
+        },
+        "dv": {
+          "max_abs_error": 0.010121822357177734,
+          "relative_rmse": 0.0021148493979126215
+        },
+        "output": {
+          "max_abs_error": 0.006430149078369141,
+          "relative_rmse": 0.001781524857506156
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa1_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 1,
+      "length": 67,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.009160041809082031,
+          "relative_rmse": 0.0030656815506517887
+        },
+        "dq": {
+          "max_abs_error": 0.011976778507232666,
+          "relative_rmse": 0.0031531653366982937
+        },
+        "dv": {
+          "max_abs_error": 0.013594865798950195,
+          "relative_rmse": 0.0021913282107561827
+        },
+        "output": {
+          "max_abs_error": 0.006073951721191406,
+          "relative_rmse": 0.001785470056347549
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa1_d64_b32_k4_uniform",
+      "qk_dim": 64,
+      "reverse_map_edges": 189,
+      "reverse_map_persistent_bytes": 788,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.0625,
+      "value_dim": 64,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.9375
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.009766578674316406,
+          "relative_rmse": 0.003355796216055751
+        },
+        "dq": {
+          "max_abs_error": 0.008882641792297363,
+          "relative_rmse": 0.0028972611762583256
+        },
+        "dv": {
+          "max_abs_error": 0.01905536651611328,
+          "relative_rmse": 0.0026550590991973877
+        },
+        "output": {
+          "max_abs_error": 0.00767207145690918,
+          "relative_rmse": 0.0022797028068453074
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 17,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.012099266052246094,
+          "relative_rmse": 0.0033567168284207582
+        },
+        "dq": {
+          "max_abs_error": 0.007636070251464844,
+          "relative_rmse": 0.0028834084514528513
+        },
+        "dv": {
+          "max_abs_error": 0.015942096710205078,
+          "relative_rmse": 0.0025262681301683187
+        },
+        "output": {
+          "max_abs_error": 0.007646799087524414,
+          "relative_rmse": 0.0023123722057789564
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 41,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010467708110809326,
+          "relative_rmse": 0.0034208064898848534
+        },
+        "dq": {
+          "max_abs_error": 0.008854866027832031,
+          "relative_rmse": 0.0029943606350570917
+        },
+        "dv": {
+          "max_abs_error": 0.011693000793457031,
+          "relative_rmse": 0.0026179992128163576
+        },
+        "output": {
+          "max_abs_error": 0.0070590972900390625,
+          "relative_rmse": 0.002258546184748411
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 97,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.01058506965637207,
+          "relative_rmse": 0.0033600435126572847
+        },
+        "dq": {
+          "max_abs_error": 0.008882641792297363,
+          "relative_rmse": 0.0029040523804724216
+        },
+        "dv": {
+          "max_abs_error": 0.01905536651611328,
+          "relative_rmse": 0.0026550600305199623
+        },
+        "output": {
+          "max_abs_error": 0.00767207145690918,
+          "relative_rmse": 0.002278517698869109
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 17,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.012099266052246094,
+          "relative_rmse": 0.0033585941419005394
+        },
+        "dq": {
+          "max_abs_error": 0.007636070251464844,
+          "relative_rmse": 0.002885895548388362
+        },
+        "dv": {
+          "max_abs_error": 0.015942096710205078,
+          "relative_rmse": 0.002526267897337675
+        },
+        "output": {
+          "max_abs_error": 0.007646799087524414,
+          "relative_rmse": 0.0023156143724918365
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 41,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010467708110809326,
+          "relative_rmse": 0.003421361790969968
+        },
+        "dq": {
+          "max_abs_error": 0.008854866027832031,
+          "relative_rmse": 0.0029918041545897722
+        },
+        "dv": {
+          "max_abs_error": 0.011693000793457031,
+          "relative_rmse": 0.0026179729029536247
+        },
+        "output": {
+          "max_abs_error": 0.0070590972900390625,
+          "relative_rmse": 0.002261307556182146
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 402,
+      "reverse_map_persistent_bytes": 1640,
+      "seed": 97,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010848760604858398,
+          "relative_rmse": 0.0034173016902059317
+        },
+        "dq": {
+          "max_abs_error": 0.008882641792297363,
+          "relative_rmse": 0.0029810089617967606
+        },
+        "dv": {
+          "max_abs_error": 0.017732620239257812,
+          "relative_rmse": 0.002506290329620242
+        },
+        "output": {
+          "max_abs_error": 0.00767207145690918,
+          "relative_rmse": 0.0021541500464081764
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 17,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.01229238510131836,
+          "relative_rmse": 0.0033974775578826666
+        },
+        "dq": {
+          "max_abs_error": 0.007636070251464844,
+          "relative_rmse": 0.0029325541108846664
+        },
+        "dv": {
+          "max_abs_error": 0.01710796356201172,
+          "relative_rmse": 0.0024516244884580374
+        },
+        "output": {
+          "max_abs_error": 0.007646799087524414,
+          "relative_rmse": 0.0021989375818520784
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 41,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.012810826301574707,
+          "relative_rmse": 0.003434758400544524
+        },
+        "dq": {
+          "max_abs_error": 0.008854866027832031,
+          "relative_rmse": 0.0030100068543106318
+        },
+        "dv": {
+          "max_abs_error": 0.01732015609741211,
+          "relative_rmse": 0.0025962041690945625
+        },
+        "output": {
+          "max_abs_error": 0.008561372756958008,
+          "relative_rmse": 0.0021664828527718782
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 97,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": false,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.010848760604858398,
+          "relative_rmse": 0.0034217291977256536
+        },
+        "dq": {
+          "max_abs_error": 0.008882641792297363,
+          "relative_rmse": 0.0029876194894313812
+        },
+        "dv": {
+          "max_abs_error": 0.017732620239257812,
+          "relative_rmse": 0.0025062900967895985
+        },
+        "output": {
+          "max_abs_error": 0.00767207145690918,
+          "relative_rmse": 0.002153462963178754
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 17,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.01229238510131836,
+          "relative_rmse": 0.003409451339393854
+        },
+        "dq": {
+          "max_abs_error": 0.007636070251464844,
+          "relative_rmse": 0.002934063086286187
+        },
+        "dv": {
+          "max_abs_error": 0.01710796356201172,
+          "relative_rmse": 0.002451624721288681
+        },
+        "output": {
+          "max_abs_error": 0.007646799087524414,
+          "relative_rmse": 0.0022013960406184196
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 41,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa2_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 2,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.012810826301574707,
+          "relative_rmse": 0.003438021056354046
+        },
+        "dq": {
+          "max_abs_error": 0.008854866027832031,
+          "relative_rmse": 0.003005930222570896
+        },
+        "dv": {
+          "max_abs_error": 0.01732015609741211,
+          "relative_rmse": 0.002596205100417137
+        },
+        "output": {
+          "max_abs_error": 0.008561372756958008,
+          "relative_rmse": 0.0021679424680769444
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "local",
+      "phase1_shape": "gqa2_d128_b64_k8_local",
+      "qk_dim": 128,
+      "reverse_map_edges": 382,
+      "reverse_map_persistent_bytes": 1560,
+      "seed": 97,
+      "status": "pass",
+      "topk": 8,
+      "unsorted": true,
+      "useful_lane_fraction": 0.125,
+      "value_dim": 96,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.875
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.016623735427856445,
+          "relative_rmse": 0.003333683591336012
+        },
+        "dq": {
+          "max_abs_error": 0.006996750831604004,
+          "relative_rmse": 0.002900470746681094
+        },
+        "dv": {
+          "max_abs_error": 0.021309852600097656,
+          "relative_rmse": 0.0025809190701693296
+        },
+        "output": {
+          "max_abs_error": 0.007037639617919922,
+          "relative_rmse": 0.0022138364147394896
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 17,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.014357328414916992,
+          "relative_rmse": 0.003338546957820654
+        },
+        "dq": {
+          "max_abs_error": 0.008280634880065918,
+          "relative_rmse": 0.0029451686423271894
+        },
+        "dv": {
+          "max_abs_error": 0.021158695220947266,
+          "relative_rmse": 0.0026557440869510174
+        },
+        "output": {
+          "max_abs_error": 0.00709223747253418,
+          "relative_rmse": 0.0022675753571093082
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 41,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.014476418495178223,
+          "relative_rmse": 0.003298833267763257
+        },
+        "dq": {
+          "max_abs_error": 0.013323307037353516,
+          "relative_rmse": 0.0029082216788083315
+        },
+        "dv": {
+          "max_abs_error": 0.02072429656982422,
+          "relative_rmse": 0.0024906282778829336
+        },
+        "output": {
+          "max_abs_error": 0.007417440414428711,
+          "relative_rmse": 0.002261165762320161
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 97,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.015062332153320312,
+          "relative_rmse": 0.0033195700962096453
+        },
+        "dq": {
+          "max_abs_error": 0.006996750831604004,
+          "relative_rmse": 0.002900129882618785
+        },
+        "dv": {
+          "max_abs_error": 0.021309852600097656,
+          "relative_rmse": 0.0025809190701693296
+        },
+        "output": {
+          "max_abs_error": 0.007037639617919922,
+          "relative_rmse": 0.0022172234021127224
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 17,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.014357328414916992,
+          "relative_rmse": 0.0033605466596782207
+        },
+        "dq": {
+          "max_abs_error": 0.008280634880065918,
+          "relative_rmse": 0.0029601892456412315
+        },
+        "dv": {
+          "max_abs_error": 0.021158695220947266,
+          "relative_rmse": 0.0026557049714028835
+        },
+        "output": {
+          "max_abs_error": 0.00709223747253418,
+          "relative_rmse": 0.002263723872601986
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 41,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.015578031539916992,
+          "relative_rmse": 0.0033245922531932592
+        },
+        "dq": {
+          "max_abs_error": 0.013323307037353516,
+          "relative_rmse": 0.002917202888056636
+        },
+        "dv": {
+          "max_abs_error": 0.02072429656982422,
+          "relative_rmse": 0.0024906285107135773
+        },
+        "output": {
+          "max_abs_error": 0.007417440414428711,
+          "relative_rmse": 0.0022558525670319796
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 408,
+      "reverse_map_persistent_bytes": 1672,
+      "seed": 97,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.022245407104492188,
+          "relative_rmse": 0.003315163077786565
+        },
+        "dq": {
+          "max_abs_error": 0.006996750831604004,
+          "relative_rmse": 0.002883781213313341
+        },
+        "dv": {
+          "max_abs_error": 0.023950576782226562,
+          "relative_rmse": 0.002575044287368655
+        },
+        "output": {
+          "max_abs_error": 0.007037639617919922,
+          "relative_rmse": 0.0022149726282805204
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 17,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.013480186462402344,
+          "relative_rmse": 0.0033340968657284975
+        },
+        "dq": {
+          "max_abs_error": 0.008280634880065918,
+          "relative_rmse": 0.0029348230455070734
+        },
+        "dv": {
+          "max_abs_error": 0.021482467651367188,
+          "relative_rmse": 0.002611380536109209
+        },
+        "output": {
+          "max_abs_error": 0.00709223747253418,
+          "relative_rmse": 0.0022703087888658047
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 41,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.014218807220458984,
+          "relative_rmse": 0.003286161692813039
+        },
+        "dq": {
+          "max_abs_error": 0.013323307037353516,
+          "relative_rmse": 0.0029003482777625322
+        },
+        "dv": {
+          "max_abs_error": 0.02087688446044922,
+          "relative_rmse": 0.002583684166893363
+        },
+        "output": {
+          "max_abs_error": 0.007417440414428711,
+          "relative_rmse": 0.0022627701982855797
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 97,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": false,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.015392780303955078,
+          "relative_rmse": 0.003306425642222166
+        },
+        "dq": {
+          "max_abs_error": 0.006996750831604004,
+          "relative_rmse": 0.0028829677030444145
+        },
+        "dv": {
+          "max_abs_error": 0.023950576782226562,
+          "relative_rmse": 0.0025750440545380116
+        },
+        "output": {
+          "max_abs_error": 0.007037639617919922,
+          "relative_rmse": 0.00221698428504169
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 17,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.015025854110717773,
+          "relative_rmse": 0.003355866763740778
+        },
+        "dq": {
+          "max_abs_error": 0.008280634880065918,
+          "relative_rmse": 0.0029505975544452667
+        },
+        "dv": {
+          "max_abs_error": 0.021482467651367188,
+          "relative_rmse": 0.00261139078065753
+        },
+        "output": {
+          "max_abs_error": 0.00709223747253418,
+          "relative_rmse": 0.0022673867642879486
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 41,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 32,
+      "case_id": "gqa4_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 4,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.014218807220458984,
+          "relative_rmse": 0.0032854985911399126
+        },
+        "dq": {
+          "max_abs_error": 0.013323307037353516,
+          "relative_rmse": 0.0029091667383909225
+        },
+        "dv": {
+          "max_abs_error": 0.02087688446044922,
+          "relative_rmse": 0.002583684166893363
+        },
+        "output": {
+          "max_abs_error": 0.007417440414428711,
+          "relative_rmse": 0.002259046770632267
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "phase1_shape": "gqa4_d192_b32_k16_sink",
+      "qk_dim": 192,
+      "reverse_map_edges": 389,
+      "reverse_map_persistent_bytes": 1596,
+      "seed": 97,
+      "status": "pass",
+      "topk": 16,
+      "unsorted": true,
+      "useful_lane_fraction": 0.25,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.75
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.02767181396484375,
+          "relative_rmse": 0.0025468163657933474
+        },
+        "dq": {
+          "max_abs_error": 0.015395641326904297,
+          "relative_rmse": 0.0025384710170328617
+        },
+        "dv": {
+          "max_abs_error": 0.03495979309082031,
+          "relative_rmse": 0.0022422950714826584
+        },
+        "output": {
+          "max_abs_error": 0.008099794387817383,
+          "relative_rmse": 0.0018805242143571377
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.03403663635253906,
+          "relative_rmse": 0.0025050202384591103
+        },
+        "dq": {
+          "max_abs_error": 0.015180110931396484,
+          "relative_rmse": 0.0025694668292999268
+        },
+        "dv": {
+          "max_abs_error": 0.0313262939453125,
+          "relative_rmse": 0.002269294112920761
+        },
+        "output": {
+          "max_abs_error": 0.007883071899414062,
+          "relative_rmse": 0.0019002339104190469
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.030400753021240234,
+          "relative_rmse": 0.0025858627632260323
+        },
+        "dq": {
+          "max_abs_error": 0.0160067081451416,
+          "relative_rmse": 0.0025460522156208754
+        },
+        "dv": {
+          "max_abs_error": 0.03043651580810547,
+          "relative_rmse": 0.002259219763800502
+        },
+        "output": {
+          "max_abs_error": 0.00818014144897461,
+          "relative_rmse": 0.0018991419347003102
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.02767181396484375,
+          "relative_rmse": 0.0025349899660795927
+        },
+        "dq": {
+          "max_abs_error": 0.015395641326904297,
+          "relative_rmse": 0.0025392707902938128
+        },
+        "dv": {
+          "max_abs_error": 0.03495979309082031,
+          "relative_rmse": 0.0022427253425121307
+        },
+        "output": {
+          "max_abs_error": 0.008099794387817383,
+          "relative_rmse": 0.001882361015304923
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.03403663635253906,
+          "relative_rmse": 0.0025027592200785875
+        },
+        "dq": {
+          "max_abs_error": 0.015180110931396484,
+          "relative_rmse": 0.00256735528819263
+        },
+        "dv": {
+          "max_abs_error": 0.0313262939453125,
+          "relative_rmse": 0.002269294112920761
+        },
+        "output": {
+          "max_abs_error": 0.007883071899414062,
+          "relative_rmse": 0.0019003665074706078
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_fixed_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.030400753021240234,
+          "relative_rmse": 0.002609125804156065
+        },
+        "dq": {
+          "max_abs_error": 0.0160067081451416,
+          "relative_rmse": 0.0025481772609055042
+        },
+        "dv": {
+          "max_abs_error": 0.03043651580810547,
+          "relative_rmse": 0.002259291475638747
+        },
+        "output": {
+          "max_abs_error": 0.00818014144897461,
+          "relative_rmse": 0.001898237969726324
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 426,
+      "reverse_map_persistent_bytes": 1736,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": false,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.030137062072753906,
+          "relative_rmse": 0.002489258535206318
+        },
+        "dq": {
+          "max_abs_error": 0.015395641326904297,
+          "relative_rmse": 0.0025595477782189846
+        },
+        "dv": {
+          "max_abs_error": 0.03276348114013672,
+          "relative_rmse": 0.002186151221394539
+        },
+        "output": {
+          "max_abs_error": 0.008099794387817383,
+          "relative_rmse": 0.001802770420908928
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.024909019470214844,
+          "relative_rmse": 0.0025065483059734106
+        },
+        "dq": {
+          "max_abs_error": 0.017493247985839844,
+          "relative_rmse": 0.002585150534287095
+        },
+        "dv": {
+          "max_abs_error": 0.02379608154296875,
+          "relative_rmse": 0.0022561433725059032
+        },
+        "output": {
+          "max_abs_error": 0.007883071899414062,
+          "relative_rmse": 0.0018985712667927146
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_sorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.02577519416809082,
+          "relative_rmse": 0.00256253476254642
+        },
+        "dq": {
+          "max_abs_error": 0.0160067081451416,
+          "relative_rmse": 0.0025760470889508724
+        },
+        "dv": {
+          "max_abs_error": 0.03281402587890625,
+          "relative_rmse": 0.00221852189861238
+        },
+        "output": {
+          "max_abs_error": 0.00818014144897461,
+          "relative_rmse": 0.0018620957853272557
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": false,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.030137062072753906,
+          "relative_rmse": 0.002495582215487957
+        },
+        "dq": {
+          "max_abs_error": 0.015395641326904297,
+          "relative_rmse": 0.0025610874872654676
+        },
+        "dv": {
+          "max_abs_error": 0.03276348114013672,
+          "relative_rmse": 0.002187056466937065
+        },
+        "output": {
+          "max_abs_error": 0.008099794387817383,
+          "relative_rmse": 0.0018036167602986097
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 17,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.024909019470214844,
+          "relative_rmse": 0.002507608151063323
+        },
+        "dq": {
+          "max_abs_error": 0.017493247985839844,
+          "relative_rmse": 0.0025840795133262873
+        },
+        "dv": {
+          "max_abs_error": 0.02379608154296875,
+          "relative_rmse": 0.0022561433725059032
+        },
+        "output": {
+          "max_abs_error": 0.007883071899414062,
+          "relative_rmse": 0.00189804972615093
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 41,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    },
+    {
+      "block_size": 64,
+      "case_id": "gqa8_variable_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "gqa_ratio": 8,
+      "length": 135,
+      "metrics": {
+        "dk": {
+          "max_abs_error": 0.02577519416809082,
+          "relative_rmse": 0.0025727087631821632
+        },
+        "dq": {
+          "max_abs_error": 0.0160067081451416,
+          "relative_rmse": 0.0025775234680622816
+        },
+        "dv": {
+          "max_abs_error": 0.03281402587890625,
+          "relative_rmse": 0.0022184504196047783
+        },
+        "output": {
+          "max_abs_error": 0.00818014144897461,
+          "relative_rmse": 0.0018614804139360785
+        }
+      },
+      "padded_lanes": 16,
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "phase1_shape": "gqa8_d64_b64_k4_variable",
+      "qk_dim": 64,
+      "reverse_map_edges": 383,
+      "reverse_map_persistent_bytes": 1564,
+      "seed": 97,
+      "status": "pass",
+      "topk": 4,
+      "unsorted": true,
+      "useful_lane_fraction": 0.5,
+      "value_dim": 128,
+      "variable_counts": true,
+      "wasted_padded_fraction": 0.5
+    }
+  ],
+  "seeds": [
+    17,
+    41,
+    97
+  ],
+  "status": "pass",
+  "tolerances": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}
