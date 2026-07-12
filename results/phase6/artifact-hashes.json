@@ -1,0 +1,39 @@
+{
+  "hash_algorithm": "sha256",
+  "implementation_before_packaging": {
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "track_b": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee",
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "nsa_integration": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2",
+    "mean_pooling": "f19ce94dd86eaf1f8f892318277b1fa5250a7909b048918864632193ae8c0208"
+  },
+  "implementation_after_packaging": {
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "track_b": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee",
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "nsa_integration": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2",
+    "mean_pooling": "f19ce94dd86eaf1f8f892318277b1fa5250a7909b048918864632193ae8c0208"
+  },
+  "bundles": {
+    "artifact/bundles/native-sparse-attention-135cf9a.bundle": "8275ea33e492ef04be5e6fed58c85244d6abc43118d32fad3df57a5b310d912d",
+    "artifact/bundles/flash-linear-attention-1db7dea.bundle": "a564cc2a1fec3298969c11cebae775e30b8784bcbbfe0317b51d10013d72432f"
+  },
+  "phase5_oracle_payload": {
+    "phase5/__init__.py": "46e192bda87593a702e04dab7a7c260f864f84984f3ce95675ec46e328c475ef",
+    "phase5/chunked_oracle.py": "02be3f307b68a3619cd48a6c2e7bf86ef929de8ae96edeb41983691ff5b0dedf",
+    "phase5/test_chunked_oracle.py": "675d13043dba8bc75f5c3dbd65a0fe1af72947a4ac61eb275d09ce5080086b95",
+    "phase5/run_exact_length.py": "7af77fea63ea0b2966bbf9bec7347ba6e464f408bcf2704093da61da69efb6b5"
+  },
+  "packaging_scripts": {
+    "artifact/reconstruct_dependencies.sh": "4992d16415593519b3e94ae375531427d6567133aa71ea22b7d600871bc400d1",
+    "artifact/run.sh": "ae4fce85934d97f5a80de73ab50683c45b82a19144a7d3b7eb684d70b7059ee9",
+    "artifact/verify_environment.py": "7867fb2728df76524d9c1413e092501f20843a1144c9ee413175e4c53e863390",
+    "artifact/verify_artifact.py": "2bdc1646f0ce297ca59fac51a8152e28983998b09102e42490727223afeb6562",
+    "artifact/requirements-lock.txt": "05965b22287d17e0709a145d30a5863ceb74434cce445436e2c1df8c6d2ab1e3"
+  },
+  "implementation_hashes_unchanged": true
+}

@@ -1,0 +1,166 @@
+{
+  "classification": "REPRODUCED_WITH_VARIANCE",
+  "frozen_sources": {
+    "outer_commit": "e0f60b81d8fd175c218b9c645c2c4b3b331f0496",
+    "nested_nsa_commit": "135cf9ab3aaa61e0b047679d51a79ecf714e8293",
+    "fla_helper_commit": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b",
+    "original_fla_baseline": "bd67af59b90afa34b25f61d2922e612d10dba3bd",
+    "worktree": "/tmp/nsa-phase5b-reproduction",
+    "worktree_mode": "detached clean worktrees plus declared Phase 5A verification payload"
+  },
+  "environment": {
+    "venv": "/tmp/nsa-phase5b-venv",
+    "isolation": "venv --system-site-packages with editable NSA install, no dependency resolution",
+    "python": "3.11.15",
+    "pytorch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "cuda_runtime": "12.8",
+    "nvcc": "12.8.93",
+    "gcc": "8.5.0",
+    "driver": "570.124.06",
+    "physical_cuda_device": 1,
+    "logical_cuda_device": 0,
+    "gpu_name": "NVIDIA H100 NVL",
+    "gpu_uuid": "GPU-98c03cc1-551e-e94b-a341-8321bb8db979"
+  },
+  "test_results": {
+    "phase1": {
+      "pass": true,
+      "supported_correct": 2,
+      "unsupported_by_baseline": 4,
+      "documented_duplicate_failures": 2,
+      "seeds": [17, 41, 97],
+      "fp64_gradcheck": "pass",
+      "finite_differences": "2/2 pass"
+    },
+    "compatibility_oracle": {
+      "pass": true,
+      "pytest": "3 passed"
+    },
+    "compatibility_seeded_matrix": {
+      "pass": true,
+      "cases": 10,
+      "seeded_rows": 30
+    },
+    "upstream_mean_pooling": {
+      "pass": true,
+      "pytest": "80 passed, 176 deselected"
+    },
+    "phase3_correctness": {
+      "pass": true,
+      "a1_rows": 36,
+      "nan_inf": "pass",
+      "focused_pytest": "17 passed, 4 expected xfailed"
+    },
+    "dispatcher": {
+      "pass": true,
+      "pytest": "32 passed"
+    },
+    "chunked_oracle_equivalence": {
+      "pass": true,
+      "pytest": "7 passed"
+    },
+    "exact_length": {
+      "pass": true,
+      "classification": "EXACT_LENGTH_VALIDATED",
+      "cases_passed": 12,
+      "cases_requested": 12,
+      "lengths": [2048, 4096, 8192, 16384, 32768, 65536],
+      "gpu0_gpu1_metric_scalars_identical": true,
+      "maximum_relative_rmse": {
+        "output": 0.002719987769196131,
+        "dq": 0.002885528714156119,
+        "dk": 0.0034135166530052546,
+        "dv": 0.002982743989694658
+      }
+    },
+    "phase4_end_to_end_correctness": {
+      "pass": true,
+      "single_step_seeds": 3,
+      "multi_step_steps": 3,
+      "negative_controls": 3
+    }
+  },
+  "workspace": {
+    "definition_unchanged": true,
+    "ceiling_bytes": 3238002688,
+    "gpu0_deferred_map_runs_bytes": [3238002688, 3238002688, 3238002688],
+    "gpu1_deferred_map_runs_bytes": [3238002688, 3238002688, 3238002688],
+    "gpu1_original_a1_runs_bytes": [3254673920, 3254673920, 3254673920],
+    "gpu1_deferred_map_passes": 3,
+    "gpu1_original_a1_expected_failures": 3,
+    "cross_device_difference_bytes": 0
+  },
+  "latency_comparison": {
+    "phase3_method": "three processes per GPU, three warmups and ten synchronized CUDA-event samples per process",
+    "phase3_a1_gpu1_delta_percent_range": [-0.36444671952980956, 2.7906091016762335],
+    "phase3_a1_max_gpu1_cross_run_cv_percent": 0.45429633337040726,
+    "phase3_baseline_gpu1_delta_percent_range": [-0.7913690972582876, -0.03060253910478483],
+    "phase3_baseline_max_gpu1_cross_run_cv_percent": 1.1230031738120831,
+    "end_to_end": [
+      {
+        "length": 2048,
+        "gpu0_baseline_step_ms": 7.609455823898315,
+        "gpu0_auto_step_ms": 6.481760025024414,
+        "gpu0_speedup": 1.1739798749907675,
+        "gpu1_baseline_step_ms": 7.691087961196899,
+        "gpu1_auto_step_ms": 6.453232049942017,
+        "gpu1_speedup": 1.191819525731452,
+        "gpu1_a1_hit_percent": 100.0
+      },
+      {
+        "length": 16384,
+        "gpu0_baseline_step_ms": 53.067007064819336,
+        "gpu0_auto_step_ms": 37.69009590148926,
+        "gpu0_speedup": 1.4079828080968741,
+        "gpu1_baseline_step_ms": 51.83686447143555,
+        "gpu1_auto_step_ms": 37.348222732543945,
+        "gpu1_speedup": 1.387933900968913,
+        "gpu1_a1_hit_percent": 100.0
+      },
+      {
+        "length": 65536,
+        "gpu0_baseline_step_ms": 321.9981384277344,
+        "gpu0_auto_step_ms": 142.23369598388672,
+        "gpu0_speedup": 2.2638667736245335,
+        "gpu1_baseline_step_ms": 322.2143249511719,
+        "gpu1_auto_step_ms": 142.0419692993164,
+        "gpu1_speedup": 2.2684445065119396,
+        "gpu1_a1_hit_percent": 100.0
+      },
+      {
+        "length": 12288,
+        "unsupported_fallback": true,
+        "gpu0_baseline_step_ms": 39.53948974609375,
+        "gpu0_auto_step_ms": 39.45686340332031,
+        "gpu1_baseline_step_ms": 38.67814254760742,
+        "gpu1_auto_step_ms": 39.2657585144043,
+        "gpu1_a1_hit_percent": 0.0
+      }
+    ],
+    "eligible_complete_step_max_absolute_gpu_delta_percent": 2.318,
+    "eligible_selected_backward_max_absolute_gpu_delta_percent": 2.822,
+    "memory_medians_identical_between_gpus": true
+  },
+  "integrity": {
+    "phase1_oracle_sha256": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "original_a1_sha256": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "remediated_a1_sha256": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "dispatcher_sha256": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "integration_sha256": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2",
+    "mean_pooling_sha256": "f19ce94dd86eaf1f8f892318277b1fa5250a7909b048918864632193ae8c0208",
+    "implementation_modified": false,
+    "cache_required": false,
+    "initial_triton_cache_was_empty": true,
+    "generated_untracked_files": ["__pycache__", ".pytest_cache"],
+    "declared_external_payload": "Phase 5A oracle/test files, checksum-identical to the source worktree"
+  },
+  "limitations": [
+    "The outer frozen commit does not embed the nested NSA repository or the post-freeze Phase 5A oracle payload.",
+    "The nested NSA integration and FLA compatibility commits are declared but are not advertised by their public remotes; exact checkout used the original local Git object stores. The mean-pooling patch itself is preserved in the outer frozen artifacts.",
+    "The isolated venv intentionally inherited the recorded research environment's binary packages through --system-site-packages; package versions were verified and dependency resolution was disabled.",
+    "The unsupported 12K fallback showed normal order-sensitive timing variance and no A1 dispatch; it is not an eligible A1 performance result."
+  ],
+  "raw_logs_directory": "results/phase5/reproduction-raw",
+  "timings_csv": "results/phase5/reproduction-timings.csv"
+}

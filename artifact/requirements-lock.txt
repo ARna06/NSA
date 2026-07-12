@@ -1,0 +1,10 @@
+# Phase 6 H100 SM90 research environment. Install the CUDA 12.8 PyTorch
+# wheels from the project's approved package index before using this file.
+torch==2.11.0+cu128
+triton==3.6.0
+transformers==4.48.3
+datasets==5.0.0
+einops==0.8.2
+ninja==1.13.0
+pytest==9.1.1
+numpy==2.4.6

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "artifact_scope": "H100 SM90 selected-attention A1 research prototype",
+  "outer_repository": {
+    "configured_remote": "git@github.com:ARna06/NSA.git",
+    "phase4_frozen_commit": "e0f60b81d8fd175c218b9c645c2c4b3b331f0496",
+    "phase6_branch": "phase6-portable-artifact",
+    "license": "research repository; bundled third-party source retains its own license",
+    "required": true
+  },
+  "git_dependencies": [
+    {
+      "name": "fla-org/native-sparse-attention",
+      "path": "fla-native-sparse-attention",
+      "configured_remote": "https://github.com/fla-org/native-sparse-attention.git",
+      "required_commit": "135cf9ab3aaa61e0b047679d51a79ecf714e8293",
+      "fetchable_from_configured_remote": false,
+      "fetch_probe_result": "upload-pack: not our ref",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "required_for": "selected-attention implementation, autograd integration, original FLA fallback",
+      "local_modifications": "commit 2e15b13 adds conservative A1 backward integration; commit 135cf9a updates the FLA helper gitlink",
+      "portable_source": "artifact/bundles/native-sparse-attention-135cf9a.bundle",
+      "portable_source_sha256": "8275ea33e492ef04be5e6fed58c85244d6abc43118d32fad3df57a5b310d912d"
+    },
+    {
+      "name": "fla-org/flash-linear-attention",
+      "path": "fla-native-sparse-attention/3rdparty/flash-linear-attention",
+      "configured_remote": "https://github.com/fla-org/flash-linear-attention",
+      "required_commit": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b",
+      "fetchable_from_configured_remote": false,
+      "fetch_probe_result": "upload-pack: not our ref",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "required_for": "shared mean-pooling helper and FLA utility imports",
+      "local_modifications": "Triton 3.6 compatibility patch changes only fla/ops/utils/pooling.py",
+      "portable_source": "artifact/bundles/flash-linear-attention-1db7dea.bundle",
+      "portable_source_sha256": "a564cc2a1fec3298969c11cebae775e30b8784bcbbfe0317b51d10013d72432f"
+    },
+    {
+      "name": "fla-org/native-sparse-attention upstream baseline",
+      "configured_remote": "https://github.com/fla-org/native-sparse-attention.git",
+      "required_commit": "bd67af59b90afa34b25f61d2922e612d10dba3bd",
+      "fetchable_from_configured_remote": true,
+      "license": "MIT",
+      "required_for": "ancestral unchanged FLA baseline",
+      "local_modifications": "none at this revision",
+      "contained_in": "artifact/bundles/native-sparse-attention-135cf9a.bundle"
+    },
+    {
+      "name": "fla-org/flame",
+      "configured_remote": "https://github.com/fla-org/flame.git",
+      "required_commit": "b3c9e3004517b5b9e15a5defcda0f0e9292d7118",
+      "fetchable_from_configured_remote": true,
+      "license": "MIT",
+      "required_for": "training-repository submodule only; not required by Phase 6 runtime or tests",
+      "local_modifications": "none",
+      "artifact_initialization": "optional and omitted"
+    },
+    {
+      "name": "pytorch/torchtitan",
+      "configured_remote": "https://github.com/pytorch/torchtitan.git",
+      "required_commit": "0da8901b1918fc21b5d43bbc693a120fc4281378",
+      "fetchable_from_configured_remote": true,
+      "license": "BSD-3-Clause",
+      "required_for": "upstream training submodule only; not required by Phase 6 runtime or tests",
+      "local_modifications": "none",
+      "artifact_initialization": "optional and omitted"
+    },
+    {
+      "name": "EleutherAI/lm-evaluation-harness",
+      "configured_remote": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "required_commit": "c8489857893959bd12a53c03b61291aad38c95f4",
+      "fetchable_from_configured_remote": true,
+      "license": "MIT",
+      "required_for": "nested training evaluation submodule only; not required by Phase 6 runtime or tests",
+      "local_modifications": "none",
+      "artifact_initialization": "optional and omitted"
+    }
+  ],
+  "runtime_dependencies": {
+    "os": "Rocky Linux 8.9 x86_64",
+    "python": "3.11.15",
+    "torch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "torch_cuda_runtime": "12.8",
+    "nvcc": "12.8.93",
+    "gcc": "8.5.0",
+    "driver": "570.124.06",
+    "gpu": "NVIDIA H100 NVL",
+    "compute_capability": "9.0",
+    "pinned_file": "artifact/requirements-lock.txt"
+  },
+  "required_environment_variables": {
+    "CUDA_VISIBLE_DEVICES": "exactly one H100 device; clean-room run used physical device 1",
+    "PYTHONPATH": "<artifact-root>/fla-native-sparse-attention:<artifact-root>",
+    "TRITON_CACHE_DIR": "new empty writable directory",
+    "GIT_ALTERNATE_OBJECT_DIRECTORIES": "must be unset",
+    "PYTHON_BIN": "optional explicit interpreter for artifact scripts"
+  },
+  "generated_files": [
+    {"pattern": "**/__pycache__", "required": false, "redistributed": false},
+    {"pattern": "**/.pytest_cache", "required": false, "redistributed": false},
+    {"pattern": "Triton compiler cache", "required": false, "redistributed": false},
+    {"pattern": "large profiler reports and compiler dumps", "required": false, "redistributed": false},
+    {"pattern": "results/phase6/clean-room-raw", "required": false, "redistributed": true, "contents": "small textual/JSON verification evidence only"}
+  ],
+  "phase5_verification_payload": {
+    "files": [
+      "phase5/__init__.py",
+      "phase5/chunked_oracle.py",
+      "phase5/test_chunked_oracle.py",
+      "phase5/run_exact_length.py"
+    ],
+    "required": true,
+    "provenance": "Phase 5A, added alongside rather than modifying the Phase 1 oracle"
+  }
+}
