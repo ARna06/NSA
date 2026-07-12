@@ -1,0 +1,23 @@
+mode,condition,automatic_path,forced_a1,evidence_or_reason
+auto,"B1,Hq64,Hkv4,GQA16,Dqk192,Dv128,B64,K16,T=2048,BF16,SM90 H100,contiguous,int64 tensor counts,unique causal IDs",a1,a1,Phase 4A supported and 23.8% faster
+auto,"same contract,T=4096",a1,a1,Phase 4A supported and faster
+auto,"same contract,T=8192",a1,a1,Phase 4A supported and faster
+auto,"same contract,T=16384",a1,a1,Phase 4A supported and faster
+auto,"same contract,T=32768",a1,a1,Phase 4A supported and faster
+auto,"same contract,T=65536",a1,a1,Phase 4A supported and faster
+auto,"T=2047,2049,65535,65537 or any other unmeasured length",baseline,error,Only six discrete lengths were proven
+auto,batch_size=2,baseline,error,Only uniform/fixed/sorted batch-2 controls were measured
+auto,GQA!=16 or Hq/Hkv!=(64/4),baseline,error,Outside production predicate
+auto,Dqk!=192 or Dv!=128,baseline,error,Neighboring dimensions were exploratory only
+auto,block_size!=64 or topk!=16,baseline,error,Neighboring values were exploratory only
+auto,non-BF16 q/k/v/o/do or non-FP32 lse,baseline,error,Outside Phase 4A contract
+auto,non-CUDA or capability!=9.0 or GPU name not H100,baseline,error,Only H100 SM90 was measured
+auto,scalar block_counts,baseline,error,A1 requires contiguous int64 tensor counts
+auto,noncontiguous tensor or non-BTHD layout,baseline,error,Layout was not proven
+auto,cu_seqlens/offsets present,baseline,error,Variable-length packing was not tested
+auto,duplicate active block IDs,baseline,error,Duplicates remain outside A1 contract
+auto,block_counts outside 1 through topk,error,error,Malformed input
+auto,negative/out-of-range/noncausal active block ID,error,error,Malformed input
+baseline,any structurally valid input,baseline,not applicable,Explicit research override
+a1,exact eligible contract,a1,a1,Explicit research override still validates uniqueness
+a1,any unsupported or duplicate input,error,error,Forced A1 never widens the contract
