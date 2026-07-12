@@ -1,0 +1,244 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.943 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.843 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.786 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.783 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.713 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.771 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.759 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.758 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 3.132 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.726 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.778 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.823 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 3.951 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 3.205 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.728 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.846 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.845 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.807 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.760 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.765 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.721 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.839 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.890 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.885 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 3.238 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.760 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.785 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.800 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 3.929 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 3.143 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 2.734 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'mean_pooling_bwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for mean_pooling_bwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 2.815 ms
+
+{
+  "backward_requested": true,
+  "chunk_size": 1,
+  "contiguous": true,
+  "dtype": "torch.bfloat16",
+  "forward_returned": true,
+  "shape": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "status": "pass",
+  "stride": [
+    1,
+    1,
+    1,
+    1
+  ]
+}

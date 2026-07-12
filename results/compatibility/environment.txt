@@ -1,0 +1,17 @@
+outer_branch=compat/triton36-mean-pooling
+outer_parent=e621f48091934592c3ac9d912dd29e1b02d2e1fd
+nested_branch=compat/triton36-mean-pooling
+nested_parent=2e15b13dcb6fa371f906ce077be2e17d6a93500f
+nested_compat_commit=135cf9ab3aaa61e0b047679d51a79ecf714e8293
+helper_branch=compat/triton36-mean-pooling
+helper_parent=7a21647cf63d8ac396947300b8777767067e6269
+helper_compat_commit=1db7dea53b612c70f9389a5e0d1833e76fda1f2b
+python=3.11.15
+pytorch=2.11.0+cu128
+triton=3.6.0
+triton_commit=unavailable-in-wheel-metadata
+cuda_runtime=12.8
+nvcc=12.8.93
+driver=570.124.06
+gpu=NVIDIA H100 NVL
+capability=9.0

@@ -1,0 +1,27 @@
+{
+  "backward_completed": true,
+  "backward_dispatch_reached": true,
+  "backward_requested": true,
+  "forward_completed": true,
+  "last_dispatch_decision": {
+    "mode": "auto",
+    "path": "a1",
+    "reasons": []
+  },
+  "mode": "auto",
+  "seed": 17,
+  "selected_forward_calls": 1,
+  "shape": {
+    "Dqk": 192,
+    "Dv": 128,
+    "GQA": 16,
+    "Hkv": 4,
+    "Hq": 64,
+    "batch": 1,
+    "block_size": 64,
+    "dtype": "torch.bfloat16",
+    "length": 2048,
+    "topk": 16
+  },
+  "status": "pass"
+}

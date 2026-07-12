@@ -1,0 +1,9 @@
+name,classification,length,query_heads,kv_heads,gqa_ratio,qk_dim,value_dim,block_size,topk,pattern,partial_causal_block,variable_counts,unsorted,duplicates,output_status,dq_status,dk_status,dv_status,output_max_rel_rmse,dq_max_rel_rmse,dk_max_rel_rmse,dv_max_rel_rmse
+gqa1_d64_b32_k4_uniform,unsupported_by_baseline,67,2,2,1,64,64,32,4,uniform,True,False,False,False,pass,pass,unsupported,unsupported,0.0018540244782343507,0.003103854600340128,,
+gqa2_d128_b64_k8_local,unsupported_by_baseline,131,4,2,2,128,96,64,8,local,True,False,True,False,pass,pass,unsupported,unsupported,0.0023156143724918365,0.0029918041545897722,,
+gqa4_d192_b32_k16_sink,unsupported_by_baseline,99,8,2,4,192,128,32,16,sink,True,False,False,False,pass,pass,unsupported,unsupported,0.0022675753571093082,0.0029451686423271894,,
+gqa8_d64_b64_k4_variable,unsupported_by_baseline,135,16,2,8,64,128,64,4,uniform,True,True,False,False,pass,pass,unsupported,unsupported,0.0018985712667927146,0.002585150534287095,,
+gqa16_d128_b32_k8_unsorted,supported_correct,101,32,2,16,128,64,32,8,local,True,True,True,False,pass,pass,pass,pass,0.00214886455796659,0.0030313036404550076,0.0034048401284962893,0.002591626485809684
+gqa16_d192_b64_k16_target_shape,supported_correct,193,64,4,16,192,128,64,16,sink,True,True,True,False,pass,pass,pass,pass,0.002344471402466297,0.0028877134900540113,0.0033413858618587255,0.0026731924153864384
+duplicate_multiset_b32,incorrect,73,16,1,16,64,64,32,8,uniform,True,True,True,True,pass,pass,fail,fail,0.0017044174019247293,0.002714007394388318,0.47556182742118835,0.4862481355667114
+duplicate_multiset_b64,incorrect,139,32,2,16,128,128,64,16,sink,True,False,True,True,pass,pass,fail,fail,0.0023467850405722857,0.0029244297184050083,0.4904019832611084,0.4940789043903351

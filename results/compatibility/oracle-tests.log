@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /home/scdlds_abhikrana/miniconda3/envs/research/bin/python
+cachedir: .pytest_cache
+rootdir: /home/scdlds_abhikrana/project-files/NSA
+plugins: anyio-4.14.1
+collecting ... collected 3 items
+
+../../../compatibility/test_mean_pooling_reference.py::test_fp64_gradcheck_full_and_partial_chunks PASSED [ 33%]
+../../../compatibility/test_mean_pooling_reference.py::test_fp64_gradcheck_variable_lengths_restart_chunks PASSED [ 66%]
+../../../compatibility/test_mean_pooling_reference.py::test_explicit_backward_gradient_and_partial_denominator PASSED [100%]
+
+============================== 3 passed in 1.70s ===============================

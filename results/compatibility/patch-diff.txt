@@ -1,0 +1,30 @@
+diff --git a/fla/ops/utils/pooling.py b/fla/ops/utils/pooling.py
+index 0dd9059b..eb6f148d 100644
+--- a/fla/ops/utils/pooling.py
++++ b/fla/ops/utils/pooling.py
+@@ -22,13 +22,15 @@ from fla.utils import autocast_custom_bwd, autocast_custom_fwd, input_guard
+     ],
+     key=['BT']
+ )
++# Triton 3.6 rejects arguments marked both constexpr and do_not_specialize;
++# T is intentionally runtime here so variable-length sequences share a kernel.
+ @triton.jit(do_not_specialize=['T'])
+ def mean_pooling_fwd_kernel(
+     x,
+     o,
+     offsets,
+     indices,
+-    T: tl.constexpr,
++    T,
+     H: tl.constexpr,
+     D: tl.constexpr,
+     BT: tl.constexpr,
+@@ -75,7 +77,7 @@ def mean_pooling_bwd_kernel(
+     dx,
+     offsets,
+     indices,
+-    T: tl.constexpr,
++    T,
+     H: tl.constexpr,
+     D: tl.constexpr,
+     BT: tl.constexpr,

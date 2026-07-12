@@ -1,0 +1,6 @@
+TRITON_KERNEL_DUMP=1 TRITON_DUMP_PTXAS_LOG=1 \
+TRITON_CACHE_DIR=$PWD/results/compatibility/minimal-reproducer/triton-cache \
+TRITON_DUMP_DIR=$PWD/results/compatibility/minimal-reproducer/triton-dump \
+CUDA_VISIBLE_DEVICES=0 PYTHONPATH=fla-native-sparse-attention:. \
+/home/scdlds_abhikrana/miniconda3/envs/research/bin/python \
+results/compatibility/minimal-reproducer/repro_mean_pooling.py
