@@ -1,0 +1,1051 @@
+{
+  "contract": {
+    "accumulation": "FP32 where implemented by FLA/A1",
+    "causal": true,
+    "dtype": "bfloat16",
+    "fixed_unique_indices": true,
+    "gradient_relative_rmse_threshold": 0.02,
+    "output_relative_rmse_threshold": 0.015,
+    "shape": "B1,Hq64,Hkv4,Dqk192,Dv128,B64,K16,T2048"
+  },
+  "multi_step": [
+    {
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "step": 0
+    },
+    {
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "step": 1
+    },
+    {
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "step": 2
+    }
+  ],
+  "negative_controls": [
+    {
+      "batch": 1,
+      "dispatch": {
+        "mode": "auto",
+        "path": "baseline",
+        "reasons": [
+          "sequence length is not one of the six Phase 4A lengths"
+        ],
+        "validation_cached": false
+      },
+      "duplicate": false,
+      "forward_backward_completed": true,
+      "length": 12288,
+      "name": "unsupported_length",
+      "status": "pass"
+    },
+    {
+      "batch": 2,
+      "dispatch": {
+        "mode": "auto",
+        "path": "baseline",
+        "reasons": [
+          "automatic A1 dispatch requires batch size 1"
+        ],
+        "validation_cached": false
+      },
+      "duplicate": false,
+      "forward_backward_completed": true,
+      "length": 2048,
+      "name": "batch_two",
+      "status": "pass"
+    },
+    {
+      "batch": 1,
+      "dispatch": {
+        "mode": "auto",
+        "path": "baseline",
+        "reasons": [
+          "duplicate active block IDs"
+        ],
+        "validation_cached": false
+      },
+      "duplicate": true,
+      "forward_backward_completed": true,
+      "length": 2048,
+      "name": "duplicate_active_blocks",
+      "status": "pass"
+    }
+  ],
+  "pass": true,
+  "single_step": [
+    {
+      "baseline_dispatch": {
+        "mode": "baseline",
+        "path": "baseline",
+        "reasons": [
+          "forced baseline"
+        ],
+        "validation_cached": false
+      },
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "seed": 17
+    },
+    {
+      "baseline_dispatch": {
+        "mode": "baseline",
+        "path": "baseline",
+        "reasons": [
+          "forced baseline"
+        ],
+        "validation_cached": false
+      },
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "seed": 41
+    },
+    {
+      "baseline_dispatch": {
+        "mode": "baseline",
+        "path": "baseline",
+        "reasons": [
+          "forced baseline"
+        ],
+        "validation_cached": false
+      },
+      "comparisons": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "metrics": {
+            "bias_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gain_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "gate_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "k_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "layer_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "loss": {
+              "absolute_error": 0.0,
+              "finite": true,
+              "pass": true,
+              "tolerance": 1e-05
+            },
+            "q_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "selected_output": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.015
+            },
+            "updated_bias": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "updated_gain": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            },
+            "v_gradient": {
+              "finite": true,
+              "pass": true,
+              "relative_rmse": 0.0,
+              "tolerance": 0.02
+            }
+          },
+          "pass": true
+        }
+      },
+      "pass": true,
+      "seed": 97
+    }
+  ],
+  "training_convergence_claimed": false
+}

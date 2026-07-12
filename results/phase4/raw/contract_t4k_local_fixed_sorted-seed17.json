@@ -1,0 +1,134 @@
+{
+  "batch": 1,
+  "benchmark": {
+    "a1_preprocess": {
+      "cv_percent": 0.2838776137313029,
+      "max_ms": 0.6304960250854492,
+      "mean_ms": 0.6286399960517883,
+      "median_ms": 0.6286399960517883,
+      "min_ms": 0.625823974609375,
+      "p95_ms": 0.6303552150726318,
+      "samples_ms": [
+        0.6304960250854492,
+        0.6297919750213623,
+        0.6284480094909668,
+        0.625823974609375,
+        0.6286399960517883
+      ],
+      "variance_ms2": 3.1846837309501552e-06
+    },
+    "a1_total": {
+      "cv_percent": 0.25912403366280873,
+      "max_ms": 5.778751850128174,
+      "mean_ms": 5.757446384429931,
+      "median_ms": 5.755743980407715,
+      "min_ms": 5.739808082580566,
+      "p95_ms": 5.775846290588379,
+      "samples_ms": [
+        5.778751850128174,
+        5.748703956604004,
+        5.755743980407715,
+        5.764224052429199,
+        5.739808082580566
+      ],
+      "variance_ms2": 0.0002225743920007517
+    },
+    "actual_length_finite": {
+      "dk": true,
+      "dq": true,
+      "dv": true
+    },
+    "baseline_preprocess": {
+      "cv_percent": 0.39767198156908345,
+      "max_ms": 0.37756800651550293,
+      "mean_ms": 0.37521920800209047,
+      "median_ms": 0.3749760091304779,
+      "min_ms": 0.37382400035858154,
+      "p95_ms": 0.3771776080131531,
+      "samples_ms": [
+        0.37756800651550293,
+        0.37561601400375366,
+        0.37382400035858154,
+        0.37411201000213623,
+        0.3749760091304779
+      ],
+      "variance_ms2": 2.226486732581634e-06
+    },
+    "baseline_total": {
+      "cv_percent": 0.38789137562239423,
+      "max_ms": 7.670464038848877,
+      "mean_ms": 7.650099182128907,
+      "median_ms": 7.665791988372803,
+      "min_ms": 7.599008083343506,
+      "p95_ms": 7.669555187225342,
+      "samples_ms": [
+        7.6493120193481445,
+        7.670464038848877,
+        7.599008083343506,
+        7.665791988372803,
+        7.665919780731201
+      ],
+      "variance_ms2": 0.0008805507243778265
+    },
+    "edge_count": 231424,
+    "workspace": {
+      "a1_explicit_persistent_bytes": 926736,
+      "a1_memory": {
+        "base_allocated_bytes": 318842368,
+        "base_reserved_bytes": 543162368,
+        "peak_allocated_bytes": 521217536,
+        "peak_incremental_allocated_bytes": 202375168,
+        "peak_incremental_reserved_bytes": 2097152,
+        "peak_reserved_bytes": 545259520
+      },
+      "baseline_explicit_bytes": 2097152,
+      "baseline_memory": {
+        "base_allocated_bytes": 318842368,
+        "base_reserved_bytes": 543162368,
+        "peak_allocated_bytes": 521217536,
+        "peak_incremental_allocated_bytes": 202375168,
+        "peak_incremental_reserved_bytes": 2097152,
+        "peak_reserved_bytes": 545259520
+      }
+    }
+  },
+  "block_size": 64,
+  "case_id": "contract_t4k_local_fixed_sorted",
+  "correctness": {
+    "errors": {
+      "dk": 0.0033057602122426033,
+      "dq": 0.0028859626036137342,
+      "dv": 0.002622886560857296,
+      "output": 0.002331484341993928
+    },
+    "finite": {
+      "dk": true,
+      "dq": true,
+      "dv": true,
+      "output": true
+    },
+    "length_evidence": "shape-equivalent partial-causal gate",
+    "oracle": "unchanged phase1.selected_attention_reference",
+    "oracle_length": 193,
+    "pass": true,
+    "requested_length": 4096
+  },
+  "count_mode": "fixed",
+  "family": "contract",
+  "fsa_applicable": false,
+  "gqa": 16,
+  "index_order": "sorted",
+  "length": 4096,
+  "pattern": "local",
+  "protocol": {
+    "cuda_events": true,
+    "samples": 5,
+    "warmups": 3
+  },
+  "qk_dim": 192,
+  "seed": 17,
+  "selector_supported": true,
+  "status": "measured",
+  "topk": 16,
+  "value_dim": 128
+}

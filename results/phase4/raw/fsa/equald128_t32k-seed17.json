@@ -1,0 +1,134 @@
+{
+  "benchmark": {
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.8461694869096812,
+        "max_ms": 1.295463000133168,
+        "median_ms": 1.285310005187057,
+        "min_ms": 1.2670029973378405,
+        "p80_ms": 1.293557601456996,
+        "p95_ms": 1.2949728006788064,
+        "samples_ms": [
+          1.2924719994771294,
+          1.280065996979829,
+          1.295463000133168,
+          1.2738809964503162,
+          1.2670029973378405,
+          1.285310005187057,
+          1.2938290019519627
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.8201997899207386,
+        "max_ms": 1.2825599908828735,
+        "median_ms": 1.2721920013427734,
+        "min_ms": 1.2543679475784302,
+        "p80_ms": 1.2802815914154053,
+        "p95_ms": 1.2823391914367677,
+        "samples_ms": [
+          1.2741119861602783,
+          1.2667200565338135,
+          1.2825599908828735,
+          1.2611520290374756,
+          1.2543679475784302,
+          1.2721920013427734,
+          1.281823992729187
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.11971108421561996,
+        "max_ms": 44.778800998756196,
+        "median_ms": 44.70037300052354,
+        "min_ms": 44.62586300360272,
+        "p80_ms": 44.727922198944725,
+        "p95_ms": 44.763856198551366,
+        "samples_ms": [
+          44.72898499807343,
+          44.778800998756196,
+          44.70037300052354,
+          44.62586300360272,
+          44.63998999563046,
+          44.72367100242991,
+          44.67617699992843
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 45.9856830057106,
+      "kernel_only": {
+        "cv_percent": 0.11572821630093509,
+        "max_ms": 44.76367950439453,
+        "median_ms": 44.68620681762695,
+        "min_ms": 44.6110725402832,
+        "p80_ms": 44.704863739013675,
+        "p95_ms": 44.74727325439453,
+        "samples_ms": [
+          44.688350677490234,
+          44.76367950439453,
+          44.68620681762695,
+          44.6110725402832,
+          44.62486267089844,
+          44.70899200439453,
+          44.66182327270508
+        ]
+      }
+    },
+    "workspace": {
+      "peak_allocated_bytes": 3100187648,
+      "peak_incremental_bytes": 1311250432,
+      "peak_reserved_bytes": 3686793216,
+      "persistent_bytes": 8296452
+    }
+  },
+  "case_id": "equald128_t32k",
+  "commit": "7ff144fd7ff485dc4220d439f31cc1708b64fef3",
+  "compatibility_patch": "results/phase2/comparison/fsa-compatibility.patch",
+  "correctness": {
+    "finite": {
+      "dk": true,
+      "dq": true,
+      "dv": true,
+      "output": true
+    },
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.05185413360595703,
+        "relative_rmse": 0.0032988954335451126
+      },
+      "dq": {
+        "max_abs_error": 0.0198974609375,
+        "relative_rmse": 0.0031044629868119955
+      },
+      "dv": {
+        "max_abs_error": 0.0677490234375,
+        "relative_rmse": 0.0028484894428402185
+      },
+      "output": {
+        "max_abs_error": 0.017086267471313477,
+        "relative_rmse": 0.0028530743438750505
+      }
+    },
+    "oracle": "unchanged phase1.selected_attention_reference",
+    "oracle_length": 193,
+    "pass": true
+  },
+  "implementation": "Flash Sparse Attention",
+  "seed": 17,
+  "shape": {
+    "Dqk": 128,
+    "Dv": 128,
+    "GQA": 16,
+    "batch": 1,
+    "block_size": 64,
+    "length": 32768,
+    "topk": 16
+  },
+  "status": "measured"
+}

@@ -1,0 +1,2 @@
+timestamp, name, uuid, temperature.gpu, pstate, utilization.gpu [%], memory.used [MiB], clocks.current.sm [MHz], clocks.current.memory [MHz], power.draw [W]
+2026/07/12 10:46:39.962, NVIDIA H100 NVL, GPU-67a75ed1-6bf2-4e50-97d4-46e6a73466af, 30, P0, 0 %, 14 MiB, 345 MHz, 2619 MHz, 60.40 W

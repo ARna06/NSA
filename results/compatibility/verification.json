@@ -1,0 +1,183 @@
+{
+  "classification": "COMPATIBILITY_FIX_VERIFIED",
+  "implementation_modified_during_verification": false,
+  "branch": "compat/triton36-mean-pooling",
+  "commits": {
+    "outer": "9771c42ac0a0be3d155224a0105f42ce1a6a7194",
+    "nested_nsa": "135cf9ab3aaa61e0b047679d51a79ecf714e8293",
+    "helper_parent_unpatched": "7a21647cf63d8ac396947300b8777767067e6269",
+    "helper_patched": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b",
+    "historical_upstream_equivalent": "0690a6f865a429a676dcb0cd38f84c484080f85a"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "pytorch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "cuda_runtime": "12.8",
+    "driver": "570.124.06",
+    "gpu": "NVIDIA H100 NVL",
+    "cuda_visible_devices": "0"
+  },
+  "checks": [
+    {
+      "id": 1,
+      "name": "original_failure_before_a1",
+      "status": "pass",
+      "evidence": "Exact helper parent in detached worktree produced CompilationError during ast_to_ttir; no A1/dispatcher frame and zero generated IR files."
+    },
+    {
+      "id": 2,
+      "name": "minimal_reproducer_independence",
+      "status": "pass",
+      "evidence": "Imports only JSON, traceback, torch, and fla.ops.utils.mean_pooling; no selected-attention or A1 reference."
+    },
+    {
+      "id": 3,
+      "name": "oracle_independence_and_validation",
+      "status": "pass",
+      "evidence": "PyTorch-only oracle; 2 FP64 gradchecks and exact analytical gradient test pass."
+    },
+    {
+      "id": 4,
+      "name": "specific_root_cause",
+      "status": "pass",
+      "evidence": "T is simultaneously tl.constexpr and listed in do_not_specialize; declaration-only Triton 3.6 reproduction fails at that construct."
+    },
+    {
+      "id": 5,
+      "name": "patch_scope",
+      "status": "pass",
+      "evidence": "Only fla/ops/utils/pooling.py changes: two T annotation removals and one compatibility comment."
+    },
+    {
+      "id": 6,
+      "name": "protected_hashes",
+      "status": "pass",
+      "evidence": "Phase 1 oracle, original/remediated A1, Track B, dispatcher, and selected-attention integration hashes all match the milestone."
+    },
+    {
+      "id": 7,
+      "name": "public_contract",
+      "status": "pass",
+      "evidence": "Public mean_pooling signature and mathematical/autograd behavior are unchanged."
+    },
+    {
+      "id": 8,
+      "name": "three_seed_forward_backward",
+      "status": "pass",
+      "evidence": "30/30 seed rows pass for seeds 17, 41, and 97; max output relative RMSE 9.94473978721544e-08; max dX relative RMSE 0.0."
+    },
+    {
+      "id": 9,
+      "name": "partial_and_boundary_blocks",
+      "status": "pass",
+      "evidence": "Full, partial, fixed-length, and packed variable-length boundary cases pass for BF16 and FP32."
+    },
+    {
+      "id": 10,
+      "name": "preflights_reach_beyond_helper",
+      "status": "pass",
+      "evidence": "Fresh baseline, auto, and A1 processes complete forward/backward, record one selected forward call, and reach backward dispatch."
+    },
+    {
+      "id": 11,
+      "name": "same_patch_and_environment",
+      "status": "pass",
+      "evidence": "All modes use the same executable, checkout, CUDA device, and common pooling helper before mode-specific backward dispatch."
+    },
+    {
+      "id": 12,
+      "name": "criteria_and_tolerances",
+      "status": "pass",
+      "evidence": "Protected Phase 1 sources and thresholds are unchanged; compatibility tests add a separate stricter threshold."
+    },
+    {
+      "id": 13,
+      "name": "environment_isolation",
+      "status": "pass",
+      "evidence": "Research environment versions match Phase 3; existing isolated Triton 3.4 environment was only invoked for declaration comparison; no packages were installed or replaced."
+    },
+    {
+      "id": 14,
+      "name": "regression_tests",
+      "status": "pass",
+      "evidence": "Phase 1 classifications unchanged; high-precision checks pass; 1 expected-failure test passes with 4 xfails; dispatcher 32/32 passes."
+    }
+  ],
+  "root_cause": {
+    "stage": "Triton AST-to-TTIR front-end validation",
+    "construct": "T: tl.constexpr combined with @triton.jit(do_not_specialize=['T'])",
+    "generated_ir_before_failure": false,
+    "a1_reached": false,
+    "selected_attention_reached": false
+  },
+  "correctness": {
+    "seeds": [17, 41, 97],
+    "cases": 10,
+    "seed_rows": 30,
+    "passed_seed_rows": 30,
+    "max_output_relative_rmse": 9.94473978721544e-08,
+    "max_input_gradient_relative_rmse": 0.0,
+    "all_finite": true,
+    "fp64_gradchecks_passed": 2,
+    "analytical_gradient_test_passed": true,
+    "upstream_pooling_tests_passed": 80
+  },
+  "regressions": {
+    "phase1_classifications": {
+      "supported_correct": 2,
+      "unsupported_by_baseline": 4,
+      "incorrect_duplicate_semantics": 2
+    },
+    "phase1_fp64_gradcheck": "pass",
+    "phase1_finite_differences": {
+      "fp64": "pass",
+      "fp32": "pass"
+    },
+    "phase1_expected_failures": {
+      "passed": 1,
+      "xfailed": 4
+    },
+    "dispatcher": {
+      "passed": 32
+    }
+  },
+  "preflights": {
+    "baseline": {
+      "status": "pass",
+      "forward_completed": true,
+      "backward_completed": true,
+      "selected_forward_calls": 1,
+      "backward_dispatch_reached": true,
+      "selected_path": "baseline"
+    },
+    "auto": {
+      "status": "pass",
+      "forward_completed": true,
+      "backward_completed": true,
+      "selected_forward_calls": 1,
+      "backward_dispatch_reached": true,
+      "selected_path": "a1"
+    },
+    "a1": {
+      "status": "pass",
+      "forward_completed": true,
+      "backward_completed": true,
+      "selected_forward_calls": 1,
+      "backward_dispatch_reached": true,
+      "selected_path": "a1"
+    }
+  },
+  "protected_sha256": {
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "track_b": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee",
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "selected_attention_integration": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2"
+  },
+  "limitations": [
+    "The Triton wheel does not expose an exact Triton source commit.",
+    "The declaration-only reproducer catches the expected compiler exception and exits normally; verification uses its error payload and absence of IR, not process exit status."
+  ]
+}

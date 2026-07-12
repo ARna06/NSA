@@ -1,0 +1,27 @@
+Primary matrix (research environment, CUDA device 0):
+
+CUDA_VISIBLE_DEVICES=0 PYTHONPATH=fla-native-sparse-attention:. \
+  /home/scdlds_abhikrana/miniconda3/envs/research/bin/python \
+  -m phase4.run_generalization --output-dir results/phase4
+
+FSA equal-D comparator (isolated FSA environment, CUDA device 0):
+
+CUDA_VISIBLE_DEVICES=0 PYTHONPATH=third_party/Flash-Sparse-Attention:. \
+  /home/scdlds_abhikrana/miniconda3/envs/nsa-phase2c-fsa/bin/python \
+  -m phase4.run_fsa_comparator --output-dir results/phase4/raw/fsa
+
+Final aggregation and strongest-baseline classification:
+
+CUDA_VISIBLE_DEVICES=0 PYTHONPATH=fla-native-sparse-attention:. \
+  /home/scdlds_abhikrana/miniconda3/envs/research/bin/python \
+  -m phase4.run_generalization --output-dir results/phase4 --aggregate-only
+
+PYTHONPATH=fla-native-sparse-attention:. \
+  /home/scdlds_abhikrana/miniconda3/envs/research/bin/python \
+  -m phase4.summarize --results-dir results/phase4
+
+Protocol: seeds 17, 41, and 97; three warmups; five synchronized CUDA-event
+samples per seed and implementation. Each raw JSON records timing samples,
+correctness metrics, finite checks, explicit workspace, and peak allocated and
+reserved memory. FSA uses its isolated environment and seven post-warmup
+samples, matching the independently verified Phase 2C adapter methodology.

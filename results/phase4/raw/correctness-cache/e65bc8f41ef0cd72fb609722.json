@@ -1,0 +1,19 @@
+{
+  "errors": {
+    "dk": 0.0033091253135353327,
+    "dq": 0.00288631790317595,
+    "dv": 0.002622883999720216,
+    "output": 0.0023299874737858772
+  },
+  "finite": {
+    "dk": true,
+    "dq": true,
+    "dv": true,
+    "output": true
+  },
+  "length_evidence": "shape-equivalent partial-causal gate",
+  "oracle": "unchanged phase1.selected_attention_reference",
+  "oracle_length": 193,
+  "pass": true,
+  "requested_length": 2048
+}

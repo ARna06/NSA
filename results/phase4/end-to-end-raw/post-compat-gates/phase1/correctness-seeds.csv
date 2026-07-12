@@ -1,0 +1,433 @@
+name,seed,component,status,relative_rmse,max_abs_error,error
+gqa1_d64_b32_k4_uniform,17,output,pass,0.0018122988985851407,0.006867170333862305,
+gqa1_d64_b32_k4_uniform,17,dq,pass,0.002802092581987381,0.00926506519317627,
+gqa1_d64_b32_k4_uniform,17,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa1_d64_b32_k4_uniform,17,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa1_d64_b32_k4_uniform,41,output,pass,0.0018484925385564566,0.006430149078369141,
+gqa1_d64_b32_k4_uniform,41,dq,pass,0.0027463180013000965,0.006434440612792969,
+gqa1_d64_b32_k4_uniform,41,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa1_d64_b32_k4_uniform,41,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa1_d64_b32_k4_uniform,97,output,pass,0.0018540244782343507,0.0051152706146240234,
+gqa1_d64_b32_k4_uniform,97,dq,pass,0.003103854600340128,0.011976778507232666,
+gqa1_d64_b32_k4_uniform,97,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa1_d64_b32_k4_uniform,97,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,17,output,pass,0.002278517698869109,0.00767207145690918,
+gqa2_d128_b64_k8_local,17,dq,pass,0.0029040523804724216,0.008882641792297363,
+gqa2_d128_b64_k8_local,17,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,17,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,41,output,pass,0.0023156143724918365,0.007646799087524414,
+gqa2_d128_b64_k8_local,41,dq,pass,0.002885895548388362,0.007636070251464844,
+gqa2_d128_b64_k8_local,41,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,41,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,97,output,pass,0.002261307556182146,0.0070590972900390625,
+gqa2_d128_b64_k8_local,97,dq,pass,0.0029918041545897722,0.008854866027832031,
+gqa2_d128_b64_k8_local,97,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa2_d128_b64_k8_local,97,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,17,output,pass,0.0022138364147394896,0.007037639617919922,
+gqa4_d192_b32_k16_sink,17,dq,pass,0.002900470746681094,0.006996750831604004,
+gqa4_d192_b32_k16_sink,17,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,17,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,41,output,pass,0.0022675753571093082,0.00709223747253418,
+gqa4_d192_b32_k16_sink,41,dq,pass,0.0029451686423271894,0.008280634880065918,
+gqa4_d192_b32_k16_sink,41,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,41,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,97,output,pass,0.002261165762320161,0.007417440414428711,
+gqa4_d192_b32_k16_sink,97,dq,pass,0.0029082216788083315,0.013323307037353516,
+gqa4_d192_b32_k16_sink,97,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa4_d192_b32_k16_sink,97,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,17,output,pass,0.001802770420908928,0.008099794387817383,
+gqa8_d64_b64_k4_variable,17,dq,pass,0.0025595477782189846,0.015395641326904297,
+gqa8_d64_b64_k4_variable,17,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,17,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,41,output,pass,0.0018985712667927146,0.007883071899414062,
+gqa8_d64_b64_k4_variable,41,dq,pass,0.002585150534287095,0.017493247985839844,
+gqa8_d64_b64_k4_variable,41,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,41,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,97,output,pass,0.0018620919436216354,0.00818014144897461,
+gqa8_d64_b64_k4_variable,97,dq,pass,0.0025742340367287397,0.0160067081451416,
+gqa8_d64_b64_k4_variable,97,dk,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa8_d64_b64_k4_variable,97,dv,unsupported,,,"CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16"
+gqa16_d128_b32_k8_unsorted,17,output,pass,0.0020482216496020555,0.011229515075683594,
+gqa16_d128_b32_k8_unsorted,17,dq,pass,0.002971689449623227,0.012700080871582031,
+gqa16_d128_b32_k8_unsorted,17,dk,pass,0.003387007163837552,0.026408672332763672,
+gqa16_d128_b32_k8_unsorted,17,dv,pass,0.002387127373367548,0.03489208221435547,
+gqa16_d128_b32_k8_unsorted,41,output,pass,0.0021470291540026665,0.00914311408996582,
+gqa16_d128_b32_k8_unsorted,41,dq,pass,0.0030313036404550076,0.012936830520629883,
+gqa16_d128_b32_k8_unsorted,41,dk,pass,0.0034048401284962893,0.021029949188232422,
+gqa16_d128_b32_k8_unsorted,41,dv,pass,0.002591626485809684,0.06311798095703125,
+gqa16_d128_b32_k8_unsorted,97,output,pass,0.00214886455796659,0.010083675384521484,
+gqa16_d128_b32_k8_unsorted,97,dq,pass,0.0029576208908110857,0.009055852890014648,
+gqa16_d128_b32_k8_unsorted,97,dk,pass,0.0033658689353615046,0.024243593215942383,
+gqa16_d128_b32_k8_unsorted,97,dv,pass,0.0025260543916374445,0.06332778930664062,
+gqa16_d192_b64_k16_target_shape,17,output,pass,0.002333036856725812,0.00890660285949707,
+gqa16_d192_b64_k16_target_shape,17,dq,pass,0.0028857532888650894,0.011477723717689514,
+gqa16_d192_b64_k16_target_shape,17,dk,pass,0.003310795873403549,0.029051780700683594,
+gqa16_d192_b64_k16_target_shape,17,dv,pass,0.002622865606099367,0.05715179443359375,
+gqa16_d192_b64_k16_target_shape,41,output,pass,0.002305832924321294,0.010668516159057617,
+gqa16_d192_b64_k16_target_shape,41,dq,pass,0.0028877134900540113,0.0095292329788208,
+gqa16_d192_b64_k16_target_shape,41,dk,pass,0.0033413858618587255,0.02805042266845703,
+gqa16_d192_b64_k16_target_shape,41,dv,pass,0.0026731924153864384,0.04451274871826172,
+gqa16_d192_b64_k16_target_shape,97,output,pass,0.002344471402466297,0.009603500366210938,
+gqa16_d192_b64_k16_target_shape,97,dq,pass,0.0028839928563684225,0.011112689971923828,
+gqa16_d192_b64_k16_target_shape,97,dk,pass,0.003324098652228713,0.033598899841308594,
+gqa16_d192_b64_k16_target_shape,97,dv,pass,0.0026474143378436565,0.046375274658203125,
+duplicate_multiset_b32,17,output,pass,0.0016491314163431525,0.008399009704589844,
+duplicate_multiset_b32,17,dq,pass,0.0026199950370937586,0.010220527648925781,
+duplicate_multiset_b32,17,dk,fail,0.46867048740386963,3.911712646484375,
+duplicate_multiset_b32,17,dv,fail,0.47934508323669434,8.441373825073242,
+duplicate_multiset_b32,41,output,pass,0.0017024051630869508,0.008371114730834961,
+duplicate_multiset_b32,41,dq,pass,0.0027140069287270308,0.011054664850234985,
+duplicate_multiset_b32,41,dk,fail,0.4583415985107422,2.8831214904785156,
+duplicate_multiset_b32,41,dv,fail,0.4788709282875061,7.95556640625,
+duplicate_multiset_b32,97,output,pass,0.0017044174019247293,0.008920907974243164,
+duplicate_multiset_b32,97,dq,pass,0.002642176579684019,0.012253761291503906,
+duplicate_multiset_b32,97,dk,fail,0.47556182742118835,3.687276840209961,
+duplicate_multiset_b32,97,dv,fail,0.486248254776001,6.735301971435547,
+duplicate_multiset_b64,17,output,pass,0.002274994971230626,0.009326934814453125,
+duplicate_multiset_b64,17,dq,pass,0.0029061725363135338,0.013555288314819336,
+duplicate_multiset_b64,17,dk,fail,0.4901372194290161,5.251241683959961,
+duplicate_multiset_b64,17,dv,fail,0.493860125541687,7.306641578674316,
+duplicate_multiset_b64,41,output,pass,0.0023467850405722857,0.007820844650268555,
+duplicate_multiset_b64,41,dq,pass,0.002886612666770816,0.010088682174682617,
+duplicate_multiset_b64,41,dk,fail,0.4904019832611084,4.732414245605469,
+duplicate_multiset_b64,41,dv,fail,0.4940789043903351,9.05604362487793,
+duplicate_multiset_b64,97,output,pass,0.00230129761621356,0.008843660354614258,
+duplicate_multiset_b64,97,dq,pass,0.0029244297184050083,0.01720985770225525,
+duplicate_multiset_b64,97,dk,fail,0.4898068308830261,3.9738712310791016,
+duplicate_multiset_b64,97,dv,fail,0.4933038353919983,9.987716674804688,

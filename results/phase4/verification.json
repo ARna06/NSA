@@ -1,0 +1,180 @@
+{
+  "classification": "RESEARCH-PROTOTYPE",
+  "implementation_modified_during_verification": false,
+  "audit": [
+    {
+      "id": 1,
+      "name": "phase3_success_reproducible",
+      "status": "pass",
+      "evidence": "Milestone checksums verify; fresh 17-pass/4-xfail suite and three-run 64K workspace protocol reproduce the SUCCESS checkpoint."
+    },
+    {
+      "id": 2,
+      "name": "no_a1_tuning_during_generalization",
+      "status": "pass",
+      "evidence": "Original and remediated A1 hashes match Phase 3; post-checkpoint source diffs are empty; matrix was registered before measurement."
+    },
+    {
+      "id": 3,
+      "name": "supported_shapes_oracle",
+      "status": "pass_with_limitation",
+      "evidence": "72/72 configurations and 216/216 seed gates pass the unchanged oracle, but all oracle comparisons use T=193 shape-equivalent partial-causal inputs rather than each requested full length."
+    },
+    {
+      "id": 4,
+      "name": "predicate_within_measured_support",
+      "status": "pass",
+      "evidence": "Predicate is a strict subset of Phase 4A: exact paper dimensions/layout/dtypes/device, B1, six exact lengths, tensor counts, unique causal active IDs; batch 2 and exploratory shapes excluded."
+    },
+    {
+      "id": 5,
+      "name": "unsupported_and_duplicate_handling",
+      "status": "pass",
+      "evidence": "Automatic fallback and forced-A1 rejection are explicit; malformed inputs raise ValueError; fresh dispatcher suite passes 32/32."
+    },
+    {
+      "id": 6,
+      "name": "baseline_callable",
+      "status": "pass",
+      "evidence": "Original parallel_nsa_bwd body is unchanged and fresh forced-baseline integration runs complete on the baseline path."
+    },
+    {
+      "id": 7,
+      "name": "dispatch_overhead_included",
+      "status": "pass",
+      "evidence": "Phase 4C selected-backward event wraps dispatched backward; complete-step includes it. Cold/cached overhead is also reported separately."
+    },
+    {
+      "id": 8,
+      "name": "end_to_end_changes_only_selected_backward",
+      "status": "pass",
+      "evidence": "Mode context changes only backward dispatch; data, forward, pooling, gate, loss, affine, optimizer, and instrumentation are shared."
+    },
+    {
+      "id": 9,
+      "name": "compilation_warmup_excluded",
+      "status": "pass",
+      "evidence": "Phase 4A and 4C source and raw protocols record three warmups before post-warmup CUDA-event samples."
+    },
+    {
+      "id": 10,
+      "name": "workspace_and_preprocessing_included",
+      "status": "pass",
+      "evidence": "Reverse-map/delta construction is inside total; Phase 4C includes mean pooling, dispatch, backward, peak allocated/reserved memory, and persistent map bytes."
+    },
+    {
+      "id": 11,
+      "name": "raw_samples_and_environment",
+      "status": "pass",
+      "evidence": "264 Phase 4A raw JSON files and Phase 4C raw sample records exist with verified checksum manifests and matching environment metadata."
+    },
+    {
+      "id": 12,
+      "name": "counter_claim_integrity",
+      "status": "pass",
+      "evidence": "Phase 4 explicitly leaves achieved occupancy, tensor utilization, cache, and warp-stall metrics unmeasured; no modeled value is presented as measured."
+    }
+  ],
+  "phase3_reproduction": {
+    "checkpoint_commit": "49e570b59147229be132de7d86a4594a92f1aa67",
+    "milestone_checksum_files_verified": 4,
+    "focused_tests_passed": 17,
+    "expected_xfails": 4,
+    "workspace_ceiling_bytes": 3238002688,
+    "baseline_workspace_runs_passed": 3,
+    "deferred_a1_workspace_runs_passed": 3,
+    "original_a1_workspace_runs_failed_as_expected": 3
+  },
+  "generalization": {
+    "registered_before_measurement": true,
+    "production_configurations": 72,
+    "production_seed_rows": 216,
+    "passed_seed_rows": 216,
+    "seeds": [17, 41, 97],
+    "requested_lengths": [2048, 4096, 8192, 16384, 32768, 65536],
+    "oracle_length": 193,
+    "full_requested_length_oracle_materialized": false,
+    "all_requested_length_results_finite": true,
+    "maximum_relative_rmse": {
+      "output": 0.0023644736502319574,
+      "dq": 0.002914274577051401,
+      "dk": 0.003356123808771372,
+      "dv": 0.002664664527401328
+    }
+  },
+  "dispatch": {
+    "fresh_tests_passed": 32,
+    "supported_lengths": [2048, 4096, 8192, 16384, 32768, 65536],
+    "predicate_broader_than_measured_support": false,
+    "baseline_callable": true,
+    "duplicates_auto_fallback": true,
+    "duplicates_forced_a1_rejected": true,
+    "unsupported_auto_fallback": true,
+    "malformed_inputs_fail_clearly": true
+  },
+  "independent_end_to_end_rerun": {
+    "warmups": 3,
+    "measured_repetitions": 3,
+    "correctness_pass": true,
+    "single_step_seeds": 3,
+    "stability_steps": 3,
+    "negative_controls": 3,
+    "timings": [
+      {
+        "length": 2048,
+        "baseline_step_ms": 7.64463996887207,
+        "auto_step_ms": 6.513951778411865,
+        "speedup": 1.173579453597962,
+        "a1_hit_percent": 100.0
+      },
+      {
+        "length": 16384,
+        "baseline_step_ms": 52.424129486083984,
+        "auto_step_ms": 37.868831634521484,
+        "speedup": 1.38436089056135,
+        "a1_hit_percent": 100.0
+      },
+      {
+        "length": 65536,
+        "baseline_step_ms": 322.7966003417969,
+        "auto_step_ms": 142.3205108642578,
+        "speedup": 2.26809613302803,
+        "a1_hit_percent": 100.0
+      },
+      {
+        "length": 12288,
+        "unsupported_fallback": true,
+        "a1_hit_percent": 0.0
+      }
+    ],
+    "other_gpu_processes": []
+  },
+  "environment": {
+    "python": "3.11.15",
+    "pytorch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "cuda_runtime": "12.8",
+    "driver": "570.124.06",
+    "gpu": "NVIDIA H100 NVL",
+    "capability": [9, 0],
+    "cuda_visible_devices": "0"
+  },
+  "protected_sha256": {
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "track_b": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee",
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "selected_attention_integration": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2"
+  },
+  "limitations": [
+    "All production-factorial oracle gates use T=193 shape-equivalent partial-causal inputs rather than full dispatched lengths.",
+    "The end-to-end unit is the broad parallel_nsa training workload, not the higher-level NativeSparseAttention module, which cannot express Dqk192/Dv128.",
+    "Protected GPU counters remain unavailable; affected hardware metrics remain unmeasured.",
+    "Dispatcher and A1 remain explicitly scoped research modules."
+  ],
+  "production_candidate": false,
+  "correctness_regression": false,
+  "needs_narrower_dispatch": false,
+  "performance_is_end_to_end_for_evaluated_workload": true
+}

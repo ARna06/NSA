@@ -1,0 +1,106 @@
+{
+  "batch": 2,
+  "benchmark": {
+    "a1_total": {
+      "cv_percent": 0.6945364000933636,
+      "max_ms": 90.54905700683594,
+      "mean_ms": 89.78087158203125,
+      "median_ms": 89.84815979003906,
+      "min_ms": 88.95814514160156,
+      "p95_ms": 90.46947326660157,
+      "samples_ms": [
+        88.95814514160156,
+        90.15113830566406,
+        89.39785766601562,
+        90.54905700683594,
+        89.84815979003906
+      ],
+      "variance_ms2": 0.3888281130231917
+    },
+    "accounting": {
+      "a1_delta_and_reverse_map_inside_total": true,
+      "baseline_delta_and_mask_inside_total": true
+    },
+    "actual_length_finite": {
+      "dk": true,
+      "dq": true,
+      "dv": true
+    },
+    "baseline_total": {
+      "cv_percent": 0.6218768487074626,
+      "max_ms": 180.834716796875,
+      "mean_ms": 178.9209014892578,
+      "median_ms": 178.62042236328125,
+      "min_ms": 177.9844207763672,
+      "p95_ms": 180.4274139404297,
+      "samples_ms": [
+        178.62042236328125,
+        178.79820251464844,
+        180.834716796875,
+        178.3667449951172,
+        177.9844207763672
+      ],
+      "variance_ms2": 1.2380293302005156
+    },
+    "edge_count": 4132864,
+    "workspace": {
+      "a1_explicit_persistent_bytes": 16547872,
+      "a1_memory": {
+        "base_allocated_bytes": 4146086400,
+        "base_reserved_bytes": 4297064448,
+        "peak_allocated_bytes": 7384089088,
+        "peak_incremental_allocated_bytes": 3238002688,
+        "peak_incremental_reserved_bytes": 3221225472,
+        "peak_reserved_bytes": 7518289920
+      },
+      "baseline_explicit_bytes": 150994944,
+      "baseline_memory": {
+        "base_allocated_bytes": 4146086400,
+        "base_reserved_bytes": 4297064448,
+        "peak_allocated_bytes": 7384089088,
+        "peak_incremental_allocated_bytes": 3238002688,
+        "peak_incremental_reserved_bytes": 3221225472,
+        "peak_reserved_bytes": 7518289920
+      }
+    }
+  },
+  "block_size": 64,
+  "case_id": "batch2_t32k_uniform_fixed_sorted",
+  "correctness": {
+    "errors": {
+      "dk": 0.0032740721944719553,
+      "dq": 0.0028634064365178347,
+      "dv": 0.002633122494444251,
+      "output": 0.0023185887839645147
+    },
+    "finite": {
+      "dk": true,
+      "dq": true,
+      "dv": true,
+      "output": true
+    },
+    "length_evidence": "shape-equivalent partial-causal gate",
+    "oracle": "unchanged phase1.selected_attention_reference",
+    "oracle_length": 193,
+    "pass": true,
+    "requested_length": 32768
+  },
+  "count_mode": "fixed",
+  "family": "batch",
+  "fsa_applicable": false,
+  "gqa": 16,
+  "index_order": "sorted",
+  "length": 32768,
+  "pattern": "uniform",
+  "protocol": {
+    "cuda_events": true,
+    "samples": 5,
+    "warmups": 3
+  },
+  "qk_dim": 192,
+  "seed": 17,
+  "selector_supported": true,
+  "status": "measured",
+  "topk": 16,
+  "value_dim": 128
+}
