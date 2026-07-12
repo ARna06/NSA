@@ -20,7 +20,8 @@
   },
   "bundles": {
     "artifact/bundles/native-sparse-attention-135cf9a.bundle": "8275ea33e492ef04be5e6fed58c85244d6abc43118d32fad3df57a5b310d912d",
-    "artifact/bundles/flash-linear-attention-1db7dea.bundle": "a564cc2a1fec3298969c11cebae775e30b8784bcbbfe0317b51d10013d72432f"
+    "artifact/bundles/flash-linear-attention-1db7dea.bundle": "a564cc2a1fec3298969c11cebae775e30b8784bcbbfe0317b51d10013d72432f",
+    "results/phase6/release/nsa-a1-phase6-69b35d7.bundle": "3e9e4da3332394da62d541229f115494b02219db22f1fb9ab897aecf6ba1a68b"
   },
   "phase5_oracle_payload": {
     "phase5/__init__.py": "46e192bda87593a702e04dab7a7c260f864f84984f3ce95675ec46e328c475ef",
@@ -31,9 +32,13 @@
   "packaging_scripts": {
     "artifact/reconstruct_dependencies.sh": "4992d16415593519b3e94ae375531427d6567133aa71ea22b7d600871bc400d1",
     "artifact/run.sh": "ae4fce85934d97f5a80de73ab50683c45b82a19144a7d3b7eb684d70b7059ee9",
-    "artifact/verify_environment.py": "7867fb2728df76524d9c1413e092501f20843a1144c9ee413175e4c53e863390",
+    "artifact/verify_environment.py": "7551f71c0113da29fc49457378468e2988f5513b8c6e5194c9faa2b05d0c3f09",
     "artifact/verify_artifact.py": "2bdc1646f0ce297ca59fac51a8152e28983998b09102e42490727223afeb6562",
     "artifact/requirements-lock.txt": "05965b22287d17e0709a145d30a5863ceb74434cce445436e2c1df8c6d2ab1e3"
+  },
+  "important_artifacts": {
+    "ARTIFACT.md": "4fcf7a2550b7c9689767e6deb3febf43b5ce8c0f8d7a8151a1ed768697800952",
+    "results/phase4/dispatch-decision-table.csv": "b4ea02555d8b0cc466da4bcb17b11ef730818a645040a45fe0b964408820fa56"
   },
   "implementation_hashes_unchanged": true
 }

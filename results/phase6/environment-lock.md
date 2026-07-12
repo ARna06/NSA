@@ -32,6 +32,7 @@ capability.
 ```bash
 export CUDA_VISIBLE_DEVICES=1
 export PYTHON_BIN=/path/to/python3.11
+export NVCC=/path/to/cuda-12.8/bin/nvcc
 export TRITON_CACHE_DIR=/new/empty/directory
 unset GIT_ALTERNATE_OBJECT_DIRECTORIES
 ```

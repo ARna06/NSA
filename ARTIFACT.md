@@ -37,6 +37,7 @@ Expose exactly one H100 and point to the pinned interpreter:
 ```bash
 export CUDA_VISIBLE_DEVICES=1
 export PYTHON_BIN=/path/to/python3.11
+export NVCC=/path/to/cuda-12.8/bin/nvcc
 export TRITON_CACHE_DIR=/new/empty/triton-cache
 unset GIT_ALTERNATE_OBJECT_DIRECTORIES
 ```

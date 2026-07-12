@@ -5,6 +5,9 @@
     "configured_remote": "git@github.com:ARna06/NSA.git",
     "phase4_frozen_commit": "e0f60b81d8fd175c218b9c645c2c4b3b331f0496",
     "phase6_branch": "phase6-portable-artifact",
+    "portable_checkpoint": "69b35d7180b52f4c27086a792e4692f87efa1e52",
+    "portable_source": "results/phase6/release/nsa-a1-phase6-69b35d7.bundle",
+    "portable_source_sha256": "3e9e4da3332394da62d541229f115494b02219db22f1fb9ab897aecf6ba1a68b",
     "license": "research repository; bundled third-party source retains its own license",
     "required": true
   },
@@ -95,6 +98,7 @@
     "CUDA_VISIBLE_DEVICES": "exactly one H100 device; clean-room run used physical device 1",
     "PYTHONPATH": "<artifact-root>/fla-native-sparse-attention:<artifact-root>",
     "TRITON_CACHE_DIR": "new empty writable directory",
+    "NVCC": "path to the CUDA 12.8.93 nvcc executable",
     "GIT_ALTERNATE_OBJECT_DIRECTORIES": "must be unset",
     "PYTHON_BIN": "optional explicit interpreter for artifact scripts"
   },
