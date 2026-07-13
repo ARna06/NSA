@@ -1,0 +1,28 @@
+/tmp/nsa-phase6-cleanroom-69b35d7/repo/artifact/bundles/native-sparse-attention-135cf9a.bundle is okay
+/tmp/nsa-phase6-cleanroom-69b35d7/repo/artifact/bundles/flash-linear-attention-1db7dea.bundle is okay
+Cloning into '/tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention'...
+Cloning into '/tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention/3rdparty/flash-linear-attention'...
+Migrating git directory of '3rdparty/flash-linear-attention' from
+'/tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention/3rdparty/flash-linear-attention/.git' to
+'/tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention/.git/modules/3rdparty/flash-linear-attention'
+Obtaining file:///tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: native_sparse_attention
+  Building editable for native_sparse_attention (pyproject.toml): started
+  Building editable for native_sparse_attention (pyproject.toml): finished with status 'done'
+  Created wheel for native_sparse_attention: filename=native_sparse_attention-0.1-0.editable-py3-none-any.whl size=6803 sha256=7c6b72e79e0b2cfa2ed6520b09be7cb5eef8e70f9dd05aef167e7099a9a670fa
+  Stored in directory: /tmp/pip-ephem-wheel-cache-xot49_w_/wheels/f4/74/53/f9769b0db1384d978c836693d84c757efb737b7e102e047978
+Successfully built native_sparse_attention
+Installing collected packages: native_sparse_attention
+  Attempting uninstall: native_sparse_attention
+    Found existing installation: native_sparse_attention 0.1
+    Not uninstalling native-sparse-attention at /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages, outside environment /tmp/nsa-phase6-cleanroom-69b35d7/venv
+    Can't uninstall 'native_sparse_attention'. No files were found to uninstall.
+Successfully installed native_sparse_attention-0.1
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: /tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python -m pip install --upgrade pip
+DEPENDENCIES_RECONSTRUCTED NSA=135cf9ab3aaa61e0b047679d51a79ecf714e8293 FLA=1db7dea53b612c70f9389a5e0d1833e76fda1f2b TARGET=/tmp/nsa-phase6-cleanroom-69b35d7/repo/fla-native-sparse-attention

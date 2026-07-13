@@ -1,0 +1,10 @@
+{"case_id": "equal_d128_gqa1_t8k_uniform_fixed", "total_ms": 8.300543785095215, "dk_dv_ms": 4.294623851776123}
+{"case_id": "equal_d128_gqa2_t8k_uniform_fixed", "total_ms": 8.313247680664062, "dk_dv_ms": 4.32857608795166}
+{"case_id": "equal_d128_gqa4_t8k_uniform_fixed", "total_ms": 8.41875171661377, "dk_dv_ms": 4.302464008331299}
+{"case_id": "equal_d128_gqa8_t8k_uniform_fixed", "total_ms": 8.466527938842773, "dk_dv_ms": 4.257728099822998}
+{"case_id": "equal_d128_gqa1_t32k_uniform_fixed", "total_ms": 26.60825538635254, "dk_dv_ms": 11.251615524291992}
+{"case_id": "equal_d128_gqa2_t32k_uniform_fixed", "total_ms": 26.857919692993164, "dk_dv_ms": 11.251775741577148}
+{"case_id": "equal_d128_gqa4_t32k_uniform_fixed", "total_ms": 27.12704086303711, "dk_dv_ms": 11.323200225830078}
+{"case_id": "equal_d128_gqa8_t32k_uniform_fixed", "total_ms": 28.044607162475586, "dk_dv_ms": 11.476544380187988}
+
+exit_status=0

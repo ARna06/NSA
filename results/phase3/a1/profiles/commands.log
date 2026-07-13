@@ -1,0 +1,4 @@
+CUDA_VISIBLE_DEVICES=0 nsys profile ... python -m phase3.a1.profile_case --length 32768 --pattern uniform
+CUDA_VISIBLE_DEVICES=0 nsys profile ... python -m phase3.a1.profile_case --length 32768 --pattern sink
+CUDA_VISIBLE_DEVICES=0 nsys profile ... python -m phase3.a1.profile_case --length 65536 --pattern uniform
+CUDA_VISIBLE_DEVICES=0 nsys profile ... python -m phase3.a1.profile_case --length 65536 --pattern sink

@@ -1,0 +1,185 @@
+{
+  "cases": [
+    {
+      "baseline_check": false,
+      "block_size": 4,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 1,
+      "length": 9,
+      "name": "diagnostic_t9",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 16,
+      "query_heads": 4,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 12,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 33,
+      "name": "target_short_t33",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 64,
+      "name": "target_boundary_t64",
+      "partial_causal_block": false,
+      "pattern": "local",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 4,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 65,
+      "name": "target_partial_t65_unsorted",
+      "partial_causal_block": true,
+      "pattern": "local",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        41
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 99,
+      "name": "target_variable_t99_sink",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        97
+      ],
+      "topk": 16,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": true,
+      "block_size": 64,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 131,
+      "name": "target_partial_t131",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 8,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": false,
+      "block_size": 64,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 193,
+      "name": "target_failure_shape_t193",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 16,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": false,
+      "block_size": 4,
+      "duplicate_dispatch_disposition": "fallback",
+      "duplicates": true,
+      "gqa_ratio": 4,
+      "kv_heads": 1,
+      "length": 9,
+      "name": "duplicate_multiset_t9",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 16,
+      "query_heads": 4,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 12,
+      "variable_counts": true
+    }
+  ],
+  "gqa_mapping_rule": "kv_head = query_head // 4; query heads [4h,4h+4) map to KV head h",
+  "thresholds": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}

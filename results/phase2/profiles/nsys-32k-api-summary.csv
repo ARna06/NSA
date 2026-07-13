@@ -1,0 +1,21 @@
+
+NOTICE: Existing SQLite export found: results/phase2/profiles/nsys-32k-backward.sqlite
+        It is assumed file was previously exported from: results/phase2/profiles/nsys-32k-backward.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [results/phase2/profiles/nsys-32k-backward.sqlite] with [/Datastorage/apps/codes/cuda-12.8/nsight-systems-2024.6.2/host-linux-x64/reports/cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+96.8,5158107789,29,177865785.8,111011741.0,16836436,855817170,184848505.0,cudaDeviceSynchronize
+2.7,142394793,120,1186623.3,3709.0,2554,31984586,4663051.4,cudaLaunchKernel
+0.3,16501557,11,1500141.5,109294.0,41683,15236831,4556706.2,cuModuleLoadData
+0.1,4473142,2,2236571.0,2236571.0,2223363,2249779,18678.9,cudaGetDeviceProperties_v2_v12000
+0.1,3094997,122,25368.8,3255.5,2340,1291787,163149.9,cuLaunchKernelEx
+0.0,2147378,16,134211.1,119648.0,50380,276812,79936.0,cudaMalloc
+0.0,272095,66,4122.7,3332.0,2752,18650,2254.8,cudaEventRecordWithFlags_v11010
+0.0,98757,66,1496.3,1264.5,1107,5310,626.0,cudaEventQuery
+0.0,61602,66,933.4,746.5,406,6165,793.9,cudaEventCreateWithFlags
+0.0,49653,90,551.7,269.5,180,9539,1036.8,cudaStreamIsCapturing_v10000
+0.0,35822,3,11940.7,10241.0,9921,15660,3225.0,cudaMemcpyAsync
+0.0,27773,66,420.8,315.5,227,1184,235.7,cudaEventDestroy
+0.0,984,1,984.0,984.0,984,984,0.0,cuModuleGetLoadingMode
+

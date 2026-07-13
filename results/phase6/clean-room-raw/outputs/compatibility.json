@@ -1,0 +1,774 @@
+{
+  "contract": {
+    "accumulation": "FP32 for BF16/FP32; FP64 for oracle gradcheck",
+    "backward": "broadcast dO/valid-token-count to each input token",
+    "causal_semantics": "not applicable; pooling never mixes sequence boundaries",
+    "input_layout": "[B,T,H,D] contiguous",
+    "output_dtype": "same as input",
+    "output_layout": "[B,ceil(T/chunk),H,D] or packed total chunks",
+    "partial_block": "divide by valid tokens only",
+    "reduction_axis": "tokens within each contiguous nonoverlapping chunk",
+    "variable_lengths": "chunks restart at every cu_seqlens boundary"
+  },
+  "oracle_high_precision": {
+    "fixed_partial_fp64_gradcheck": true,
+    "variable_partial_fp64_gradcheck": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "batch": 1,
+      "chunk_size": 1,
+      "dimension": 1,
+      "dtype": "bfloat16",
+      "heads": 1,
+      "length": 1,
+      "name": "bf16_scalar_full",
+      "offsets": null,
+      "partial_final_block": false,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 192,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 63,
+      "name": "bf16_partial_63",
+      "offsets": null,
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 128,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 64,
+      "name": "bf16_full_64",
+      "offsets": null,
+      "partial_final_block": false,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            1,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 192,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 65,
+      "name": "bf16_partial_65",
+      "offsets": null,
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 32,
+      "dimension": 128,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 129,
+      "name": "bf16_partial_129_b32",
+      "offsets": null,
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            5,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            5,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            5,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "chunk_size": 64,
+      "dimension": 128,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 130,
+      "name": "bf16_batch2_partial",
+      "offsets": null,
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            2,
+            3,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            2,
+            3,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            2,
+            3,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 96,
+      "dtype": "float32",
+      "heads": 4,
+      "length": 65,
+      "name": "fp32_partial_65",
+      "offsets": null,
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 5.960464477539063e-08,
+            "relative_rmse": 1.235220015161076e-08
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            96
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 2.9802322387695312e-08,
+            "relative_rmse": 1.1278983080842409e-08
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            96
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 2.9802322387695312e-08,
+            "relative_rmse": 1.1851725822964454e-08
+          },
+          "output_shape": [
+            1,
+            2,
+            4,
+            96
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 1e-05
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 192,
+      "dtype": "float32",
+      "heads": 4,
+      "length": 2048,
+      "name": "fp32_paper_length",
+      "offsets": null,
+      "partial_final_block": false,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 5.960464477539063e-08,
+            "relative_rmse": 9.770971587386157e-08
+          },
+          "output_shape": [
+            1,
+            32,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 8.940696716308594e-08,
+            "relative_rmse": 9.796869449019141e-08
+          },
+          "output_shape": [
+            1,
+            32,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 7.450580596923828e-08,
+            "relative_rmse": 9.740694650872683e-08
+          },
+          "output_shape": [
+            1,
+            32,
+            4,
+            192
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 1e-05
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 64,
+      "dimension": 128,
+      "dtype": "bfloat16",
+      "heads": 4,
+      "length": 130,
+      "name": "bf16_varlen_boundaries",
+      "offsets": [
+        0,
+        1,
+        65,
+        130
+      ],
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            4,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            4,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 0.005
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output_shape": [
+            1,
+            4,
+            4,
+            128
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 0.005
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "chunk_size": 32,
+      "dimension": 64,
+      "dtype": "float32",
+      "heads": 2,
+      "length": 127,
+      "name": "fp32_varlen_partials",
+      "offsets": [
+        0,
+        63,
+        127
+      ],
+      "partial_final_block": true,
+      "pass": true,
+      "seed_results": [
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 5.960464477539063e-08,
+            "relative_rmse": 5.068613617709161e-08
+          },
+          "output_shape": [
+            1,
+            4,
+            2,
+            64
+          ],
+          "pass": true,
+          "seed": 17,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 5.960464477539063e-08,
+            "relative_rmse": 5.196121577455415e-08
+          },
+          "output_shape": [
+            1,
+            4,
+            2,
+            64
+          ],
+          "pass": true,
+          "seed": 41,
+          "threshold": 1e-05
+        },
+        {
+          "finite": true,
+          "input_gradient": {
+            "max_abs_error": 0.0,
+            "relative_rmse": 0.0
+          },
+          "output": {
+            "max_abs_error": 5.960464477539063e-08,
+            "relative_rmse": 5.3868639326992707e-08
+          },
+          "output_shape": [
+            1,
+            4,
+            2,
+            64
+          ],
+          "pass": true,
+          "seed": 97,
+          "threshold": 1e-05
+        }
+      ]
+    }
+  ],
+  "seeds": [
+    17,
+    41,
+    97
+  ]
+}

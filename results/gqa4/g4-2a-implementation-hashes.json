@@ -1,0 +1,64 @@
+{
+  "classification": "GQA4_CORRECT",
+  "branch": "gqa4/g4-1-correctness",
+  "portable_checkpoint": "6bf967542a5228e40611f73e3e65ba063fdd8083",
+  "implementation_scope": {
+    "added": [
+      "gqa4/implementation.py",
+      "gqa4/run_g4_2a_correctness.py"
+    ],
+    "modified_frozen_files": [],
+    "automatic_dispatch_changed": false
+  },
+  "sha256": {
+    "gqa4_implementation": {
+      "path": "gqa4/implementation.py",
+      "value": "6f98f5e4b446552fd434001ff6127237bcac69fcf0706a03180357ad246024b9"
+    },
+    "gqa4_correctness_runner": {
+      "path": "gqa4/run_g4_2a_correctness.py",
+      "value": "8f04a0487c7444f9a3ceb93f8cb702d06ee93e69446acc2754a19dd73883b2e9"
+    },
+    "gqa4_independent_scalar_harness": {
+      "path": "gqa4/g4_1_correctness.py",
+      "value": "7c8547b76a47a509dfeca166dcd2b1352b1991aedb1d7e0746f2c6129dbef239"
+    },
+    "phase1_oracle": {
+      "path": "phase1/selected_attention_reference.py",
+      "value": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a"
+    },
+    "gqa16_a1": {
+      "path": "phase3/a1/implementation.py",
+      "value": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240"
+    },
+    "gqa16_remediated_a1": {
+      "path": "phase3/remediation/implementation.py",
+      "value": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1"
+    },
+    "dispatcher": {
+      "path": "phase4/dispatcher.py",
+      "value": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd"
+    },
+    "track_b_frozen": {
+      "path": "phase3/track_b/implementation.py",
+      "value": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee"
+    },
+    "upstream_selected_attention": {
+      "path": "fla-native-sparse-attention/native_sparse_attention/ops/parallel.py",
+      "value": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2"
+    },
+    "a1_test": {
+      "path": "phase3/a1/test_a1.py",
+      "value": "d1b1ec9d0ddd1a8bc4196cfa4e03c5861e1e91b2da251433c6047d9e58bcc605"
+    },
+    "remediation_test": {
+      "path": "phase3/remediation/test_remediation.py",
+      "value": "72717e1ecf5461a785874ed6bccca762df5e42bf383e8b5e4caf49c630eb85d8"
+    },
+    "dispatcher_test": {
+      "path": "phase4/test_dispatcher.py",
+      "value": "1d38cfa272e889e3195a26db7c5b9a6932eb355ba27916fb1c128225245f3099"
+    }
+  },
+  "integrity_statement": "Only the separately named GQA4 implementation and GQA4 correctness runner were added. Frozen GQA16, dispatcher, oracle, Track B, upstream selected-attention, and relevant tests retain their recorded hashes."
+}

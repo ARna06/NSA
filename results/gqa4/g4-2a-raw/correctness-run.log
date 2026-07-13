@@ -1,0 +1,20 @@
+/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+{"case": "diagnostic_t9", "seed": 17, "disposition": "oracle_diagnostic_outside_fixed_shape", "status": "pass"}
+{"case": "diagnostic_t9", "seed": 41, "disposition": "oracle_diagnostic_outside_fixed_shape", "status": "pass"}
+{"case": "diagnostic_t9", "seed": 97, "disposition": "oracle_diagnostic_outside_fixed_shape", "status": "pass"}
+{"case": "target_short_t33", "seed": 17, "disposition": "prototype", "status": "pass"}
+{"case": "target_short_t33", "seed": 41, "disposition": "prototype", "status": "pass"}
+{"case": "target_short_t33", "seed": 97, "disposition": "prototype", "status": "pass"}
+{"case": "target_boundary_t64", "seed": 17, "disposition": "prototype", "status": "pass"}
+{"case": "target_partial_t65_unsorted", "seed": 41, "disposition": "prototype", "status": "pass"}
+{"case": "target_variable_t99_sink", "seed": 17, "disposition": "prototype", "status": "pass"}
+{"case": "target_variable_t99_sink", "seed": 41, "disposition": "prototype", "status": "pass"}
+{"case": "target_variable_t99_sink", "seed": 97, "disposition": "prototype", "status": "pass"}
+{"case": "target_partial_t131", "seed": 17, "disposition": "prototype", "status": "pass"}
+{"case": "target_failure_shape_t193", "seed": 17, "disposition": "prototype", "status": "pass"}
+{"case": "target_failure_shape_t193", "seed": 41, "disposition": "prototype", "status": "pass"}
+{"case": "target_failure_shape_t193", "seed": 97, "disposition": "prototype", "status": "pass"}
+{"case": "duplicate_multiset_t9", "seed": 17, "disposition": "fallback_duplicate", "status": "pass"}
+{"case": "duplicate_multiset_t9", "seed": 41, "disposition": "fallback_duplicate", "status": "pass"}
+{"case": "duplicate_multiset_t9", "seed": 97, "disposition": "fallback_duplicate", "status": "pass"}

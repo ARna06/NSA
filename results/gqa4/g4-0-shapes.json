@@ -1,0 +1,166 @@
+{
+  "target_contract": {
+    "batch": 1,
+    "sequence_length_reproducer": 193,
+    "query_heads": 16,
+    "kv_heads": 4,
+    "gqa_ratio": 4,
+    "dqk": 192,
+    "dv": 128,
+    "block_size": 64,
+    "topk": 16,
+    "dtype": "bfloat16",
+    "accumulation": "float32",
+    "causal": true,
+    "indices": "unique active IDs; unsorted in reproducer",
+    "block_counts": "variable in reproducer"
+  },
+  "symbols": {
+    "B": 1,
+    "T": 193,
+    "HQ": 16,
+    "H": 4,
+    "G": 4,
+    "K": 192,
+    "V": 128,
+    "BS": 64,
+    "S": 16,
+    "M": 4,
+    "BK": 256,
+    "BV": 128,
+    "NV": 1
+  },
+  "tensors": {
+    "q": [1, 193, 16, 192],
+    "k": [1, 193, 4, 192],
+    "v": [1, 193, 4, 128],
+    "do": [1, 193, 16, 128],
+    "indices": [1, 193, 4, 16],
+    "block_counts": [1, 193, 4],
+    "o": [1, 193, 16, 128],
+    "lse": [1, 193, 16],
+    "delta": [1, 193, 16],
+    "dq": [1, 193, 16, 192],
+    "dk": [1, 193, 4, 192],
+    "dv": [1, 193, 4, 128],
+    "baseline_block_mask": [1, 193, 4, 4]
+  },
+  "launches": {
+    "forward": {
+      "grid": [193, 1, 4],
+      "head_mapping": "one program handles one KV head and its G=4 query heads",
+      "logical_tiles": {
+        "q": [4, 256],
+        "k_transposed": [256, 64],
+        "probability": [4, 64],
+        "v": [64, 128],
+        "o": [4, 128]
+      },
+      "dot_reduction_axes": [256, 64],
+      "gqa4_status": "compiled and executed"
+    },
+    "delta_preprocess": {
+      "grid": [3088],
+      "operation": "delta[b,t,hq] = sum_v o[b,t,hq,v] * do[b,t,hq,v]",
+      "reduction_axis": 128,
+      "gqa4_status": "compiled and executed"
+    },
+    "baseline_block_mask": {
+      "shape": [1, 193, 4, 4],
+      "storage_bytes": 3088,
+      "operation": "marks which query positions select each KV block"
+    },
+    "dq": {
+      "grid": [193, 1, 4],
+      "logical_tiles": {
+        "q": [4, 256],
+        "k_transposed": [256, 64],
+        "do": [4, 128],
+        "v_transposed": [128, 64],
+        "ds": [4, 64],
+        "k": [64, 256],
+        "dq": [4, 256]
+      },
+      "dot_reduction_axes": [256, 128, 64],
+      "gqa4_status": "compiled and executed"
+    },
+    "baseline_dkdv": {
+      "grid": [1, 4, 4],
+      "grid_symbols": ["NV", "M", "B*H"],
+      "logical_tiles": {
+        "k": [64, 256],
+        "q_transposed": [256, 4],
+        "score": [64, 4],
+        "probability": [64, 4],
+        "do": [4, 128],
+        "dv_accumulator": [64, 128],
+        "v": [64, 128],
+        "dp": [64, 4],
+        "ds": [64, 4],
+        "q": [4, 256],
+        "dk_accumulator": [64, 256]
+      },
+      "dot_reduction_axes": {
+        "score": 256,
+        "dv": 4,
+        "dp": 128,
+        "dk": 4
+      },
+      "gqa4_status": "dV tl.dot compilation failure; dK has the same invalid reduction and would fail next"
+    },
+    "a1_dkdv": {
+      "grid": [1, 4, 4],
+      "grid_symbols": ["NV", "reverse_map.num_blocks", "B*H"],
+      "warps": 4,
+      "stages": 3,
+      "status": "frozen GQA16 contract; same G-dependent dV and dK reductions as baseline"
+    }
+  },
+  "reverse_map_reproducer": {
+    "offsets_shape": [1, 4, 5],
+    "query_ids_shape": [1485],
+    "valid_edges": 1485,
+    "persistent_storage_bytes": 6020,
+    "formula_bytes": "4 * (B*H*(M+1) + E)",
+    "invariants_validated": true,
+    "gqa_dependency": "none; the map is over query-position/KV-head to KV-block edges"
+  },
+  "compile_time_assumptions": [
+    {
+      "location": "parallel.py forward wrapper and kernel",
+      "assumption": "G = HQ/H is constexpr and forms a tile dimension",
+      "requires_gqa16": false,
+      "reason": "G is not a tl.dot reduction dimension"
+    },
+    {
+      "location": "parallel.py dQ wrapper and kernel",
+      "assumption": "G = HQ/H is constexpr and forms a tile dimension",
+      "requires_gqa16": false,
+      "reason": "all tl.dot reductions are BK, BV, or BS"
+    },
+    {
+      "location": "parallel.py dK/dV kernel: b_dv += tl.dot(b_p, b_do)",
+      "assumption": "tl.dot reduction K equals G and must be at least 16",
+      "requires_gqa16": true,
+      "reason": "G=4 violates Triton 3.6 tl.dot K >= 16"
+    },
+    {
+      "location": "parallel.py dK/dV kernel: b_dk += tl.dot(b_ds, b_q)",
+      "assumption": "tl.dot reduction K equals G and must be at least 16",
+      "requires_gqa16": true,
+      "reason": "G=4 violates Triton 3.6 tl.dot K >= 16"
+    },
+    {
+      "location": "phase3/a1/implementation.py input contract",
+      "assumption": "Hq=64, Hkv=4, hence GQA16",
+      "requires_gqa16": true,
+      "reason": "explicit prototype guard, independent of the compiler limitation"
+    },
+    {
+      "location": "phase4/dispatcher.py eligibility predicate",
+      "assumption": "Hq=64, Hkv=4 and GQA ratio 16",
+      "requires_gqa16": true,
+      "reason": "frozen measured-support predicate"
+    }
+  ]
+}

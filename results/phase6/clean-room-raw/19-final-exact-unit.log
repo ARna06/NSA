@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/nsa-phase6-cleanroom-final-6bf9675/repo
+plugins: anyio-4.14.1
+collecting ... collected 7 items
+
+phase5/test_chunked_oracle.py::test_chunked_oracle_has_no_forbidden_imports_or_calls PASSED [ 14%]
+phase5/test_chunked_oracle.py::test_chunked_matches_original_phase1_oracle[1] PASSED [ 28%]
+phase5/test_chunked_oracle.py::test_chunked_matches_original_phase1_oracle[7] PASSED [ 42%]
+phase5/test_chunked_oracle.py::test_chunked_matches_original_phase1_oracle[19] PASSED [ 57%]
+phase5/test_chunked_oracle.py::test_chunked_matches_original_phase1_oracle[128] PASSED [ 71%]
+phase5/test_chunked_oracle.py::test_chunk_sizes_are_materially_equivalent PASSED [ 85%]
+phase5/test_chunked_oracle.py::test_multiple_kv_heads_match_original_oracle PASSED [100%]
+
+=============================== warnings summary ===============================
+phase5/test_chunked_oracle.py::test_chunked_matches_original_phase1_oracle[1]
+  /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 7 passed, 1 warning in 2.12s =========================

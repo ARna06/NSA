@@ -1,0 +1,16 @@
+Phase G4-3 command templates
+
+Padded, three seeds at each length:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-3-cache /tmp/nsa-gqa4-g4-0-venv/bin/python gqa4/run_g4_3_benchmarks.py --length {2048|4096|8192|16384|32768|65536} --seed {17|41|97} --implementation padded --output results/gqa4/g4-3-raw/padded/t{length_k}k_seed{seed}.json
+
+FMA correctness gate:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-3-fma-cache /tmp/nsa-gqa4-g4-0-venv/bin/python gqa4/run_g4_3_fma_correctness.py --g4-1-cases results/gqa4/g4-1-cases.json --output results/gqa4/g4-3-raw/fma/correctness.json
+
+FMA timing, terminated after rejection was established:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-3-fma-cache /tmp/nsa-gqa4-g4-0-venv/bin/python gqa4/run_g4_3_benchmarks.py --length {2048|4096|8192|16384} --seed {17|41|97 where completed} --implementation fma --output results/gqa4/g4-3-raw/fma/t{length_k}k_seed{seed}.json
+
+GQA16 control, seed 17:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-3-cache /tmp/nsa-gqa4-g4-0-venv/bin/python gqa4/run_g4_3_benchmarks.py --length {2048|4096|8192|16384|32768|65536} --seed 17 --implementation gqa16_control --output results/gqa4/g4-3-raw/gqa16-control/t{length_k}k_seed17.json
+
+Summarization:
+PYTHONPATH=/tmp/nsa-gqa4-g4-0 /tmp/nsa-gqa4-g4-0-venv/bin/python /tmp/nsa-gqa4-g4-0/gqa4/summarize_g4_3.py

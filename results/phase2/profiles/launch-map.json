@@ -1,0 +1,1562 @@
+[
+  {
+    "launches": [
+      {
+        "constants": {
+          "B": 128,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 16,
+        "grid": [
+          524288,
+          1,
+          1
+        ],
+        "input_bytes": 268435456,
+        "inputs": [
+          "o",
+          "do"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_preprocess",
+        "order": 1,
+        "output_bytes": 2097152,
+        "outputs": [
+          "delta"
+        ],
+        "registers_per_thread": 16,
+        "stage": "delta_preprocess",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "S": 16,
+          "USE_BLOCK_COUNTS": true,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          8192,
+          1,
+          4
+        ],
+        "input_bytes": 365166592,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dq",
+        "order": 2,
+        "output_bytes": 201326592,
+        "outputs": [
+          "dq_temp"
+        ],
+        "ptxas_spill_load_bytes": 0,
+        "ptxas_spill_store_bytes": 0,
+        "registers_per_thread": 242,
+        "runtime_parameters": {
+          "T": 8192
+        },
+        "stage": "dq",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          196608,
+          1,
+          1
+        ],
+        "input_bytes": 201326592,
+        "inputs": [
+          "dq_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 3,
+        "output_bytes": 201326592,
+        "outputs": [
+          "dq"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dq_reduce",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "fill": false
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          2048,
+          1,
+          1
+        ],
+        "input_bytes": 0,
+        "inputs": [],
+        "kernel": "at::native::vectorized_elementwise_kernel",
+        "order": 4,
+        "output_bytes": 4194304,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask_zero_fill",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "BS": 64,
+          "H": 4,
+          "NS": 128,
+          "S": 16,
+          "T": 8192,
+          "USE_BLOCK_COUNTS": true
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          8192,
+          1,
+          64
+        ],
+        "input_bytes": 4456448,
+        "inputs": [
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_kernel_mask",
+        "order": 5,
+        "output_bytes": 4194304,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "M": 128,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          1,
+          128,
+          4
+        ],
+        "input_bytes": 364904448,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_mask"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dkv",
+        "order": 6,
+        "output_bytes": 20971520,
+        "outputs": [
+          "dk_temp",
+          "dv"
+        ],
+        "ptxas_spill_load_bytes": 164,
+        "ptxas_spill_store_bytes": 172,
+        "ptxas_stack_bytes": 168,
+        "registers_per_thread": 255,
+        "runtime_parameters": {
+          "T": 8192
+        },
+        "stage": "dk_dv",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          12288,
+          1,
+          1
+        ],
+        "input_bytes": 12582912,
+        "inputs": [
+          "dk_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 7,
+        "output_bytes": 12582912,
+        "outputs": [
+          "dk"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dk_reduce",
+        "stages": null,
+        "warps": 4
+      }
+    ],
+    "length": 8192,
+    "num_blocks": 128,
+    "tensors": {
+      "block_counts": {
+        "bytes": 262144,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          8192,
+          4
+        ]
+      },
+      "block_indices": {
+        "bytes": 4194304,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          8192,
+          4,
+          16
+        ]
+      },
+      "block_mask": {
+        "bytes": 4194304,
+        "element_bytes": 1,
+        "shape": [
+          1,
+          8192,
+          4,
+          128
+        ]
+      },
+      "delta": {
+        "bytes": 2097152,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          8192,
+          64
+        ]
+      },
+      "dk": {
+        "bytes": 12582912,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          4,
+          192
+        ]
+      },
+      "dk_temp": {
+        "bytes": 12582912,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          8192,
+          4,
+          192
+        ]
+      },
+      "do": {
+        "bytes": 134217728,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          64,
+          128
+        ]
+      },
+      "dq": {
+        "bytes": 201326592,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          64,
+          192
+        ]
+      },
+      "dq_temp": {
+        "bytes": 201326592,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          8192,
+          64,
+          192
+        ]
+      },
+      "dv": {
+        "bytes": 8388608,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          4,
+          128
+        ]
+      },
+      "k": {
+        "bytes": 12582912,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          4,
+          192
+        ]
+      },
+      "lse": {
+        "bytes": 2097152,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          8192,
+          64
+        ]
+      },
+      "o": {
+        "bytes": 134217728,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          64,
+          128
+        ]
+      },
+      "q": {
+        "bytes": 201326592,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          64,
+          192
+        ]
+      },
+      "v": {
+        "bytes": 8388608,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          8192,
+          4,
+          128
+        ]
+      }
+    },
+    "work_model": {
+      "dkv_active_block_hits": 493568,
+      "dkv_mask_scan_iterations": 2113536,
+      "dq_selected_block_iterations": 493568,
+      "scan_to_active_ratio": 4.282157676348548
+    }
+  },
+  {
+    "launches": [
+      {
+        "constants": {
+          "B": 128,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 16,
+        "grid": [
+          1048576,
+          1,
+          1
+        ],
+        "input_bytes": 536870912,
+        "inputs": [
+          "o",
+          "do"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_preprocess",
+        "order": 1,
+        "output_bytes": 4194304,
+        "outputs": [
+          "delta"
+        ],
+        "registers_per_thread": 16,
+        "stage": "delta_preprocess",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "S": 16,
+          "USE_BLOCK_COUNTS": true,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          16384,
+          1,
+          4
+        ],
+        "input_bytes": 730333184,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dq",
+        "order": 2,
+        "output_bytes": 402653184,
+        "outputs": [
+          "dq_temp"
+        ],
+        "ptxas_spill_load_bytes": 0,
+        "ptxas_spill_store_bytes": 0,
+        "registers_per_thread": 242,
+        "runtime_parameters": {
+          "T": 16384
+        },
+        "stage": "dq",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          393216,
+          1,
+          1
+        ],
+        "input_bytes": 402653184,
+        "inputs": [
+          "dq_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 3,
+        "output_bytes": 402653184,
+        "outputs": [
+          "dq"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dq_reduce",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "fill": false
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          8192,
+          1,
+          1
+        ],
+        "input_bytes": 0,
+        "inputs": [],
+        "kernel": "at::native::vectorized_elementwise_kernel",
+        "order": 4,
+        "output_bytes": 16777216,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask_zero_fill",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "BS": 64,
+          "H": 4,
+          "NS": 256,
+          "S": 16,
+          "T": 16384,
+          "USE_BLOCK_COUNTS": true
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          16384,
+          1,
+          64
+        ],
+        "input_bytes": 8912896,
+        "inputs": [
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_kernel_mask",
+        "order": 5,
+        "output_bytes": 16777216,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "M": 256,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          1,
+          256,
+          4
+        ],
+        "input_bytes": 738197504,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_mask"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dkv",
+        "order": 6,
+        "output_bytes": 41943040,
+        "outputs": [
+          "dk_temp",
+          "dv"
+        ],
+        "ptxas_spill_load_bytes": 164,
+        "ptxas_spill_store_bytes": 172,
+        "ptxas_stack_bytes": 168,
+        "registers_per_thread": 255,
+        "runtime_parameters": {
+          "T": 16384
+        },
+        "stage": "dk_dv",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          24576,
+          1,
+          1
+        ],
+        "input_bytes": 25165824,
+        "inputs": [
+          "dk_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 7,
+        "output_bytes": 25165824,
+        "outputs": [
+          "dk"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dk_reduce",
+        "stages": null,
+        "warps": 4
+      }
+    ],
+    "length": 16384,
+    "num_blocks": 256,
+    "tensors": {
+      "block_counts": {
+        "bytes": 524288,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          16384,
+          4
+        ]
+      },
+      "block_indices": {
+        "bytes": 8388608,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          16384,
+          4,
+          16
+        ]
+      },
+      "block_mask": {
+        "bytes": 16777216,
+        "element_bytes": 1,
+        "shape": [
+          1,
+          16384,
+          4,
+          256
+        ]
+      },
+      "delta": {
+        "bytes": 4194304,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          16384,
+          64
+        ]
+      },
+      "dk": {
+        "bytes": 25165824,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          4,
+          192
+        ]
+      },
+      "dk_temp": {
+        "bytes": 25165824,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          16384,
+          4,
+          192
+        ]
+      },
+      "do": {
+        "bytes": 268435456,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          64,
+          128
+        ]
+      },
+      "dq": {
+        "bytes": 402653184,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          64,
+          192
+        ]
+      },
+      "dq_temp": {
+        "bytes": 402653184,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          16384,
+          64,
+          192
+        ]
+      },
+      "dv": {
+        "bytes": 16777216,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          4,
+          128
+        ]
+      },
+      "k": {
+        "bytes": 25165824,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          4,
+          192
+        ]
+      },
+      "lse": {
+        "bytes": 4194304,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          16384,
+          64
+        ]
+      },
+      "o": {
+        "bytes": 268435456,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          64,
+          128
+        ]
+      },
+      "q": {
+        "bytes": 402653184,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          64,
+          192
+        ]
+      },
+      "v": {
+        "bytes": 16777216,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          16384,
+          4,
+          128
+        ]
+      }
+    },
+    "work_model": {
+      "dkv_active_block_hits": 1017856,
+      "dkv_mask_scan_iterations": 8421376,
+      "dq_selected_block_iterations": 1017856,
+      "scan_to_active_ratio": 8.273641851106639
+    }
+  },
+  {
+    "launches": [
+      {
+        "constants": {
+          "B": 128,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 16,
+        "grid": [
+          2097152,
+          1,
+          1
+        ],
+        "input_bytes": 1073741824,
+        "inputs": [
+          "o",
+          "do"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_preprocess",
+        "order": 1,
+        "output_bytes": 8388608,
+        "outputs": [
+          "delta"
+        ],
+        "registers_per_thread": 16,
+        "stage": "delta_preprocess",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "S": 16,
+          "USE_BLOCK_COUNTS": true,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          32768,
+          1,
+          4
+        ],
+        "input_bytes": 1460666368,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dq",
+        "order": 2,
+        "output_bytes": 805306368,
+        "outputs": [
+          "dq_temp"
+        ],
+        "ptxas_spill_load_bytes": 0,
+        "ptxas_spill_store_bytes": 0,
+        "registers_per_thread": 242,
+        "runtime_parameters": {
+          "T": 32768
+        },
+        "stage": "dq",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          786432,
+          1,
+          1
+        ],
+        "input_bytes": 805306368,
+        "inputs": [
+          "dq_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 3,
+        "output_bytes": 805306368,
+        "outputs": [
+          "dq"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dq_reduce",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "fill": false
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          32768,
+          1,
+          1
+        ],
+        "input_bytes": 0,
+        "inputs": [],
+        "kernel": "at::native::vectorized_elementwise_kernel",
+        "order": 4,
+        "output_bytes": 67108864,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask_zero_fill",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "BS": 64,
+          "H": 4,
+          "NS": 512,
+          "S": 16,
+          "T": 32768,
+          "USE_BLOCK_COUNTS": true
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          32768,
+          1,
+          64
+        ],
+        "input_bytes": 17825792,
+        "inputs": [
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_kernel_mask",
+        "order": 5,
+        "output_bytes": 67108864,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "M": 512,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          1,
+          512,
+          4
+        ],
+        "input_bytes": 1509949440,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_mask"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dkv",
+        "order": 6,
+        "output_bytes": 83886080,
+        "outputs": [
+          "dk_temp",
+          "dv"
+        ],
+        "ptxas_spill_load_bytes": 164,
+        "ptxas_spill_store_bytes": 172,
+        "ptxas_stack_bytes": 168,
+        "registers_per_thread": 255,
+        "runtime_parameters": {
+          "T": 32768
+        },
+        "stage": "dk_dv",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          49152,
+          1,
+          1
+        ],
+        "input_bytes": 50331648,
+        "inputs": [
+          "dk_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 7,
+        "output_bytes": 50331648,
+        "outputs": [
+          "dk"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dk_reduce",
+        "stages": null,
+        "warps": 4
+      }
+    ],
+    "length": 32768,
+    "num_blocks": 512,
+    "tensors": {
+      "block_counts": {
+        "bytes": 1048576,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          32768,
+          4
+        ]
+      },
+      "block_indices": {
+        "bytes": 16777216,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          32768,
+          4,
+          16
+        ]
+      },
+      "block_mask": {
+        "bytes": 67108864,
+        "element_bytes": 1,
+        "shape": [
+          1,
+          32768,
+          4,
+          512
+        ]
+      },
+      "delta": {
+        "bytes": 8388608,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          32768,
+          64
+        ]
+      },
+      "dk": {
+        "bytes": 50331648,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          4,
+          192
+        ]
+      },
+      "dk_temp": {
+        "bytes": 50331648,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          32768,
+          4,
+          192
+        ]
+      },
+      "do": {
+        "bytes": 536870912,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          64,
+          128
+        ]
+      },
+      "dq": {
+        "bytes": 805306368,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          64,
+          192
+        ]
+      },
+      "dq_temp": {
+        "bytes": 805306368,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          32768,
+          64,
+          192
+        ]
+      },
+      "dv": {
+        "bytes": 33554432,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          4,
+          128
+        ]
+      },
+      "k": {
+        "bytes": 50331648,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          4,
+          192
+        ]
+      },
+      "lse": {
+        "bytes": 8388608,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          32768,
+          64
+        ]
+      },
+      "o": {
+        "bytes": 536870912,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          64,
+          128
+        ]
+      },
+      "q": {
+        "bytes": 805306368,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          64,
+          192
+        ]
+      },
+      "v": {
+        "bytes": 33554432,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          32768,
+          4,
+          128
+        ]
+      }
+    },
+    "work_model": {
+      "dkv_active_block_hits": 2066432,
+      "dkv_mask_scan_iterations": 33619968,
+      "dq_selected_block_iterations": 2066432,
+      "scan_to_active_ratio": 16.269573835480674
+    }
+  },
+  {
+    "launches": [
+      {
+        "constants": {
+          "B": 128,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 16,
+        "grid": [
+          4194304,
+          1,
+          1
+        ],
+        "input_bytes": 2147483648,
+        "inputs": [
+          "o",
+          "do"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_preprocess",
+        "order": 1,
+        "output_bytes": 16777216,
+        "outputs": [
+          "delta"
+        ],
+        "registers_per_thread": 16,
+        "stage": "delta_preprocess",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "S": 16,
+          "USE_BLOCK_COUNTS": true,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          65536,
+          1,
+          4
+        ],
+        "input_bytes": 2921332736,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dq",
+        "order": 2,
+        "output_bytes": 1610612736,
+        "outputs": [
+          "dq_temp"
+        ],
+        "ptxas_spill_load_bytes": 0,
+        "ptxas_spill_store_bytes": 0,
+        "registers_per_thread": 242,
+        "runtime_parameters": {
+          "T": 65536
+        },
+        "stage": "dq",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          1572864,
+          1,
+          1
+        ],
+        "input_bytes": 1610612736,
+        "inputs": [
+          "dq_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 3,
+        "output_bytes": 1610612736,
+        "outputs": [
+          "dq"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dq_reduce",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "fill": false
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          131072,
+          1,
+          1
+        ],
+        "input_bytes": 0,
+        "inputs": [],
+        "kernel": "at::native::vectorized_elementwise_kernel",
+        "order": 4,
+        "output_bytes": 268435456,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask_zero_fill",
+        "stages": null,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "BS": 64,
+          "H": 4,
+          "NS": 1024,
+          "S": 16,
+          "T": 65536,
+          "USE_BLOCK_COUNTS": true
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          65536,
+          1,
+          64
+        ],
+        "input_bytes": 35651584,
+        "inputs": [
+          "block_indices",
+          "block_counts"
+        ],
+        "kernel": "parallel_nsa_kernel_mask",
+        "order": 5,
+        "output_bytes": 268435456,
+        "outputs": [
+          "block_mask"
+        ],
+        "registers_per_thread": 16,
+        "stage": "block_mask",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "B": 1,
+          "BK": 256,
+          "BS": 64,
+          "BV": 128,
+          "G": 16,
+          "H": 4,
+          "HQ": 64,
+          "K": 192,
+          "M": 1024,
+          "USE_OFFSETS": false,
+          "V": 128
+        },
+        "dynamic_shared_bytes": 61440,
+        "grid": [
+          1,
+          1024,
+          4
+        ],
+        "input_bytes": 3154116608,
+        "inputs": [
+          "q",
+          "k",
+          "v",
+          "lse",
+          "delta",
+          "do",
+          "block_mask"
+        ],
+        "kernel": "parallel_nsa_bwd_kernel_dkv",
+        "order": 6,
+        "output_bytes": 167772160,
+        "outputs": [
+          "dk_temp",
+          "dv"
+        ],
+        "ptxas_spill_load_bytes": 164,
+        "ptxas_spill_store_bytes": 172,
+        "ptxas_stack_bytes": 168,
+        "registers_per_thread": 255,
+        "runtime_parameters": {
+          "T": 65536
+        },
+        "stage": "dk_dv",
+        "stages": 3,
+        "warps": 4
+      },
+      {
+        "constants": {
+          "reduction_extent": 1
+        },
+        "dynamic_shared_bytes": 0,
+        "grid": [
+          98304,
+          1,
+          1
+        ],
+        "input_bytes": 100663296,
+        "inputs": [
+          "dk_temp"
+        ],
+        "kernel": "at::native::reduce_kernel",
+        "order": 7,
+        "output_bytes": 100663296,
+        "outputs": [
+          "dk"
+        ],
+        "registers_per_thread": 54,
+        "stage": "dk_reduce",
+        "stages": null,
+        "warps": 4
+      }
+    ],
+    "length": 65536,
+    "num_blocks": 1024,
+    "tensors": {
+      "block_counts": {
+        "bytes": 2097152,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          65536,
+          4
+        ]
+      },
+      "block_indices": {
+        "bytes": 33554432,
+        "element_bytes": 8,
+        "shape": [
+          1,
+          65536,
+          4,
+          16
+        ]
+      },
+      "block_mask": {
+        "bytes": 268435456,
+        "element_bytes": 1,
+        "shape": [
+          1,
+          65536,
+          4,
+          1024
+        ]
+      },
+      "delta": {
+        "bytes": 16777216,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          65536,
+          64
+        ]
+      },
+      "dk": {
+        "bytes": 100663296,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          4,
+          192
+        ]
+      },
+      "dk_temp": {
+        "bytes": 100663296,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          65536,
+          4,
+          192
+        ]
+      },
+      "do": {
+        "bytes": 1073741824,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          64,
+          128
+        ]
+      },
+      "dq": {
+        "bytes": 1610612736,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          64,
+          192
+        ]
+      },
+      "dq_temp": {
+        "bytes": 1610612736,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          1,
+          65536,
+          64,
+          192
+        ]
+      },
+      "dv": {
+        "bytes": 67108864,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          4,
+          128
+        ]
+      },
+      "k": {
+        "bytes": 100663296,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          4,
+          192
+        ]
+      },
+      "lse": {
+        "bytes": 16777216,
+        "element_bytes": 4,
+        "shape": [
+          1,
+          65536,
+          64
+        ]
+      },
+      "o": {
+        "bytes": 1073741824,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          64,
+          128
+        ]
+      },
+      "q": {
+        "bytes": 1610612736,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          64,
+          192
+        ]
+      },
+      "v": {
+        "bytes": 67108864,
+        "element_bytes": 2,
+        "shape": [
+          1,
+          65536,
+          4,
+          128
+        ]
+      }
+    },
+    "work_model": {
+      "dkv_active_block_hits": 4163584,
+      "dkv_mask_scan_iterations": 134348800,
+      "dq_selected_block_iterations": 4163584,
+      "scan_to_active_ratio": 32.26758484997541
+    }
+  }
+]

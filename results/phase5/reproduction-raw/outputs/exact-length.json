@@ -1,0 +1,3976 @@
+{
+  "cases_passed": 12,
+  "cases_requested": 12,
+  "classification": "EXACT_LENGTH_VALIDATED",
+  "dispatch_table": "results/phase4/dispatch-decision-table.csv",
+  "dispatched_lengths": [
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536
+  ],
+  "exact_length_substitution_used": false,
+  "expected_protected_hashes": {
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1"
+  },
+  "protected_hashes": {
+    "dispatcher": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "original_a1": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "phase1_oracle": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "remediated_a1": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1"
+  },
+  "results": [
+    {
+      "case": {
+        "case_id": "t2048_uniform_fixed_sorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "fixed",
+        "index_order": "sorted",
+        "length": 2048,
+        "pattern": "uniform",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03430914878845215,
+                "mean_absolute_error": 0.0004953649671127399,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033109426408978754,
+                "relative_rmse": 0.0033109426408978754,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01498556137084961,
+                "mean_absolute_error": 0.00012650447994625816,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002880008123335128,
+                "relative_rmse": 0.002880008123335128,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05397987365722656,
+                "mean_absolute_error": 0.0005340046482160687,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002731296473973766,
+                "relative_rmse": 0.002731296473973766,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.008791208267211914,
+                "mean_absolute_error": 0.00015397003153339028,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0024974708024977253,
+                "relative_rmse": 0.0024974708024977253,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.021894844001508318
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03430914878845215,
+                "mean_absolute_error": 0.0004953649671127399,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033109426408978754,
+                "relative_rmse": 0.0033109426408978754,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01498556137084961,
+                "mean_absolute_error": 0.00012650447994625816,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002880008123335128,
+                "relative_rmse": 0.002880008123335128,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05397987365722656,
+                "mean_absolute_error": 0.0005340046482160687,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002731296473973766,
+                "relative_rmse": 0.002731296473973766,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.008791208267211914,
+                "mean_absolute_error": 0.00015397003153339028,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0024974708024977253,
+                "relative_rmse": 0.0024974708024977253,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.005529738002223894
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03430914878845215,
+                "mean_absolute_error": 0.0004953649671127399,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033109426408978754,
+                "relative_rmse": 0.0033109426408978754,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01498556137084961,
+                "mean_absolute_error": 0.00012650447994625816,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002880008123335128,
+                "relative_rmse": 0.002880008123335128,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05397987365722656,
+                "mean_absolute_error": 0.0005340046482160687,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002731296473973766,
+                "relative_rmse": 0.002731296473973766,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.008791208267211914,
+                "mean_absolute_error": 0.00015397003153339028,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0024974708024977253,
+                "relative_rmse": 0.0024974708024977253,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 1.6801218059990788
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 2048,
+        "number_of_chunks": 4,
+        "peak_allocated_bytes": 6752357376,
+        "peak_reserved_bytes": 8153726976,
+        "shape_substitution": false,
+        "wall_time_seconds": 0.8980024990014499
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t4096_local_variable_unsorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "unsorted",
+        "length": 4096,
+        "pattern": "local",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03493690490722656,
+                "mean_absolute_error": 0.0009024605775872866,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033124032795320986,
+                "relative_rmse": 0.0033124032795320986,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01813793182373047,
+                "mean_absolute_error": 0.00017494929488748312,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028766089452522737,
+                "relative_rmse": 0.0028766089452522737,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.059772491455078125,
+                "mean_absolute_error": 0.0010291924700140953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025942408156738885,
+                "relative_rmse": 0.0025942408156738885,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00983428955078125,
+                "mean_absolute_error": 0.00021621022460749373,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0022774844177943436,
+                "relative_rmse": 0.0022774844177943436,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.7253454119927483
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03493690490722656,
+                "mean_absolute_error": 0.0009024605775872866,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033124032795320986,
+                "relative_rmse": 0.0033124032795320986,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01813793182373047,
+                "mean_absolute_error": 0.00017494929488748312,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028766089452522737,
+                "relative_rmse": 0.0028766089452522737,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.059772491455078125,
+                "mean_absolute_error": 0.0010291924700140953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025942408156738885,
+                "relative_rmse": 0.0025942408156738885,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00983428955078125,
+                "mean_absolute_error": 0.00021621022460749373,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0022774844177943436,
+                "relative_rmse": 0.0022774844177943436,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.005090485996333882
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03493690490722656,
+                "mean_absolute_error": 0.0009024605775872866,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033124032795320986,
+                "relative_rmse": 0.0033124032795320986,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01813793182373047,
+                "mean_absolute_error": 0.00017494929488748312,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028766089452522737,
+                "relative_rmse": 0.0028766089452522737,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.059772491455078125,
+                "mean_absolute_error": 0.0010291924700140953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025942408156738885,
+                "relative_rmse": 0.0025942408156738885,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00983428955078125,
+                "mean_absolute_error": 0.00021621022460749373,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0022774844177943436,
+                "relative_rmse": 0.0022774844177943436,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.482406078997883
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 4096,
+        "number_of_chunks": 8,
+        "peak_allocated_bytes": 7036587008,
+        "peak_reserved_bytes": 8422162432,
+        "shape_substitution": false,
+        "wall_time_seconds": 3.5123671179899247
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t8192_sink_fixed_unsorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "fixed",
+        "index_order": "unsorted",
+        "length": 8192,
+        "pattern": "sink",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02568674087524414,
+                "mean_absolute_error": 0.0004522374365478754,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033138515624879733,
+                "relative_rmse": 0.0033138515624879733,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01384115219116211,
+                "mean_absolute_error": 0.00010200548179758091,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002873214157749861,
+                "relative_rmse": 0.002873214157749861,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06215095520019531,
+                "mean_absolute_error": 0.0004811883845832199,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002785216441554101,
+                "relative_rmse": 0.002785216441554101,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00978708267211914,
+                "mean_absolute_error": 0.00012294736188778188,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026271195265942485,
+                "relative_rmse": 0.0026271195265942485,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.7497193219896872
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02568674087524414,
+                "mean_absolute_error": 0.0004522374365478754,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033138515624879733,
+                "relative_rmse": 0.0033138515624879733,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01384115219116211,
+                "mean_absolute_error": 0.00010200548179758091,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002873214157749861,
+                "relative_rmse": 0.002873214157749861,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06215095520019531,
+                "mean_absolute_error": 0.0004811883845832199,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002785216441554101,
+                "relative_rmse": 0.002785216441554101,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00978708267211914,
+                "mean_absolute_error": 0.00012294736188778188,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026271195265942485,
+                "relative_rmse": 0.0026271195265942485,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.02463032500236295
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02568674087524414,
+                "mean_absolute_error": 0.0004522374365478754,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033138515624879733,
+                "relative_rmse": 0.0033138515624879733,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01384115219116211,
+                "mean_absolute_error": 0.00010200548179758091,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002873214157749861,
+                "relative_rmse": 0.002873214157749861,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06215095520019531,
+                "mean_absolute_error": 0.0004811883845832199,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002785216441554101,
+                "relative_rmse": 0.002785216441554101,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00978708267211914,
+                "mean_absolute_error": 0.00012294736188778188,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026271195265942485,
+                "relative_rmse": 0.0026271195265942485,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.5167144419974647
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 8192,
+        "number_of_chunks": 16,
+        "peak_allocated_bytes": 7607143424,
+        "peak_reserved_bytes": 8950644736,
+        "shape_substitution": false,
+        "wall_time_seconds": 1.003374507999979
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t16384_uniform_variable_sorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "sorted",
+        "length": 16384,
+        "pattern": "uniform",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03185462951660156,
+                "mean_absolute_error": 0.0006683841347694397,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032914522666560703,
+                "relative_rmse": 0.0032914522666560703,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01121068000793457,
+                "mean_absolute_error": 0.00015038871788419783,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028520977748342554,
+                "relative_rmse": 0.0028520977748342554,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04022502899169922,
+                "mean_absolute_error": 0.0007275472162291408,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028220550967884756,
+                "relative_rmse": 0.0028220550967884756,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009232044219970703,
+                "mean_absolute_error": 0.00018317699687031563,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002648014965650016,
+                "relative_rmse": 0.002648014965650016,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.775731026995345
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03185462951660156,
+                "mean_absolute_error": 0.0006683841347694397,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032914522666560703,
+                "relative_rmse": 0.0032914522666560703,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01121068000793457,
+                "mean_absolute_error": 0.00015038871788419783,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028520977748342554,
+                "relative_rmse": 0.0028520977748342554,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04022502899169922,
+                "mean_absolute_error": 0.0007275472162291408,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028220550967884756,
+                "relative_rmse": 0.0028220550967884756,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009232044219970703,
+                "mean_absolute_error": 0.00018317699687031563,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002648014965650016,
+                "relative_rmse": 0.002648014965650016,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.019571109005482867
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03185462951660156,
+                "mean_absolute_error": 0.0006683841347694397,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032914522666560703,
+                "relative_rmse": 0.0032914522666560703,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.01121068000793457,
+                "mean_absolute_error": 0.00015038871788419783,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028520977748342554,
+                "relative_rmse": 0.0028520977748342554,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04022502899169922,
+                "mean_absolute_error": 0.0007275472162291408,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028220550967884756,
+                "relative_rmse": 0.0028220550967884756,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009232044219970703,
+                "mean_absolute_error": 0.00018317699687031563,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002648014965650016,
+                "relative_rmse": 0.002648014965650016,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.5132486170041375
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 16384,
+        "number_of_chunks": 32,
+        "peak_allocated_bytes": 8748256256,
+        "peak_reserved_bytes": 10026483712,
+        "shape_substitution": false,
+        "wall_time_seconds": 12.857045965007273
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t32768_local_fixed_sorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "fixed",
+        "index_order": "sorted",
+        "length": 32768,
+        "pattern": "local",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03588151931762695,
+                "mean_absolute_error": 0.00044781229613969725,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033141315834712354,
+                "relative_rmse": 0.0033141315834712354,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.023933887481689453,
+                "mean_absolute_error": 9.601114955633723e-05,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028787935797580156,
+                "relative_rmse": 0.0028787935797580156,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0396270751953125,
+                "mean_absolute_error": 0.0004740113508887589,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028435516114049706,
+                "relative_rmse": 0.0028435516114049706,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00997781753540039,
+                "mean_absolute_error": 0.00011525781656018808,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002719987769196131,
+                "relative_rmse": 0.002719987769196131,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.7837105200014776
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03588151931762695,
+                "mean_absolute_error": 0.00044781229613969725,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033141315834712354,
+                "relative_rmse": 0.0033141315834712354,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.023933887481689453,
+                "mean_absolute_error": 9.601114955633723e-05,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028787935797580156,
+                "relative_rmse": 0.0028787935797580156,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0396270751953125,
+                "mean_absolute_error": 0.0004740113508887589,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028435516114049706,
+                "relative_rmse": 0.0028435516114049706,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00997781753540039,
+                "mean_absolute_error": 0.00011525781656018808,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002719987769196131,
+                "relative_rmse": 0.002719987769196131,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.06173514800320845
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03588151931762695,
+                "mean_absolute_error": 0.00044781229613969725,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0033141315834712354,
+                "relative_rmse": 0.0033141315834712354,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.023933887481689453,
+                "mean_absolute_error": 9.601114955633723e-05,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028787935797580156,
+                "relative_rmse": 0.0028787935797580156,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0396270751953125,
+                "mean_absolute_error": 0.0004740113508887589,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028435516114049706,
+                "relative_rmse": 0.0028435516114049706,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00997781753540039,
+                "mean_absolute_error": 0.00011525781656018808,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002719987769196131,
+                "relative_rmse": 0.002719987769196131,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.5862558699882356
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 32768,
+        "number_of_chunks": 64,
+        "peak_allocated_bytes": 11030483968,
+        "peak_reserved_bytes": 12238979072,
+        "shape_substitution": false,
+        "wall_time_seconds": 1.7848181270092027
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t65536_sink_variable_unsorted_seed17",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "unsorted",
+        "length": 65536,
+        "pattern": "sink",
+        "seed": 17
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14375686645507812,
+                "mean_absolute_error": 0.0005876697832718492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003410202390648662,
+                "relative_rmse": 0.003410202390648662,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011972665786743164,
+                "mean_absolute_error": 0.00015309927736476917,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002846936518309569,
+                "relative_rmse": 0.002846936518309569,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.19550704956054688,
+                "mean_absolute_error": 0.0006323622073978186,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002977713544257411,
+                "relative_rmse": 0.002977713544257411,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011042594909667969,
+                "mean_absolute_error": 0.00018595868277770933,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002678423858937593,
+                "relative_rmse": 0.002678423858937593,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.8829149619996315
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14375686645507812,
+                "mean_absolute_error": 0.0005876697832718492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003410202390648662,
+                "relative_rmse": 0.003410202390648662,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011972665786743164,
+                "mean_absolute_error": 0.00015309927736476917,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002846936518309569,
+                "relative_rmse": 0.002846936518309569,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.19550704956054688,
+                "mean_absolute_error": 0.0006323622073978186,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002977713544257411,
+                "relative_rmse": 0.002977713544257411,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011042594909667969,
+                "mean_absolute_error": 0.00018595868277770933,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002678423858937593,
+                "relative_rmse": 0.002678423858937593,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.14967726399481762
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14375686645507812,
+                "mean_absolute_error": 0.0005876697832718492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003410202390648662,
+                "relative_rmse": 0.003410202390648662,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011972665786743164,
+                "mean_absolute_error": 0.00015309927736476917,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002846936518309569,
+                "relative_rmse": 0.002846936518309569,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.19550704956054688,
+                "mean_absolute_error": 0.0006323622073978186,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002977713544257411,
+                "relative_rmse": 0.002977713544257411,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011042594909667969,
+                "mean_absolute_error": 0.00018595868277770933,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002678423858937593,
+                "relative_rmse": 0.002678423858937593,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.8628723100118805
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 65536,
+        "number_of_chunks": 128,
+        "peak_allocated_bytes": 15594935296,
+        "peak_reserved_bytes": 16781410304,
+        "shape_substitution": false,
+        "wall_time_seconds": 50.388539499996114
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t2048_uniform_fixed_sorted_seed41",
+        "chunk_size": 512,
+        "count_mode": "fixed",
+        "index_order": "sorted",
+        "length": 2048,
+        "pattern": "uniform",
+        "seed": 41
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03071415424346924,
+                "mean_absolute_error": 0.000496565829962492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003313011637224134,
+                "relative_rmse": 0.003313011637224134,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011507511138916016,
+                "mean_absolute_error": 0.00012728453536207476,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002885528714156119,
+                "relative_rmse": 0.002885528714156119,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04864025115966797,
+                "mean_absolute_error": 0.0005346449324861169,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027610706163430734,
+                "relative_rmse": 0.0027610706163430734,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009485960006713867,
+                "mean_absolute_error": 0.00015506641648244113,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002486679833301905,
+                "relative_rmse": 0.002486679833301905,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.0076161229953868315
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03071415424346924,
+                "mean_absolute_error": 0.000496565829962492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003313011637224134,
+                "relative_rmse": 0.003313011637224134,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011507511138916016,
+                "mean_absolute_error": 0.00012728453536207476,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002885528714156119,
+                "relative_rmse": 0.002885528714156119,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04864025115966797,
+                "mean_absolute_error": 0.0005346449324861169,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027610706163430734,
+                "relative_rmse": 0.0027610706163430734,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009485960006713867,
+                "mean_absolute_error": 0.00015506641648244113,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002486679833301905,
+                "relative_rmse": 0.002486679833301905,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.005554978008149192
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03071415424346924,
+                "mean_absolute_error": 0.000496565829962492,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003313011637224134,
+                "relative_rmse": 0.003313011637224134,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.011507511138916016,
+                "mean_absolute_error": 0.00012728453536207476,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002885528714156119,
+                "relative_rmse": 0.002885528714156119,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04864025115966797,
+                "mean_absolute_error": 0.0005346449324861169,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027610706163430734,
+                "relative_rmse": 0.0027610706163430734,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009485960006713867,
+                "mean_absolute_error": 0.00015506641648244113,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002486679833301905,
+                "relative_rmse": 0.002486679833301905,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.006740098004229367
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 2048,
+        "number_of_chunks": 4,
+        "peak_allocated_bytes": 6752357376,
+        "peak_reserved_bytes": 8464105472,
+        "shape_substitution": false,
+        "wall_time_seconds": 0.8079048310028156
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t2048_uniform_fixed_sorted_seed97",
+        "chunk_size": 512,
+        "count_mode": "fixed",
+        "index_order": "sorted",
+        "length": 2048,
+        "pattern": "uniform",
+        "seed": 97
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03336048126220703,
+                "mean_absolute_error": 0.0004949699699257811,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003321526679374938,
+                "relative_rmse": 0.003321526679374938,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.013276815414428711,
+                "mean_absolute_error": 0.00012610303868617242,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028716727504018904,
+                "relative_rmse": 0.0028716727504018904,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05118751525878906,
+                "mean_absolute_error": 0.0005354464519768953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027065907631519852,
+                "relative_rmse": 0.0027065907631519852,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00873112678527832,
+                "mean_absolute_error": 0.00015299403457902372,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025065342394134773,
+                "relative_rmse": 0.0025065342394134773,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.005984066010569222
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03336048126220703,
+                "mean_absolute_error": 0.0004949699699257811,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003321526679374938,
+                "relative_rmse": 0.003321526679374938,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.013276815414428711,
+                "mean_absolute_error": 0.00012610303868617242,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028716727504018904,
+                "relative_rmse": 0.0028716727504018904,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05118751525878906,
+                "mean_absolute_error": 0.0005354464519768953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027065907631519852,
+                "relative_rmse": 0.0027065907631519852,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00873112678527832,
+                "mean_absolute_error": 0.00015299403457902372,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025065342394134773,
+                "relative_rmse": 0.0025065342394134773,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.005595891998382285
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.03336048126220703,
+                "mean_absolute_error": 0.0004949699699257811,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003321526679374938,
+                "relative_rmse": 0.003321526679374938,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.013276815414428711,
+                "mean_absolute_error": 0.00012610303868617242,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028716727504018904,
+                "relative_rmse": 0.0028716727504018904,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05118751525878906,
+                "mean_absolute_error": 0.0005354464519768953,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0027065907631519852,
+                "relative_rmse": 0.0027065907631519852,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.00873112678527832,
+                "mean_absolute_error": 0.00015299403457902372,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0025065342394134773,
+                "relative_rmse": 0.0025065342394134773,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.006633616998442449
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 2048,
+        "number_of_chunks": 4,
+        "peak_allocated_bytes": 6752357376,
+        "peak_reserved_bytes": 8141144064,
+        "shape_substitution": false,
+        "wall_time_seconds": 0.8126517100026831
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t16384_uniform_variable_sorted_seed41",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "sorted",
+        "length": 16384,
+        "pattern": "uniform",
+        "seed": 41
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04726123809814453,
+                "mean_absolute_error": 0.0006733698149522146,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032916558358025497,
+                "relative_rmse": 0.0032916558358025497,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015237092971801758,
+                "mean_absolute_error": 0.0001504518489430969,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028517514289412276,
+                "relative_rmse": 0.0028517514289412276,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05064964294433594,
+                "mean_absolute_error": 0.0007344103651121259,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028315163776525395,
+                "relative_rmse": 0.0028315163776525395,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009799718856811523,
+                "mean_absolute_error": 0.00018313567306904588,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002655033598873212,
+                "relative_rmse": 0.002655033598873212,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.019523278999258764
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04726123809814453,
+                "mean_absolute_error": 0.0006733698149522146,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032916558358025497,
+                "relative_rmse": 0.0032916558358025497,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015237092971801758,
+                "mean_absolute_error": 0.0001504518489430969,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028517514289412276,
+                "relative_rmse": 0.0028517514289412276,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05064964294433594,
+                "mean_absolute_error": 0.0007344103651121259,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028315163776525395,
+                "relative_rmse": 0.0028315163776525395,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009799718856811523,
+                "mean_absolute_error": 0.00018313567306904588,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002655033598873212,
+                "relative_rmse": 0.002655033598873212,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.01971452499856241
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.04726123809814453,
+                "mean_absolute_error": 0.0006733698149522146,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032916558358025497,
+                "relative_rmse": 0.0032916558358025497,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015237092971801758,
+                "mean_absolute_error": 0.0001504518489430969,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028517514289412276,
+                "relative_rmse": 0.0028517514289412276,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.05064964294433594,
+                "mean_absolute_error": 0.0007344103651121259,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028315163776525395,
+                "relative_rmse": 0.0028315163776525395,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009799718856811523,
+                "mean_absolute_error": 0.00018313567306904588,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002655033598873212,
+                "relative_rmse": 0.002655033598873212,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.0325533639988862
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 16384,
+        "number_of_chunks": 32,
+        "peak_allocated_bytes": 8748256256,
+        "peak_reserved_bytes": 10018095104,
+        "shape_substitution": false,
+        "wall_time_seconds": 12.867116720997728
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t16384_uniform_variable_sorted_seed97",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "sorted",
+        "length": 16384,
+        "pattern": "uniform",
+        "seed": 97
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02755117416381836,
+                "mean_absolute_error": 0.0006592991606642803,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032915120856651936,
+                "relative_rmse": 0.0032915120856651936,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015505313873291016,
+                "mean_absolute_error": 0.000150225563023317,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.00285194918879516,
+                "relative_rmse": 0.00285194918879516,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06120872497558594,
+                "mean_absolute_error": 0.0007175863138400018,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028245379866880535,
+                "relative_rmse": 0.0028245379866880535,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009284019470214844,
+                "mean_absolute_error": 0.00018285577607457526,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026512317306729848,
+                "relative_rmse": 0.0026512317306729848,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.019844790003844537
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02755117416381836,
+                "mean_absolute_error": 0.0006592991606642803,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032915120856651936,
+                "relative_rmse": 0.0032915120856651936,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015505313873291016,
+                "mean_absolute_error": 0.000150225563023317,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.00285194918879516,
+                "relative_rmse": 0.00285194918879516,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06120872497558594,
+                "mean_absolute_error": 0.0007175863138400018,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028245379866880535,
+                "relative_rmse": 0.0028245379866880535,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009284019470214844,
+                "mean_absolute_error": 0.00018285577607457526,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026512317306729848,
+                "relative_rmse": 0.0026512317306729848,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.01969961100257933
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.02755117416381836,
+                "mean_absolute_error": 0.0006592991606642803,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0032915120856651936,
+                "relative_rmse": 0.0032915120856651936,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.015505313873291016,
+                "mean_absolute_error": 0.000150225563023317,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.00285194918879516,
+                "relative_rmse": 0.00285194918879516,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.06120872497558594,
+                "mean_absolute_error": 0.0007175863138400018,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028245379866880535,
+                "relative_rmse": 0.0028245379866880535,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009284019470214844,
+                "mean_absolute_error": 0.00018285577607457526,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026512317306729848,
+                "relative_rmse": 0.0026512317306729848,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.03338335899752565
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 16384,
+        "number_of_chunks": 32,
+        "peak_allocated_bytes": 8748256256,
+        "peak_reserved_bytes": 10030678016,
+        "shape_substitution": false,
+        "wall_time_seconds": 12.861802229992463
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t65536_sink_variable_unsorted_seed41",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "unsorted",
+        "length": 65536,
+        "pattern": "sink",
+        "seed": 41
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14855146408081055,
+                "mean_absolute_error": 0.0005876069772057235,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0034135166530052546,
+                "relative_rmse": 0.0034135166530052546,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.012689352035522461,
+                "mean_absolute_error": 0.00015372197321994463,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028459430552524065,
+                "relative_rmse": 0.0028459430552524065,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.15633010864257812,
+                "mean_absolute_error": 0.000631889735814184,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002982743989694658,
+                "relative_rmse": 0.002982743989694658,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009564638137817383,
+                "mean_absolute_error": 0.00018742347538136528,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026516979671103876,
+                "relative_rmse": 0.0026516979671103876,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.1510675409954274
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14855146408081055,
+                "mean_absolute_error": 0.0005876069772057235,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0034135166530052546,
+                "relative_rmse": 0.0034135166530052546,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.012689352035522461,
+                "mean_absolute_error": 0.00015372197321994463,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028459430552524065,
+                "relative_rmse": 0.0028459430552524065,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.15633010864257812,
+                "mean_absolute_error": 0.000631889735814184,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002982743989694658,
+                "relative_rmse": 0.002982743989694658,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009564638137817383,
+                "mean_absolute_error": 0.00018742347538136528,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026516979671103876,
+                "relative_rmse": 0.0026516979671103876,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.15018228700500913
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.14855146408081055,
+                "mean_absolute_error": 0.0005876069772057235,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0034135166530052546,
+                "relative_rmse": 0.0034135166530052546,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.012689352035522461,
+                "mean_absolute_error": 0.00015372197321994463,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028459430552524065,
+                "relative_rmse": 0.0028459430552524065,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.15633010864257812,
+                "mean_absolute_error": 0.000631889735814184,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002982743989694658,
+                "relative_rmse": 0.002982743989694658,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.009564638137817383,
+                "mean_absolute_error": 0.00018742347538136528,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0026516979671103876,
+                "relative_rmse": 0.0026516979671103876,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.39109109601122327
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 65536,
+        "number_of_chunks": 128,
+        "peak_allocated_bytes": 15594935296,
+        "peak_reserved_bytes": 16533946368,
+        "shape_substitution": false,
+        "wall_time_seconds": 50.36883384198882
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    },
+    {
+      "case": {
+        "case_id": "t65536_sink_variable_unsorted_seed97",
+        "chunk_size": 512,
+        "count_mode": "variable",
+        "index_order": "unsorted",
+        "length": 65536,
+        "pattern": "sink",
+        "seed": 97
+      },
+      "modes": {
+        "a1": {
+          "dispatch": {
+            "mode": "a1",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": false
+          },
+          "mode": "a1",
+          "versus_baseline": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.13347244262695312,
+                "mean_absolute_error": 0.0005874890872898201,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003400925859885125,
+                "relative_rmse": 0.003400925859885125,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.014525890350341797,
+                "mean_absolute_error": 0.0001523763842972888,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028465713644491,
+                "relative_rmse": 0.0028465713644491,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.17510986328125,
+                "mean_absolute_error": 0.0006326911097858101,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0029770487857935122,
+                "relative_rmse": 0.0029770487857935122,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.010312795639038086,
+                "mean_absolute_error": 0.00018516756927056122,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002685164311753232,
+                "relative_rmse": 0.002685164311753232,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.15174805899732746
+        },
+        "auto": {
+          "dispatch": {
+            "mode": "auto",
+            "path": "a1",
+            "reasons": [],
+            "validation_cached": true
+          },
+          "mode": "auto",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.13347244262695312,
+                "mean_absolute_error": 0.0005874890872898201,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003400925859885125,
+                "relative_rmse": 0.003400925859885125,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.014525890350341797,
+                "mean_absolute_error": 0.0001523763842972888,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028465713644491,
+                "relative_rmse": 0.0028465713644491,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.17510986328125,
+                "mean_absolute_error": 0.0006326911097858101,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0029770487857935122,
+                "relative_rmse": 0.0029770487857935122,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.010312795639038086,
+                "mean_absolute_error": 0.00018516756927056122,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002685164311753232,
+                "relative_rmse": 0.002685164311753232,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "versus_selected_path": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.0,
+                "mean_absolute_error": 0.0,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0,
+                "relative_rmse": 0.0,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.14946554999914952
+        },
+        "baseline": {
+          "dispatch": {
+            "mode": "baseline",
+            "path": "baseline",
+            "reasons": [
+              "forced baseline"
+            ],
+            "validation_cached": false
+          },
+          "mode": "baseline",
+          "versus_oracle": {
+            "metrics": {
+              "dk": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.13347244262695312,
+                "mean_absolute_error": 0.0005874890872898201,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.003400925859885125,
+                "relative_rmse": 0.003400925859885125,
+                "tolerance": 0.02
+              },
+              "dq": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.014525890350341797,
+                "mean_absolute_error": 0.0001523763842972888,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0028465713644491,
+                "relative_rmse": 0.0028465713644491,
+                "tolerance": 0.02
+              },
+              "dv": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.17510986328125,
+                "mean_absolute_error": 0.0006326911097858101,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.0029770487857935122,
+                "relative_rmse": 0.0029770487857935122,
+                "tolerance": 0.02
+              },
+              "output": {
+                "actual_inf_count": 0,
+                "actual_nan_count": 0,
+                "maximum_absolute_error": 0.010312795639038086,
+                "mean_absolute_error": 0.00018516756927056122,
+                "pass": true,
+                "reference_inf_count": 0,
+                "reference_nan_count": 0,
+                "relative_l2_error": 0.002685164311753232,
+                "relative_rmse": 0.002685164311753232,
+                "tolerance": 0.015
+              }
+            },
+            "pass": true
+          },
+          "wall_time_seconds": 0.3933740180073073
+        }
+      },
+      "pass": true,
+      "reference": {
+        "chunk_size": 512,
+        "exact_requested_length": 65536,
+        "number_of_chunks": 128,
+        "peak_allocated_bytes": 15594935296,
+        "peak_reserved_bytes": 16601055232,
+        "shape_substitution": false,
+        "wall_time_seconds": 50.34912795100536
+      },
+      "selection_validation": {
+        "causal_active_ids": true,
+        "maximum_count": 16,
+        "minimum_count": 1,
+        "order_property": true,
+        "pass": true,
+        "unique_active_ids": true
+      }
+    }
+  ],
+  "seeds": [
+    17,
+    41,
+    97
+  ],
+  "tolerances": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}

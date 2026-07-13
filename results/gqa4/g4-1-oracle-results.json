@@ -1,0 +1,2019 @@
+{
+  "cases": [
+    {
+      "baseline_check": false,
+      "block_size": 4,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 1,
+      "length": 9,
+      "name": "diagnostic_t9",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 16,
+      "query_heads": 4,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 12,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 33,
+      "name": "target_short_t33",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 64,
+      "name": "target_boundary_t64",
+      "partial_causal_block": false,
+      "pattern": "local",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 4,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 65,
+      "name": "target_partial_t65_unsorted",
+      "partial_causal_block": true,
+      "pattern": "local",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        41
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": false
+    },
+    {
+      "baseline_check": true,
+      "block_size": 32,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 99,
+      "name": "target_variable_t99_sink",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        97
+      ],
+      "topk": 16,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": true,
+      "block_size": 64,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 131,
+      "name": "target_partial_t131",
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 8,
+      "unsorted": false,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": false,
+      "block_size": 64,
+      "duplicate_dispatch_disposition": "eligible_for_future_testing",
+      "duplicates": false,
+      "gqa_ratio": 4,
+      "kv_heads": 4,
+      "length": 193,
+      "name": "target_failure_shape_t193",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 192,
+      "query_heads": 16,
+      "seeds": [
+        17
+      ],
+      "topk": 16,
+      "unsorted": true,
+      "value_dim": 128,
+      "variable_counts": true
+    },
+    {
+      "baseline_check": false,
+      "block_size": 4,
+      "duplicate_dispatch_disposition": "fallback",
+      "duplicates": true,
+      "gqa_ratio": 4,
+      "kv_heads": 1,
+      "length": 9,
+      "name": "duplicate_multiset_t9",
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "qk_dim": 16,
+      "query_heads": 4,
+      "seeds": [
+        17,
+        41,
+        97
+      ],
+      "topk": 4,
+      "unsorted": true,
+      "value_dim": 12,
+      "variable_counts": true
+    }
+  ],
+  "baseline_dkdv_limitation": {
+    "log": "results/gqa4/g4-1-baseline-failure.log",
+    "reproduced": true,
+    "stage": "Triton compilation before dK/dV launch",
+    "error": "Input shapes should have M >= 1, N >= 1 and K >= 16",
+    "failing_reduction": "dV [BS,G] @ [G,BV] with G=4"
+  },
+  "classification": "GQA4_ORACLE_READY",
+  "environment": {
+    "compute_capability": "9.0",
+    "cuda_runtime": "12.8",
+    "device_visible_index": 0,
+    "gpu": "NVIDIA H100 NVL",
+    "torch": "2.11.0+cu128"
+  },
+  "gqa_mapping": "four contiguous query heads map to each KV head: kvh = qh // 4",
+  "high_precision": {
+    "dtype": "float64",
+    "finite_difference_epsilon": 1e-05,
+    "finite_difference_tolerance": 2e-05,
+    "finite_differences": {
+      "dk": {
+        "absolute_error": 6.910061411957713e-11,
+        "analytical": -0.6984466583956457,
+        "coordinate": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "numerical": -0.6984466584647463,
+        "pass": true
+      },
+      "dq": {
+        "absolute_error": 6.055510259894703e-12,
+        "analytical": -0.015895848909879624,
+        "coordinate": [
+          0,
+          3,
+          3,
+          2
+        ],
+        "numerical": -0.015895848903824113,
+        "pass": true
+      },
+      "dv": {
+        "absolute_error": 1.6124435120445924e-11,
+        "analytical": -2.4804845535070488,
+        "coordinate": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "numerical": -2.4804845534909243,
+        "pass": true
+      }
+    },
+    "phase1_oracle_gradcheck": "pass",
+    "status": "pass"
+  },
+  "repeated_query_head_contributions": {
+    "dk_joint_vs_sum": {
+      "actual_inf_count": 0,
+      "actual_nan_count": 0,
+      "actual_norm": 5.419772624969482,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "reference_inf_count": 0,
+      "reference_nan_count": 0,
+      "reference_norm": 5.419772624969482,
+      "relative_l2_error": 0.0,
+      "relative_rmse": 0.0,
+      "worst_error_location": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "dv_joint_vs_sum": {
+      "actual_inf_count": 0,
+      "actual_nan_count": 0,
+      "actual_norm": 10.635509490966797,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "reference_inf_count": 0,
+      "reference_nan_count": 0,
+      "reference_norm": 10.635509490966797,
+      "relative_l2_error": 0.0,
+      "relative_rmse": 0.0,
+      "worst_error_location": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "mapping": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "status": "pass"
+  },
+  "runs": [
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "diagnostic_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.44321060180664,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 7.858065509935841e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.443211555480957,
+          "relative_l2_error": 1.310513937369251e-07,
+          "relative_rmse": 1.310514079477798e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.37403392791748,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.7014905097312294e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.37403392791748,
+          "relative_l2_error": 7.101479582161119e-08,
+          "relative_rmse": 7.101479582161119e-08,
+          "worst_error_location": [
+            0,
+            5,
+            1,
+            0
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 13.555213928222656,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.462407564962632e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 13.555214881896973,
+          "relative_l2_error": 1.1944644029426854e-07,
+          "relative_rmse": 1.1944644029426854e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 14.77263355255127,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 1.4055998690309934e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 14.77263355255127,
+          "relative_l2_error": 5.0062336498513105e-08,
+          "relative_rmse": 5.0062336498513105e-08,
+          "worst_error_location": [
+            0,
+            4,
+            2,
+            7
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.19194210000569,
+      "scalar_oracle_seconds": 0.05858890700619668,
+      "seed": 17,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "diagnostic_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.354225158691406,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 1.3720915376325138e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.354224681854248,
+          "relative_l2_error": 1.41580827062171e-07,
+          "relative_rmse": 1.41580827062171e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            15
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.53814697265625,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 2.6819718186743557e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.53814697265625,
+          "relative_l2_error": 1.0341556588855383e-07,
+          "relative_rmse": 1.0341555878312647e-07,
+          "worst_error_location": [
+            0,
+            6,
+            0,
+            3
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.135645866394043,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 3.622912799983169e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.135644912719727,
+          "relative_l2_error": 8.542230034436216e-08,
+          "relative_rmse": 8.54222932389348e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.369379997253418,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 2.2397521206585225e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.369379043579102,
+          "relative_l2_error": 6.612792446958338e-08,
+          "relative_rmse": 6.612792446958338e-08,
+          "worst_error_location": [
+            0,
+            8,
+            2,
+            1
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.006578499989700504,
+      "scalar_oracle_seconds": 0.05117492700810544,
+      "seed": 41,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "diagnostic_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.470325469970703,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 5.261517344479216e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.470324993133545,
+          "relative_l2_error": 1.1073389316607063e-07,
+          "relative_rmse": 1.1073390027149799e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            5
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.367730140686035,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 0.00010587612632662058,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.367730140686035,
+          "relative_l2_error": 7.550337954853603e-08,
+          "relative_rmse": 7.550338665396339e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.169153213500977,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.2554019122035243e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.169153213500977,
+          "relative_l2_error": 9.486841889838615e-08,
+          "relative_rmse": 9.486842600381351e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.49997329711914,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.504106871332624e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.49997329711914,
+          "relative_l2_error": 5.8557283466598165e-08,
+          "relative_rmse": 5.855727636117081e-08,
+          "worst_error_location": [
+            0,
+            4,
+            0,
+            10
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.006251319995499216,
+      "scalar_oracle_seconds": 0.050409766990924254,
+      "seed": 97,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 76.51193237304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 76.51011657714844,
+          "relative_l2_error": 0.0029616854153573513,
+          "relative_rmse": 0.002961685648187995,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.59004211425781,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 63.140647888183594,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.58951568603516,
+          "relative_l2_error": 0.0021016113460063934,
+          "relative_rmse": 0.0021016113460063934,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_short_t33",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 78.02099609375,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 0.001428225077688694,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 78.02099609375,
+          "relative_l2_error": 2.28631407139801e-07,
+          "relative_rmse": 2.2863142135065573e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            46
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 76.51011657714844,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 0.02849806472659111,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 76.51011657714844,
+          "relative_l2_error": 1.899122992199409e-07,
+          "relative_rmse": 1.8991231343079562e-07,
+          "worst_error_location": [
+            0,
+            21,
+            14,
+            84
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.93859100341797,
+          "max_absolute_error": 1.430511474609375e-06,
+          "max_relative_error": 0.0006065715570002794,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.93859100341797,
+          "relative_l2_error": 1.8070771545808384e-07,
+          "relative_rmse": 1.8070770124722912e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            24
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.58950805664062,
+          "max_absolute_error": 5.438923835754395e-07,
+          "max_relative_error": 0.0378558412194252,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.58951568603516,
+          "relative_l2_error": 1.4124638880730345e-07,
+          "relative_rmse": 1.4124638880730345e-07,
+          "worst_error_location": [
+            0,
+            14,
+            3,
+            74
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.08481143100652844,
+      "scalar_oracle_seconds": 2.2497301020048326,
+      "seed": 17,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 81.79568481445312,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 81.80645751953125,
+          "relative_l2_error": 0.00293968478217721,
+          "relative_rmse": 0.002939684549346566,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 114.2164077758789,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 114.21766662597656,
+          "relative_l2_error": 0.0021111182868480682,
+          "relative_rmse": 0.0021111182868480682,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_short_t33",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 82.4130630493164,
+          "max_absolute_error": 1.430511474609375e-06,
+          "max_relative_error": 0.00421333871781826,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 82.41305541992188,
+          "relative_l2_error": 2.3515983116340067e-07,
+          "relative_rmse": 2.3515984537425538e-07,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            152
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 81.80646514892578,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 0.014119516126811504,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 81.80645751953125,
+          "relative_l2_error": 1.9793630201547785e-07,
+          "relative_rmse": 1.9793628780462313e-07,
+          "worst_error_location": [
+            0,
+            4,
+            0,
+            115
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.45993041992188,
+          "max_absolute_error": 2.384185791015625e-06,
+          "max_relative_error": 0.0020828228443861008,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.45993041992188,
+          "relative_l2_error": 1.817600860931634e-07,
+          "relative_rmse": 1.817600860931634e-07,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            91
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 114.21766662597656,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 0.010598031803965569,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 114.21766662597656,
+          "relative_l2_error": 1.432241987231464e-07,
+          "relative_rmse": 1.432241987231464e-07,
+          "worst_error_location": [
+            0,
+            5,
+            10,
+            81
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.07375845299975481,
+      "scalar_oracle_seconds": 2.237303026995505,
+      "seed": 41,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.80986785888672,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 122.3059310913086,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.79385375976562,
+          "relative_l2_error": 0.002936900593340397,
+          "relative_rmse": 0.0029369003605097532,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 113.22333526611328,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 43.412418365478516,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 113.2259521484375,
+          "relative_l2_error": 0.0021596357692033052,
+          "relative_rmse": 0.0021596357692033052,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_short_t33",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.18650817871094,
+          "max_absolute_error": 8.344650268554688e-07,
+          "max_relative_error": 0.0035679133143275976,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.1865005493164,
+          "relative_l2_error": 2.1966810948015336e-07,
+          "relative_rmse": 2.1966809526929865e-07,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            29
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.79385375976562,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 0.011428477242588997,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.79385375976562,
+          "relative_l2_error": 1.848336097509673e-07,
+          "relative_rmse": 1.848336097509673e-07,
+          "worst_error_location": [
+            0,
+            5,
+            14,
+            39
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.38719177246094,
+          "max_absolute_error": 1.430511474609375e-06,
+          "max_relative_error": 0.0010028377873823047,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.38719177246094,
+          "relative_l2_error": 1.8024618952949822e-07,
+          "relative_rmse": 1.8024618952949822e-07,
+          "worst_error_location": [
+            0,
+            1,
+            1,
+            123
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 113.2259521484375,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 0.004661468788981438,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 113.2259521484375,
+          "relative_l2_error": 1.4362328215611342e-07,
+          "relative_rmse": 1.4362329636696813e-07,
+          "worst_error_location": [
+            0,
+            5,
+            14,
+            68
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.07477133299107663,
+      "scalar_oracle_seconds": 2.389999033010099,
+      "seed": 97,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 92.64149475097656,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 92.634765625,
+          "relative_l2_error": 0.0029320591129362583,
+          "relative_rmse": 0.0029320591129362583,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.1821746826172,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 92.42857360839844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.17941284179688,
+          "relative_l2_error": 0.002194714266806841,
+          "relative_rmse": 0.002194714266806841,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_boundary_t64",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 93.67036437988281,
+          "max_absolute_error": 1.1920928955078125e-06,
+          "max_relative_error": 0.00937500037252903,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 93.67035675048828,
+          "relative_l2_error": 2.676669055290404e-07,
+          "relative_rmse": 2.676669339507498e-07,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            171
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 92.634765625,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 0.11732742935419083,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 92.634765625,
+          "relative_l2_error": 2.0818600887650973e-07,
+          "relative_rmse": 2.0818600887650973e-07,
+          "worst_error_location": [
+            0,
+            21,
+            14,
+            84
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.4003448486328,
+          "max_absolute_error": 2.384185791015625e-06,
+          "max_relative_error": 0.07008086144924164,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.4003448486328,
+          "relative_l2_error": 2.187109942042298e-07,
+          "relative_rmse": 2.1871097999337508e-07,
+          "worst_error_location": [
+            0,
+            11,
+            1,
+            11
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.17941284179688,
+          "max_absolute_error": 5.960464477539062e-07,
+          "max_relative_error": 0.0378558412194252,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.17941284179688,
+          "relative_l2_error": 1.5729297331290581e-07,
+          "relative_rmse": 1.5729297331290581e-07,
+          "worst_error_location": [
+            0,
+            58,
+            2,
+            16
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.143438810002408,
+      "scalar_oracle_seconds": 8.609509371992317,
+      "seed": 17,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.84675598144531,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.85371398925781,
+          "relative_l2_error": 0.002897559432312846,
+          "relative_rmse": 0.002897559432312846,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 128.11676025390625,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 128.11911010742188,
+          "relative_l2_error": 0.0022091143764555454,
+          "relative_rmse": 0.0022091143764555454,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_partial_t65_unsorted",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.83446502685547,
+          "max_absolute_error": 1.430511474609375e-06,
+          "max_relative_error": 0.059778790920972824,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.83446502685547,
+          "relative_l2_error": 2.71004154228649e-07,
+          "relative_rmse": 2.71004154228649e-07,
+          "worst_error_location": [
+            0,
+            5,
+            3,
+            32
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.85371398925781,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 0.014119516126811504,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.85371398925781,
+          "relative_l2_error": 2.1407090855518618e-07,
+          "relative_rmse": 2.1407089434433146e-07,
+          "worst_error_location": [
+            0,
+            4,
+            0,
+            115
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 129.95758056640625,
+          "max_absolute_error": 2.384185791015625e-06,
+          "max_relative_error": 0.015202702954411507,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 129.95758056640625,
+          "relative_l2_error": 2.2197866655915277e-07,
+          "relative_rmse": 2.2197866655915277e-07,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            91
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 128.11911010742188,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 0.057692307978868484,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 128.11911010742188,
+          "relative_l2_error": 1.6126176660691272e-07,
+          "relative_rmse": 1.6126178081776743e-07,
+          "worst_error_location": [
+            0,
+            5,
+            10,
+            81
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.14399724200484343,
+      "scalar_oracle_seconds": 8.91369370999746,
+      "seed": 41,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.5378646850586,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 181.62371826171875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.52703094482422,
+          "relative_l2_error": 0.0028908930253237486,
+          "relative_rmse": 0.0028908932581543922,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.1837921142578,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 90.82608795166016,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.18565368652344,
+          "relative_l2_error": 0.002288650721311569,
+          "relative_rmse": 0.002288650721311569,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_variable_t99_sink",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.50506591796875,
+          "max_absolute_error": 1.6689300537109375e-06,
+          "max_relative_error": 0.007736650295555592,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.50506591796875,
+          "relative_l2_error": 3.0217739777071984e-07,
+          "relative_rmse": 3.0217739777071984e-07,
+          "worst_error_location": [
+            0,
+            4,
+            3,
+            0
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.52703094482422,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 0.011428477242588997,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.52703094482422,
+          "relative_l2_error": 2.2043985836717184e-07,
+          "relative_rmse": 2.2043984415631712e-07,
+          "worst_error_location": [
+            0,
+            90,
+            13,
+            135
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 139.227783203125,
+          "max_absolute_error": 2.86102294921875e-06,
+          "max_relative_error": 0.005258253309875727,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 139.227783203125,
+          "relative_l2_error": 2.5760149924280995e-07,
+          "relative_rmse": 2.5760149924280995e-07,
+          "worst_error_location": [
+            0,
+            4,
+            3,
+            62
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.18565368652344,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 0.022900763899087906,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.18565368652344,
+          "relative_l2_error": 1.725063754065559e-07,
+          "relative_rmse": 1.725063896174106e-07,
+          "worst_error_location": [
+            0,
+            5,
+            14,
+            68
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.23274358799972106,
+      "scalar_oracle_seconds": 19.757407327997498,
+      "seed": 97,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 110.77755737304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1655.6044921875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 110.77079772949219,
+          "relative_l2_error": 0.0029106545262038708,
+          "relative_rmse": 0.002910654293373227,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.80711364746094,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 175.48663330078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.80349731445312,
+          "relative_l2_error": 0.0022268365137279034,
+          "relative_rmse": 0.0022268365137279034,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        },
+        "status": "pass",
+        "thresholds": {
+          "dq": 0.02,
+          "output": 0.015
+        }
+      },
+      "case": "target_partial_t131",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 111.91792297363281,
+          "max_absolute_error": 1.7881393432617188e-06,
+          "max_relative_error": 0.06434124708175659,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 111.91792297363281,
+          "relative_l2_error": 3.2276631145577994e-07,
+          "relative_rmse": 3.2276631145577994e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            117
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 110.77079772949219,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 0.13304349780082703,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 110.77079772949219,
+          "relative_l2_error": 2.3088171019480797e-07,
+          "relative_rmse": 2.3088171019480797e-07,
+          "worst_error_location": [
+            0,
+            122,
+            9,
+            7
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.3184356689453,
+          "max_absolute_error": 2.384185791015625e-06,
+          "max_relative_error": 0.09236110746860504,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.3184356689453,
+          "relative_l2_error": 2.6339998271396325e-07,
+          "relative_rmse": 2.6339998271396325e-07,
+          "worst_error_location": [
+            0,
+            11,
+            2,
+            91
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.80349731445312,
+          "max_absolute_error": 5.438923835754395e-07,
+          "max_relative_error": 0.0378558412194252,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.80349731445312,
+          "relative_l2_error": 1.670349831783824e-07,
+          "relative_rmse": 1.670349831783824e-07,
+          "worst_error_location": [
+            0,
+            14,
+            3,
+            74
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.29862721399695147,
+      "scalar_oracle_seconds": 34.76361984699906,
+      "seed": 17,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "target_failure_shape_t193",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "10": 2,
+        "11": 2,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 120.1417007446289,
+          "max_absolute_error": 2.1457672119140625e-06,
+          "max_relative_error": 0.06705522537231445,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 120.1417007446289,
+          "relative_l2_error": 3.803985464401194e-07,
+          "relative_rmse": 3.803985748618288e-07,
+          "worst_error_location": [
+            0,
+            0,
+            3,
+            80
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 118.82748413085938,
+          "max_absolute_error": 8.344650268554688e-07,
+          "max_relative_error": 0.13304349780082703,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 118.82748413085938,
+          "relative_l2_error": 2.4959970801319287e-07,
+          "relative_rmse": 2.4959970801319287e-07,
+          "worst_error_location": [
+            0,
+            26,
+            1,
+            158
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 153.89353942871094,
+          "max_absolute_error": 2.1457672119140625e-06,
+          "max_relative_error": 0.12665987014770508,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 153.89352416992188,
+          "relative_l2_error": 3.1386738896799216e-07,
+          "relative_rmse": 3.1386738896799216e-07,
+          "worst_error_location": [
+            0,
+            23,
+            3,
+            108
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.88919067382812,
+          "max_absolute_error": 8.344650268554688e-07,
+          "max_relative_error": 0.0378558412194252,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.88919067382812,
+          "relative_l2_error": 1.7989557932196476e-07,
+          "relative_rmse": 1.7989556511111005e-07,
+          "worst_error_location": [
+            0,
+            51,
+            7,
+            9
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.574129583008471,
+      "scalar_oracle_seconds": 77.85175001600874,
+      "seed": 17,
+      "valid_block_ids_unique": true
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "duplicate_multiset_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.536345481872559,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 5.002118996344507e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.536345481872559,
+          "relative_l2_error": 2.0236819864294375e-07,
+          "relative_rmse": 2.0236821285379847e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.75719928741455,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 2.0616431356756948e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.75719928741455,
+          "relative_l2_error": 6.999508883609451e-08,
+          "relative_rmse": 6.999508173066715e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            11
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.18858814239502,
+          "max_absolute_error": 1.9073486328125e-06,
+          "max_relative_error": 6.259134352148976e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.18858814239502,
+          "relative_l2_error": 1.9924361538414814e-07,
+          "relative_rmse": 1.9924360117329343e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.943158149719238,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.3748714081884827e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.943158149719238,
+          "relative_l2_error": 5.091802890433428e-08,
+          "relative_rmse": 5.09180253516206e-08,
+          "worst_error_location": [
+            0,
+            1,
+            3,
+            0
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.007042223995085806,
+      "scalar_oracle_seconds": 0.06445140100549906,
+      "seed": 17,
+      "valid_block_ids_unique": false
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "duplicate_multiset_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.9455437660217285,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.0599876986816525e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.9455437660217285,
+          "relative_l2_error": 2.19235062104417e-07,
+          "relative_rmse": 2.1923507631527173e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.60230016708374,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 8.509466169925872e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.602299690246582,
+          "relative_l2_error": 8.819981900387575e-08,
+          "relative_rmse": 8.81998261093031e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            5
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.614871978759766,
+          "max_absolute_error": 5.960464477539062e-07,
+          "max_relative_error": 1.0265704077028204e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.614871978759766,
+          "relative_l2_error": 1.285718411736525e-07,
+          "relative_rmse": 1.285718411736525e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            4
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.84929084777832,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.2067044963259832e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.84929084777832,
+          "relative_l2_error": 4.899867178664863e-08,
+          "relative_rmse": 4.899867178664863e-08,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.0057907009904738516,
+      "scalar_oracle_seconds": 0.06313357800536323,
+      "seed": 41,
+      "valid_block_ids_unique": false
+    },
+    {
+      "baseline_forward_dq": {
+        "reason": "oracle-only diagnostic or duplicate case",
+        "status": "not_run"
+      },
+      "case": "duplicate_multiset_t9",
+      "head_mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "oracle_comparison": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.127787113189697,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.1087258573970757e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.127786636352539,
+          "relative_l2_error": 2.3348097499820142e-07,
+          "relative_rmse": 2.3348098920905613e-07,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.398577690124512,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.1464564522611909e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.398577690124512,
+          "relative_l2_error": 6.117469553146293e-08,
+          "relative_rmse": 6.117469553146293e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.31536865234375,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.233633495052345e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.31536865234375,
+          "relative_l2_error": 1.4825414496044687e-07,
+          "relative_rmse": 1.4825415917130158e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.753774642944336,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.822527560259914e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.753774642944336,
+          "relative_l2_error": 4.090928840128072e-08,
+          "relative_rmse": 4.090928484856704e-08,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            10
+          ]
+        }
+      },
+      "oracle_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "phase1_oracle_seconds": 0.0056662839924683794,
+      "scalar_oracle_seconds": 0.06306520399812143,
+      "seed": 97,
+      "valid_block_ids_unique": false
+    }
+  ],
+  "thresholds_unchanged_from_phase1": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}

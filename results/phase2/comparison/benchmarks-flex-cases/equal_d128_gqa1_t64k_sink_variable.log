@@ -1,0 +1,1 @@
+{"case_id": "equal_d128_gqa1_t64k_sink_variable", "implementation": "flex", "status": "pass", "median_ms": 16.630313999485224}

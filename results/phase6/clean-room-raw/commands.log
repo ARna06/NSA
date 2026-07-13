@@ -1,0 +1,101 @@
+Phase 6 isolated clean-room command log
+Portable source checkpoint: 69b35d7180b52f4c27086a792e4692f87efa1e52
+Physical device: CUDA_VISIBLE_DEVICES=1
+
+1. Export and verify the portable outer source
+
+git bundle create /tmp/nsa-phase6-release/nsa-a1-phase6-69b35d7.bundle refs/heads/phase6-portable-artifact
+git bundle verify /tmp/nsa-phase6-release/nsa-a1-phase6-69b35d7.bundle
+sha256sum /tmp/nsa-phase6-release/nsa-a1-phase6-69b35d7.bundle
+
+2. Create a new clean-room directory and independently clone outer source
+
+mkdir -p /tmp/nsa-phase6-cleanroom-69b35d7
+env -u GIT_ALTERNATE_OBJECT_DIRECTORIES git clone --no-local --branch phase6-portable-artifact /tmp/nsa-phase6-release/nsa-a1-phase6-69b35d7.bundle /tmp/nsa-phase6-cleanroom-69b35d7/repo
+/home/scdlds_abhikrana/miniconda3/envs/research/bin/python -m venv --system-site-packages /tmp/nsa-phase6-cleanroom-69b35d7/venv
+mkdir /tmp/nsa-phase6-cleanroom-69b35d7/triton-cache /tmp/nsa-phase6-cleanroom-69b35d7/output
+
+3. Verify the pinned binary environment
+
+cd /tmp/nsa-phase6-cleanroom-69b35d7/repo
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh environment
+
+4. Reconstruct both unavailable dependencies only from packaged bundles
+
+PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh reconstruct
+
+5. Verify source, dependency, contract, and bundle hashes
+
+PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh verify
+
+6. Prove independent object availability
+
+git -C fla-native-sparse-attention count-objects -v
+git -C fla-native-sparse-attention/3rdparty/flash-linear-attention count-objects -v
+find .git fla-native-sparse-attention/.git -path '*/objects/info/alternates' -print -exec cat {} \;
+git -C fla-native-sparse-attention rev-parse HEAD
+git -C fla-native-sparse-attention/3rdparty/flash-linear-attention rev-parse HEAD
+
+7. Compatibility suite
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh compatibility /tmp/nsa-phase6-cleanroom-69b35d7/output/compatibility.json
+
+8. Full Phase 1 and A1 correctness suites
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh a1-correctness /tmp/nsa-phase6-cleanroom-69b35d7/output/phase1 /tmp/nsa-phase6-cleanroom-69b35d7/output/a1-correctness.json
+
+9. Dispatcher suite
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh dispatcher
+
+10. Chunked-oracle unit/equivalence suite
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh exact-unit
+
+11. Complete exact-length matrix, including three 64K seeds
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh exact-full /tmp/nsa-phase6-cleanroom-69b35d7/output/exact-full.json /tmp/nsa-phase6-cleanroom-69b35d7/output/exact-full.csv
+
+12. Frozen workspace protocol
+
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache /tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python -m phase3.remediation.measure_memory --output /tmp/nsa-phase6-cleanroom-69b35d7/output/workspace.csv
+
+13. Canonical Phase 4C end-to-end benchmark
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh benchmark /tmp/nsa-phase6-cleanroom-69b35d7/output/benchmark
+
+14. Three complete Phase 3 timing processes
+
+for run in 1 2 3; do CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache /tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python -m phase3.remediation.counter_free_benchmark --output "/tmp/nsa-phase6-cleanroom-69b35d7/output/phase3-perf-run${run}.json"; done
+
+15. Final integrity and process checks
+
+CUDA_VISIBLE_DEVICES=1 PYTHON_BIN=/tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-69b35d7/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh verify
+git status --short
+git -C fla-native-sparse-attention status --short
+find .git fla-native-sparse-attention/.git -path '*/objects/info/alternates' -print -exec cat {} \;
+nvidia-smi --id=1 --query-gpu=index,name,uuid,memory.used,temperature.gpu,pstate --format=csv
+nvidia-smi --query-compute-apps=gpu_uuid,pid,process_name,used_memory --format=csv,noheader
+
+16. Export and reconstruct the final hardened checkpoint
+
+git bundle create /tmp/nsa-phase6-release/nsa-a1-phase6-6bf9675.bundle refs/heads/phase6-portable-artifact
+git bundle verify /tmp/nsa-phase6-release/nsa-a1-phase6-6bf9675.bundle
+env -u GIT_ALTERNATE_OBJECT_DIRECTORIES git clone --no-local --branch phase6-portable-artifact /tmp/nsa-phase6-release/nsa-a1-phase6-6bf9675.bundle /tmp/nsa-phase6-cleanroom-final-6bf9675/repo
+/home/scdlds_abhikrana/miniconda3/envs/research/bin/python -m venv --system-site-packages /tmp/nsa-phase6-cleanroom-final-6bf9675/venv
+mkdir /tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache /tmp/nsa-phase6-cleanroom-final-6bf9675/output
+
+17. Strict final environment, reconstruction, and integrity gates
+
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh environment
+PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh reconstruct
+PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh verify
+
+18. Final-checkpoint minimum verification suite
+
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh compatibility /tmp/nsa-phase6-cleanroom-final-6bf9675/output/compatibility.json
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh a1-correctness /tmp/nsa-phase6-cleanroom-final-6bf9675/output/phase1 /tmp/nsa-phase6-cleanroom-final-6bf9675/output/a1-correctness.json
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh dispatcher
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh exact-unit
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh exact-64k /tmp/nsa-phase6-cleanroom-final-6bf9675/output/exact-64k.json /tmp/nsa-phase6-cleanroom-final-6bf9675/output/exact-64k.csv
+CUDA_VISIBLE_DEVICES=1 NVCC=/Datastorage/apps/codes/cuda-12.8/bin/nvcc PYTHON_BIN=/tmp/nsa-phase6-cleanroom-final-6bf9675/venv/bin/python TRITON_CACHE_DIR=/tmp/nsa-phase6-cleanroom-final-6bf9675/triton-cache env -u GIT_ALTERNATE_OBJECT_DIRECTORIES artifact/run.sh benchmark /tmp/nsa-phase6-cleanroom-final-6bf9675/output/benchmark

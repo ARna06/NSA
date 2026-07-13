@@ -1,0 +1,4745 @@
+[
+  {
+    "block_size": 64,
+    "case_id": "paper_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 17192,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 25384,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 41768,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_t64k_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 64,
+    "reason": "FSA requires Dqk == Dv",
+    "seed": 74536,
+    "status": "unsupported",
+    "topk": 16,
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.2704260781056889,
+        "max_ms": 1.013795001199469,
+        "median_ms": 1.0021259986388031,
+        "min_ms": 0.9751510006026365,
+        "p80_ms": 1.0060744010843337,
+        "p95_ms": 1.0117631012690254,
+        "samples_ms": [
+          1.013795001199469,
+          0.9751510006026365,
+          1.0021259986388031,
+          1.002283999696374,
+          1.0070220014313236,
+          0.9976929977710824,
+          0.9892420021060389
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 1.1786453903792369,
+        "max_ms": 0.9947519898414612,
+        "median_ms": 0.9890239834785461,
+        "min_ms": 0.9621120095252991,
+        "p80_ms": 0.9934080123901368,
+        "p95_ms": 0.9946367979049683,
+        "samples_ms": [
+          0.9943680167198181,
+          0.9621120095252991,
+          0.9890239834785461,
+          0.9895679950714111,
+          0.9947519898414612,
+          0.9850239753723145,
+          0.9768959879875183
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 27193,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 1.1998888903132439,
+        "max_ms": 2.3008079988358077,
+        "median_ms": 2.241463000245858,
+        "min_ms": 2.2305109996523242,
+        "p80_ms": 2.270743201370351,
+        "p95_ms": 2.2936151995963883,
+        "samples_ms": [
+          2.3008079988358077,
+          2.2768320013710763,
+          2.2305109996523242,
+          2.2463880013674498,
+          2.241463000245858,
+          2.232915001513902,
+          2.231669001048431
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 3.243588998884661,
+      "kernel_only": {
+        "cv_percent": 0.8427994748487304,
+        "max_ms": 2.262176036834717,
+        "median_ms": 2.224735975265503,
+        "min_ms": 2.2165439128875732,
+        "p80_ms": 2.251494359970093,
+        "p95_ms": 2.260380816459656,
+        "samples_ms": [
+          2.2561919689178467,
+          2.262176036834717,
+          2.2165439128875732,
+          2.232703924179077,
+          2.224735975265503,
+          2.2194879055023193,
+          2.2183680534362793
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 184844800,
+      "peak_incremental_bytes": 134235648,
+      "peak_reserved_bytes": 211812352,
+      "persistent_bytes": 1981956
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.4499850247890689,
+        "max_ms": 0.9523250009806361,
+        "median_ms": 0.9481480010435916,
+        "min_ms": 0.9403639996889979,
+        "p80_ms": 0.9512295990134589,
+        "p95_ms": 0.9520778003206942,
+        "samples_ms": [
+          0.9475209990341682,
+          0.9481480010435916,
+          0.9515009987808298,
+          0.9403639996889979,
+          0.94405799973174,
+          0.9501439999439754,
+          0.9523250009806361
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.517030760688675,
+        "max_ms": 0.9401919841766357,
+        "median_ms": 0.9353280067443848,
+        "min_ms": 0.9280959963798523,
+        "p80_ms": 0.9387775897979737,
+        "p95_ms": 0.9398271858692169,
+        "samples_ms": [
+          0.929311990737915,
+          0.9353280067443848,
+          0.938975989818573,
+          0.9280959963798523,
+          0.9318720102310181,
+          0.9379839897155762,
+          0.9401919841766357
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 35385,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.5195270800791777,
+        "max_ms": 2.77192199791898,
+        "median_ms": 2.74828499823343,
+        "min_ms": 2.7347399991413113,
+        "p80_ms": 2.7633707970380783,
+        "p95_ms": 2.769832497506286,
+        "samples_ms": [
+          2.764956996543333,
+          2.75702599901706,
+          2.74828499823343,
+          2.741655000136234,
+          2.77192199791898,
+          2.7347399991413113,
+          2.7369359995645937
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 3.6964329992770217,
+      "kernel_only": {
+        "cv_percent": 0.4949611167648139,
+        "max_ms": 2.7586240768432617,
+        "median_ms": 2.7349441051483154,
+        "min_ms": 2.721503973007202,
+        "p80_ms": 2.745401620864868,
+        "p95_ms": 2.754793667793274,
+        "samples_ms": [
+          2.7458560466766357,
+          2.743583917617798,
+          2.7349441051483154,
+          2.7279679775238037,
+          2.7586240768432617,
+          2.721503973007202,
+          2.723328113555908
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 425569280,
+      "peak_incremental_bytes": 324229120,
+      "peak_reserved_bytes": 528482304,
+      "persistent_bytes": 4086788
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.7072662206369191,
+        "max_ms": 1.2941770000907127,
+        "median_ms": 1.2816319976991508,
+        "min_ms": 1.2696789999608882,
+        "p80_ms": 1.2895457970444113,
+        "p95_ms": 1.293204099056311,
+        "samples_ms": [
+          1.290933996642707,
+          1.2941770000907127,
+          1.2766719992214348,
+          1.2729039990517776,
+          1.2816319976991508,
+          1.2696789999608882,
+          1.2839929986512288
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.6527148182628411,
+        "max_ms": 1.2810560464859009,
+        "median_ms": 1.2694079875946045,
+        "min_ms": 1.2562880516052246,
+        "p80_ms": 1.272332787513733,
+        "p95_ms": 1.2785120248794555,
+        "samples_ms": [
+          1.2725759744644165,
+          1.2810560464859009,
+          1.26419198513031,
+          1.2606079578399658,
+          1.2694079875946045,
+          1.2562880516052246,
+          1.2713600397109985
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 51769,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.4078591712271882,
+        "max_ms": 3.977712000050815,
+        "median_ms": 3.947163997509051,
+        "min_ms": 3.9393299994117115,
+        "p80_ms": 3.9725042013742495,
+        "p95_ms": 3.9775731005647685,
+        "samples_ms": [
+          3.9421830006176606,
+          3.946215998439584,
+          3.947163997509051,
+          3.9393299994117115,
+          3.953524999815272,
+          3.977249001763994,
+          3.977712000050815
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 5.228795995208202,
+      "kernel_only": {
+        "cv_percent": 0.4332717967925936,
+        "max_ms": 3.964384078979492,
+        "median_ms": 3.933759927749634,
+        "min_ms": 3.9228479862213135,
+        "p80_ms": 3.959168004989624,
+        "p95_ms": 3.9642688512802122,
+        "samples_ms": [
+          3.9228479862213135,
+          3.9326400756835938,
+          3.933759927749634,
+          3.926111936569214,
+          3.939840078353882,
+          3.9639999866485596,
+          3.964384078979492
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 978048000,
+      "peak_incremental_bytes": 775241728,
+      "peak_reserved_bytes": 1430257664,
+      "persistent_bytes": 8296452
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.24366387708377304,
+        "max_ms": 2.5648850023571867,
+        "median_ms": 2.5540390015521552,
+        "min_ms": 2.5476609989709686,
+        "p80_ms": 2.559954000025755,
+        "p95_ms": 2.5636031015892513,
+        "samples_ms": [
+          2.557322000939166,
+          2.560611999797402,
+          2.5648850023571867,
+          2.5540390015521552,
+          2.5476609989709686,
+          2.5524580014462117,
+          2.548930002376437
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.23564715898006758,
+        "max_ms": 2.551487922668457,
+        "median_ms": 2.539680004119873,
+        "min_ms": 2.5352320671081543,
+        "p80_ms": 2.5466944694519045,
+        "p95_ms": 2.550441575050354,
+        "samples_ms": [
+          2.539423942565918,
+          2.5480000972747803,
+          2.551487922668457,
+          2.5414719581604004,
+          2.5352320671081543,
+          2.539680004119873,
+          2.5363519191741943
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.13006983006850587,
+        "max_ms": 6.53107800098951,
+        "median_ms": 6.516775003547082,
+        "min_ms": 6.507914997200714,
+        "p80_ms": 6.519537999702152,
+        "p95_ms": 6.52762440040533,
+        "samples_ms": [
+          6.508154001494404,
+          6.516775003547082,
+          6.508811999083264,
+          6.519565999042243,
+          6.519426002341788,
+          6.507914997200714,
+          6.53107800098951
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 9.070814005099237,
+      "kernel_only": {
+        "cv_percent": 0.148872172454654,
+        "max_ms": 6.5181121826171875,
+        "median_ms": 6.503871917724609,
+        "min_ms": 6.489344120025635,
+        "p80_ms": 6.506592178344727,
+        "p95_ms": 6.5146753787994385,
+        "samples_ms": [
+          6.489344120025635,
+          6.503871917724609,
+          6.495584011077881,
+          6.506656169891357,
+          6.506336212158203,
+          6.494431972503662,
+          6.5181121826171875
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 2277595648,
+      "peak_incremental_bytes": 1871623680,
+      "peak_reserved_bytes": 4177526784,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_uniform_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.43797402473157826,
+        "max_ms": 2.3466450002160855,
+        "median_ms": 2.3209780010802206,
+        "min_ms": 2.3170610002125613,
+        "p80_ms": 2.3233154017361812,
+        "p95_ms": 2.3397372009640094,
+        "samples_ms": [
+          2.3221009978442453,
+          2.317834001587471,
+          2.3466450002160855,
+          2.3209780010802206,
+          2.323619002709165,
+          2.3208359998534434,
+          2.3170610002125613
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.4643092040701464,
+        "max_ms": 2.3340799808502197,
+        "median_ms": 2.307584047317505,
+        "min_ms": 2.303744077682495,
+        "p80_ms": 2.310099172592163,
+        "p95_ms": 2.327023983001709,
+        "samples_ms": [
+          2.303744077682495,
+          2.304608106613159,
+          2.3340799808502197,
+          2.308255910873413,
+          2.3105599880218506,
+          2.307584047317505,
+          2.3041279315948486
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.20821316665759088,
+        "max_ms": 4.778962000273168,
+        "median_ms": 4.776608002430294,
+        "min_ms": 4.757104001328116,
+        "p80_ms": 4.778172198712127,
+        "p95_ms": 4.778823099695728,
+        "samples_ms": [
+          4.776865000167163,
+          4.776608002430294,
+          4.757515998790041,
+          4.757104001328116,
+          4.76486400293652,
+          4.778498998348368,
+          4.778962000273168
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 7.097586003510514,
+      "kernel_only": {
+        "cv_percent": 0.1944047116121413,
+        "max_ms": 4.765503883361816,
+        "median_ms": 4.758175849914551,
+        "min_ms": 4.744256019592285,
+        "p80_ms": 4.764473819732666,
+        "p95_ms": 4.765263986587525,
+        "samples_ms": [
+          4.758175849914551,
+          4.763552188873291,
+          4.74454402923584,
+          4.744256019592285,
+          4.751999855041504,
+          4.76470422744751,
+          4.765503883361816
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1689226752,
+      "peak_incremental_bytes": 1291303424,
+      "peak_reserved_bytes": 3605004288,
+      "persistent_bytes": 8911584
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_local_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.22297687308521014,
+        "max_ms": 2.281380999193061,
+        "median_ms": 2.2750269999960437,
+        "min_ms": 2.267162002681289,
+        "p80_ms": 2.2773010001401417,
+        "p95_ms": 2.280211899415008,
+        "samples_ms": [
+          2.2765690009691752,
+          2.269607000926044,
+          2.2774839999328833,
+          2.267162002681289,
+          2.2702640017087106,
+          2.2750269999960437,
+          2.281380999193061
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2295385159998871,
+        "max_ms": 2.269376039505005,
+        "median_ms": 2.258431911468506,
+        "min_ms": 2.25433611869812,
+        "p80_ms": 2.2640384674072265,
+        "p95_ms": 2.2679072618484497,
+        "samples_ms": [
+          2.258431911468506,
+          2.2567360401153564,
+          2.2644801139831543,
+          2.25433611869812,
+          2.2577919960021973,
+          2.2622718811035156,
+          2.269376039505005
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.15704835896883776,
+        "max_ms": 5.6581879980512895,
+        "median_ms": 5.639590999635402,
+        "min_ms": 5.634796001686482,
+        "p80_ms": 5.649563598854002,
+        "p95_ms": 5.656254798304872,
+        "samples_ms": [
+          5.6581879980512895,
+          5.636858000798384,
+          5.636390000290703,
+          5.651743998896563,
+          5.639590999635402,
+          5.634796001686482,
+          5.640841998683754
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 7.914617999631446,
+      "kernel_only": {
+        "cv_percent": 0.1321695512418236,
+        "max_ms": 5.639711856842041,
+        "median_ms": 5.626848220825195,
+        "min_ms": 5.6216959953308105,
+        "p80_ms": 5.636435317993164,
+        "p95_ms": 5.639385557174682,
+        "samples_ms": [
+          5.639711856842041,
+          5.623744010925293,
+          5.622848033905029,
+          5.63862419128418,
+          5.626848220825195,
+          5.6216959953308105,
+          5.627679824829102
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1178442240,
+      "peak_incremental_bytes": 772716032,
+      "peak_reserved_bytes": 3045064704,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_local_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.38050712933203895,
+        "max_ms": 2.1929849972366355,
+        "median_ms": 2.1867360010219272,
+        "min_ms": 2.1723800018662587,
+        "p80_ms": 2.191273800417548,
+        "p95_ms": 2.192707198264543,
+        "samples_ms": [
+          2.1920590006629936,
+          2.1867360010219272,
+          2.1723800018662587,
+          2.1881329994357657,
+          2.173589000449283,
+          2.1929849972366355,
+          2.183059998060344
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.35523338715532454,
+        "max_ms": 2.180351972579956,
+        "median_ms": 2.1728320121765137,
+        "min_ms": 2.159264087677002,
+        "p80_ms": 2.1752256393432616,
+        "p95_ms": 2.178931188583374,
+        "samples_ms": [
+          2.173664093017578,
+          2.1728320121765137,
+          2.159264087677002,
+          2.1756160259246826,
+          2.1609280109405518,
+          2.180351972579956,
+          2.170880079269409
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.1705731176448283,
+        "max_ms": 4.289543001505081,
+        "median_ms": 4.278389002138283,
+        "min_ms": 4.268968001269968,
+        "p80_ms": 4.2845287985983305,
+        "p95_ms": 4.288196900597541,
+        "samples_ms": [
+          4.278389002138283,
+          4.289543001505081,
+          4.2850559984799474,
+          4.277034997357987,
+          4.271567999239778,
+          4.268968001269968,
+          4.2824199990718625
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 6.46512500316021,
+      "kernel_only": {
+        "cv_percent": 0.18006977558205808,
+        "max_ms": 4.275807857513428,
+        "median_ms": 4.26313591003418,
+        "min_ms": 4.255583763122559,
+        "p80_ms": 4.271379184722901,
+        "p95_ms": 4.274636697769165,
+        "samples_ms": [
+          4.259232044219971,
+          4.275807857513428,
+          4.271903991699219,
+          4.26313591003418,
+          4.25820779800415,
+          4.255583763122559,
+          4.269279956817627
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1038968320,
+      "peak_incremental_bytes": 641044992,
+      "peak_reserved_bytes": 2921332736,
+      "persistent_bytes": 8911584
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.35530567115551986,
+        "max_ms": 2.33050099996035,
+        "median_ms": 2.324058998055989,
+        "min_ms": 2.3061790016072337,
+        "p80_ms": 2.328100999147864,
+        "p95_ms": 2.3298958996747388,
+        "samples_ms": [
+          2.326568999706069,
+          2.3061790016072337,
+          2.33050099996035,
+          2.324058998055989,
+          2.328483999008313,
+          2.3176350005087443,
+          2.3224739998113364
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.35225648109956287,
+        "max_ms": 2.3176000118255615,
+        "median_ms": 2.3102400302886963,
+        "min_ms": 2.2930240631103516,
+        "p80_ms": 2.314995288848877,
+        "p95_ms": 2.3171008348464968,
+        "samples_ms": [
+          2.3084158897399902,
+          2.2930240631103516,
+          2.3176000118255615,
+          2.311232089996338,
+          2.3159360885620117,
+          2.305408000946045,
+          2.3102400302886963
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.24946744974346383,
+        "max_ms": 8.264690997748403,
+        "median_ms": 8.216293001169106,
+        "min_ms": 8.203180997952586,
+        "p80_ms": 8.229255600599572,
+        "p95_ms": 8.254367998597445,
+        "samples_ms": [
+          8.215881000069203,
+          8.216293001169106,
+          8.203180997952586,
+          8.264690997748403,
+          8.230281000578543,
+          8.207464998122305,
+          8.225154000683688
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 10.540351999225095,
+      "kernel_only": {
+        "cv_percent": 0.25644344522045204,
+        "max_ms": 8.251744270324707,
+        "median_ms": 8.203264236450195,
+        "min_ms": 8.189920425415039,
+        "p80_ms": 8.216485977172852,
+        "p95_ms": 8.241472053527833,
+        "samples_ms": [
+          8.19753646850586,
+          8.203264236450195,
+          8.189920425415039,
+          8.251744270324707,
+          8.217503547668457,
+          8.194111824035645,
+          8.21241569519043
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1161419264,
+      "peak_incremental_bytes": 755693056,
+      "peak_reserved_bytes": 3028287488,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_t64k_sink_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 1,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.31502556212977695,
+        "max_ms": 2.2973109989834484,
+        "median_ms": 2.2868599990033545,
+        "min_ms": 2.27437599824043,
+        "p80_ms": 2.291001799312653,
+        "p95_ms": 2.2957263990974752,
+        "samples_ms": [
+          2.27437599824043,
+          2.292028999363538,
+          2.2973109989834484,
+          2.2868599990033545,
+          2.2852939982840326,
+          2.282610999827739,
+          2.2868929991091136
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3974663164344628,
+        "max_ms": 2.284735918045044,
+        "median_ms": 2.274336099624634,
+        "min_ms": 2.255808115005493,
+        "p80_ms": 2.2781824111938476,
+        "p95_ms": 2.283046340942383,
+        "samples_ms": [
+          2.255808115005493,
+          2.279103994369507,
+          2.284735918045044,
+          2.274336099624634,
+          2.2726399898529053,
+          2.26911997795105,
+          2.274496078491211
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 84537,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.11946990046194883,
+        "max_ms": 7.15060700167669,
+        "median_ms": 7.145546998799546,
+        "min_ms": 7.129764002456795,
+        "p80_ms": 7.148975602467544,
+        "p95_ms": 7.150236501911422,
+        "samples_ms": [
+          7.131279002351221,
+          7.129764002456795,
+          7.145546998799546,
+          7.149372002459131,
+          7.140534002246568,
+          7.15060700167669,
+          7.147390002501197
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 9.4324069978029,
+      "kernel_only": {
+        "cv_percent": 0.13610281352135895,
+        "max_ms": 7.137440204620361,
+        "median_ms": 7.132607936859131,
+        "min_ms": 7.11356782913208,
+        "p80_ms": 7.135980892181396,
+        "p95_ms": 7.137113761901856,
+        "samples_ms": [
+          7.11356782913208,
+          7.116384029388428,
+          7.132607936859131,
+          7.136352062225342,
+          7.127647876739502,
+          7.137440204620361,
+          7.134496212005615
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1022207488,
+      "peak_incremental_bytes": 624284160,
+      "peak_reserved_bytes": 2904555520,
+      "persistent_bytes": 8911584
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.462166227735824,
+        "max_ms": 1.0079839994432405,
+        "median_ms": 0.972195000940701,
+        "min_ms": 0.9695959997770842,
+        "p80_ms": 0.9862229999271221,
+        "p95_ms": 1.002381799480645,
+        "samples_ms": [
+          1.0079839994432405,
+          0.9712970022519585,
+          0.9695959997770842,
+          0.9893099995679222,
+          0.9709840014693327,
+          0.9738750013639219,
+          0.972195000940701
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 1.311554223557332,
+        "max_ms": 0.9904000163078308,
+        "median_ms": 0.9599999785423279,
+        "min_ms": 0.9567679762840271,
+        "p80_ms": 0.9737919807434082,
+        "p95_ms": 0.9863392055034638,
+        "samples_ms": [
+          0.9904000163078308,
+          0.9582719802856445,
+          0.9567679762840271,
+          0.9768639802932739,
+          0.959007978439331,
+          0.9615039825439453,
+          0.9599999785423279
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 27194,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.4703794487994055,
+        "max_ms": 3.4228599979542196,
+        "median_ms": 3.3965470029215794,
+        "min_ms": 3.3835770009318367,
+        "p80_ms": 3.4148611994169187,
+        "p95_ms": 3.4208091983600752,
+        "samples_ms": [
+          3.3835770009318367,
+          3.4102099998563062,
+          3.3965470029215794,
+          3.3861980009533,
+          3.3865930017782375,
+          3.4228599979542196,
+          3.416023999307072
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 4.36874200386228,
+      "kernel_only": {
+        "cv_percent": 0.4979122777009947,
+        "max_ms": 3.409183979034424,
+        "median_ms": 3.38371205329895,
+        "min_ms": 3.3648641109466553,
+        "p80_ms": 3.401209497451782,
+        "p95_ms": 3.40721595287323,
+        "samples_ms": [
+          3.3648641109466553,
+          3.395551919937134,
+          3.38371205329895,
+          3.3722240924835205,
+          3.373408079147339,
+          3.409183979034424,
+          3.4026238918304443
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 218784256,
+      "peak_incremental_bytes": 142878208,
+      "peak_reserved_bytes": 245366784,
+      "persistent_bytes": 1981956
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.1175442048668196,
+        "max_ms": 0.9636670001782477,
+        "median_ms": 0.9387649988639168,
+        "min_ms": 0.9310630011896137,
+        "p80_ms": 0.9464605980610941,
+        "p95_ms": 0.9585837993654422,
+        "samples_ms": [
+          0.9636670001782477,
+          0.9467229974688962,
+          0.9387649988639168,
+          0.938414999836823,
+          0.9454110004298855,
+          0.9368289975100197,
+          0.9310630011896137
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.9044760355960981,
+        "max_ms": 0.9450240135192871,
+        "median_ms": 0.9260799884796143,
+        "min_ms": 0.9192320108413696,
+        "p80_ms": 0.9334848165512085,
+        "p95_ms": 0.9416160166263581,
+        "samples_ms": [
+          0.9450240135192871,
+          0.9336640238761902,
+          0.925823986530304,
+          0.9260799884796143,
+          0.9327679872512817,
+          0.9245439767837524,
+          0.9192320108413696
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 35386,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 2.4601942954747864,
+        "max_ms": 4.775944998982595,
+        "median_ms": 4.4913700003235135,
+        "min_ms": 4.453190998901846,
+        "p80_ms": 4.515635798452422,
+        "p95_ms": 4.697885898713139,
+        "samples_ms": [
+          4.515747998084407,
+          4.4913700003235135,
+          4.472145999898203,
+          4.453190998901846,
+          4.476710997550981,
+          4.775944998982595,
+          4.515186999924481
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 5.43013499918743,
+      "kernel_only": {
+        "cv_percent": 2.4823524710680607,
+        "max_ms": 4.761919975280762,
+        "median_ms": 4.477920055389404,
+        "min_ms": 4.439583778381348,
+        "p80_ms": 4.497267341613769,
+        "p95_ms": 4.6838432312011715,
+        "samples_ms": [
+          4.479680061340332,
+          4.477920055389404,
+          4.458752155303955,
+          4.439583778381348,
+          4.462912082672119,
+          4.761919975280762,
+          4.501664161682129
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 492165632,
+      "peak_incremental_bytes": 340231680,
+      "peak_reserved_bytes": 595591168,
+      "persistent_bytes": 4086788
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.1306899153770684,
+        "max_ms": 1.3076750001346227,
+        "median_ms": 1.2761710022459738,
+        "min_ms": 1.2665159993048292,
+        "p80_ms": 1.287562200013781,
+        "p95_ms": 1.3022348000959028,
+        "samples_ms": [
+          1.3076750001346227,
+          1.2761710022459738,
+          1.2895410000055563,
+          1.2665159993048292,
+          1.2725289998343214,
+          1.2796470000466798,
+          1.267858999199234
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.9901685324435816,
+        "max_ms": 1.2893760204315186,
+        "median_ms": 1.263327956199646,
+        "min_ms": 1.254431962966919,
+        "p80_ms": 1.274937629699707,
+        "p95_ms": 1.2856224298477172,
+        "samples_ms": [
+          1.2893760204315186,
+          1.263327956199646,
+          1.2768640518188477,
+          1.254431962966919,
+          1.2603199481964111,
+          1.2672319412231445,
+          1.2555840015411377
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 51770,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.3047142302700732,
+        "max_ms": 6.69000500056427,
+        "median_ms": 6.650174000242259,
+        "min_ms": 6.630357998801628,
+        "p80_ms": 6.659735799621558,
+        "p95_ms": 6.681608600410982,
+        "samples_ms": [
+          6.636297999648377,
+          6.69000500056427,
+          6.637637001404073,
+          6.650610997894546,
+          6.630357998801628,
+          6.662017000053311,
+          6.650174000242259
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 7.926345002488233,
+      "kernel_only": {
+        "cv_percent": 0.31725765143619444,
+        "max_ms": 6.677023887634277,
+        "median_ms": 6.636832237243652,
+        "min_ms": 6.617055892944336,
+        "p80_ms": 6.645907306671143,
+        "p95_ms": 6.668345546722412,
+        "samples_ms": [
+          6.617055892944336,
+          6.677023887634277,
+          6.62502384185791,
+          6.637152194976807,
+          6.617152214050293,
+          6.648096084594727,
+          6.636832237243652
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1115403264,
+      "peak_incremental_bytes": 811413504,
+      "peak_reserved_bytes": 1564475392,
+      "persistent_bytes": 8296452
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.28024051195016497,
+        "max_ms": 2.568728999904124,
+        "median_ms": 2.558015999966301,
+        "min_ms": 2.5485670012130868,
+        "p80_ms": 2.566214201215189,
+        "p95_ms": 2.5680813003418734,
+        "samples_ms": [
+          2.568728999904124,
+          2.5647910006227903,
+          2.5665700013632886,
+          2.5569160025042947,
+          2.5552580009389203,
+          2.558015999966301,
+          2.5485670012130868
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.23694630113486612,
+        "max_ms": 2.553663969039917,
+        "median_ms": 2.5454719066619873,
+        "min_ms": 2.535968065261841,
+        "p80_ms": 2.5510655879974364,
+        "p95_ms": 2.552953577041626,
+        "samples_ms": [
+          2.5501439571380615,
+          2.5512959957122803,
+          2.553663969039917,
+          2.544032096862793,
+          2.5428481101989746,
+          2.5454719066619873,
+          2.535968065261841
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.16063225159466887,
+        "max_ms": 11.151784998219227,
+        "median_ms": 11.122112999146339,
+        "min_ms": 11.096631998952944,
+        "p80_ms": 11.140038402663777,
+        "p95_ms": 11.149011499583139,
+        "samples_ms": [
+          11.130032002256485,
+          11.151784998219227,
+          11.096631998952944,
+          11.121668998384848,
+          11.122112999146339,
+          11.117906997242244,
+          11.1425400027656
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 13.68012899911264,
+      "kernel_only": {
+        "cv_percent": 0.15824870620969775,
+        "max_ms": 11.137472152709961,
+        "median_ms": 11.10863971710205,
+        "min_ms": 11.083616256713867,
+        "p80_ms": 11.125357055664063,
+        "p95_ms": 11.13506259918213,
+        "samples_ms": [
+          11.109024047851562,
+          11.137472152709961,
+          11.083616256713867,
+          11.108384132385254,
+          11.10863971710205,
+          11.103936195373535,
+          11.129440307617188
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 2544174080,
+      "peak_incremental_bytes": 1935826944,
+      "peak_reserved_bytes": 4443865088,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_uniform_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.4317212252319649,
+        "max_ms": 2.3416410003846977,
+        "median_ms": 2.326868998352438,
+        "min_ms": 2.318253002158599,
+        "p80_ms": 2.3392833980324212,
+        "p95_ms": 2.3415482995915227,
+        "samples_ms": [
+          2.341331997740781,
+          2.3310889991989825,
+          2.326868998352438,
+          2.318253002158599,
+          2.31910199727281,
+          2.320355000847485,
+          2.3416410003846977
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.38410216114541124,
+        "max_ms": 2.3283519744873047,
+        "median_ms": 2.313823938369751,
+        "min_ms": 2.3055360317230225,
+        "p80_ms": 2.322137546539307,
+        "p95_ms": 2.3267775535583497,
+        "samples_ms": [
+          2.323103904724121,
+          2.318272113800049,
+          2.313823938369751,
+          2.3055360317230225,
+          2.3064959049224854,
+          2.3074560165405273,
+          2.3283519744873047
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 5.837089791754921,
+        "max_ms": 9.145542000624118,
+        "median_ms": 7.895209000707837,
+        "min_ms": 7.857617998524802,
+        "p80_ms": 7.96261880241218,
+        "p95_ms": 8.794968001166126,
+        "samples_ms": [
+          7.9052460023376625,
+          7.857617998524802,
+          7.893640999100171,
+          9.145542000624118,
+          7.97696200243081,
+          7.895209000707837,
+          7.881094999902416
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 10.222077999060275,
+      "kernel_only": {
+        "cv_percent": 5.841231745777481,
+        "max_ms": 9.130271911621094,
+        "median_ms": 7.882016181945801,
+        "min_ms": 7.8448638916015625,
+        "p80_ms": 7.94830732345581,
+        "p95_ms": 8.78031358718872,
+        "samples_ms": [
+          7.886559963226318,
+          7.8448638916015625,
+          7.880576133728027,
+          9.130271911621094,
+          7.963744163513184,
+          7.882016181945801,
+          7.868063926696777
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1973126144,
+      "peak_incremental_bytes": 1372827136,
+      "peak_reserved_bytes": 3888119808,
+      "persistent_bytes": 8912860
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_local_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.25766232500811803,
+        "max_ms": 2.279369000461884,
+        "median_ms": 2.2675209984299727,
+        "min_ms": 2.2648539998044726,
+        "p80_ms": 2.2755498001060914,
+        "p95_ms": 2.2785530003602616,
+        "samples_ms": [
+          2.279369000461884,
+          2.276649000123143,
+          2.264954000565922,
+          2.2675209984299727,
+          2.2662640003545675,
+          2.2648539998044726,
+          2.2711530000378843
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.19594364907612954,
+        "max_ms": 2.263360023498535,
+        "median_ms": 2.255136013031006,
+        "min_ms": 2.252255916595459,
+        "p80_ms": 2.2605695724487305,
+        "p95_ms": 2.262668800354004,
+        "samples_ms": [
+          2.2610559463500977,
+          2.263360023498535,
+          2.2522881031036377,
+          2.255136013031006,
+          2.2537600994110107,
+          2.252255916595459,
+          2.2586240768432617
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.21182916657606518,
+        "max_ms": 9.716359996673418,
+        "median_ms": 9.686706998763839,
+        "min_ms": 9.662366999691585,
+        "p80_ms": 9.705998002755223,
+        "p95_ms": 9.713703198576695,
+        "samples_ms": [
+          9.671089999756077,
+          9.716359996673418,
+          9.662366999691585,
+          9.686706998763839,
+          9.699974001705414,
+          9.707504003017675,
+          9.672056999988854
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 11.954227997193811,
+      "kernel_only": {
+        "cv_percent": 0.219945745693376,
+        "max_ms": 9.702879905700684,
+        "median_ms": 9.67296028137207,
+        "min_ms": 9.648799896240234,
+        "p80_ms": 9.692153358459473,
+        "p95_ms": 9.700163078308105,
+        "samples_ms": [
+          9.651552200317383,
+          9.702879905700684,
+          9.648799896240234,
+          9.67296028137207,
+          9.685471534729004,
+          9.69382381439209,
+          9.659199714660645
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1449013760,
+      "peak_incremental_bytes": 840873472,
+      "peak_reserved_bytes": 3313500160,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_local_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.09051634078377911,
+        "max_ms": 2.192133997596102,
+        "median_ms": 2.188806000049226,
+        "min_ms": 2.18620800296776,
+        "p80_ms": 2.1899442006542813,
+        "p95_ms": 2.1915537985478295,
+        "samples_ms": [
+          2.188806000049226,
+          2.1873010009585414,
+          2.1875649981666356,
+          2.188921000197297,
+          2.1902000007685274,
+          2.18620800296776,
+          2.192133997596102
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.13387321465616764,
+        "max_ms": 2.17958402633667,
+        "median_ms": 2.175136089324951,
+        "min_ms": 2.170912027359009,
+        "p80_ms": 2.1775808811187742,
+        "p95_ms": 2.179084849357605,
+        "samples_ms": [
+          2.170912027359009,
+          2.1746881008148193,
+          2.175136089324951,
+          2.1762239933013916,
+          2.17792010307312,
+          2.1730239391326904,
+          2.17958402633667
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.2928263955286249,
+        "max_ms": 7.080270999722416,
+        "median_ms": 7.037013998342445,
+        "min_ms": 7.012679998297244,
+        "p80_ms": 7.044430998939788,
+        "p95_ms": 7.069989999581594,
+        "samples_ms": [
+          7.029481999779819,
+          7.038150997686898,
+          7.04600099925301,
+          7.012679998297244,
+          7.037013998342445,
+          7.035221999103669,
+          7.080270999722416
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 9.225819998391671,
+      "kernel_only": {
+        "cv_percent": 0.3007267942469698,
+        "max_ms": 7.067039966583252,
+        "median_ms": 7.022655963897705,
+        "min_ms": 6.999743938446045,
+        "p80_ms": 7.031091022491455,
+        "p95_ms": 7.056748723983764,
+        "samples_ms": [
+          7.01091194152832,
+          7.024511814117432,
+          7.032735824584961,
+          6.999743938446045,
+          7.022655963897705,
+          7.021599769592285,
+          7.067039966583252
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1309764096,
+      "peak_incremental_bytes": 709465088,
+      "peak_reserved_bytes": 3191865344,
+      "persistent_bytes": 8912860
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.2765033667688658,
+        "max_ms": 2.3418700002366677,
+        "median_ms": 2.330570001504384,
+        "min_ms": 2.324977998796385,
+        "p80_ms": 2.3374526004772633,
+        "p95_ms": 2.3409118002746254,
+        "samples_ms": [
+          2.3418700002366677,
+          2.332559000933543,
+          2.3386760003631935,
+          2.330570001504384,
+          2.3294109996641055,
+          2.324977998796385,
+          2.3249850019055884
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.21596248541204477,
+        "max_ms": 2.3253118991851807,
+        "median_ms": 2.317631959915161,
+        "min_ms": 2.311583995819092,
+        "p80_ms": 2.3220608234405518,
+        "p95_ms": 2.3245343446731566,
+        "samples_ms": [
+          2.3227200508117676,
+          2.3194239139556885,
+          2.3253118991851807,
+          2.317631959915161,
+          2.3170878887176514,
+          2.311583995819092,
+          2.3124799728393555
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 3.5463426617694367,
+        "max_ms": 12.407370002620155,
+        "median_ms": 11.32695500200498,
+        "min_ms": 11.288132001936901,
+        "p80_ms": 11.406710198207293,
+        "p95_ms": 12.1127703012462,
+        "samples_ms": [
+          12.407370002620155,
+          11.425370998040307,
+          11.313946000882424,
+          11.325816001772182,
+          11.288132001936901,
+          11.32695500200498,
+          11.332066998875234
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 13.657525003509363,
+      "kernel_only": {
+        "cv_percent": 3.530987878345757,
+        "max_ms": 12.387904167175293,
+        "median_ms": 11.313568115234375,
+        "min_ms": 11.274975776672363,
+        "p80_ms": 11.39257583618164,
+        "p95_ms": 12.09485445022583,
+        "samples_ms": [
+          12.387904167175293,
+          11.41107177734375,
+          11.30076789855957,
+          11.312159538269043,
+          11.274975776672363,
+          11.313568115234375,
+          11.318592071533203
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1432514048,
+      "peak_incremental_bytes": 823850496,
+      "peak_reserved_bytes": 3296722944,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_t64k_sink_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 2,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.27957823733313114,
+        "max_ms": 2.2893399982422125,
+        "median_ms": 2.281266999489162,
+        "min_ms": 2.2746489994460717,
+        "p80_ms": 2.2885756006871816,
+        "p95_ms": 2.289135699174949,
+        "samples_ms": [
+          2.288659001351334,
+          2.2746489994460717,
+          2.281266999489162,
+          2.27594099851558,
+          2.277948002301855,
+          2.2893399982422125,
+          2.2882419980305713
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2602989917666993,
+        "max_ms": 2.276576042175293,
+        "median_ms": 2.2686080932617188,
+        "min_ms": 2.26147198677063,
+        "p80_ms": 2.2746432781219483,
+        "p95_ms": 2.276297664642334,
+        "samples_ms": [
+          2.2706239223480225,
+          2.26147198677063,
+          2.2686080932617188,
+          2.2630081176757812,
+          2.265439987182617,
+          2.276576042175293,
+          2.2756481170654297
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 84538,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.24826099538772523,
+        "max_ms": 9.30054699711036,
+        "median_ms": 9.261830000468763,
+        "min_ms": 9.235557001375128,
+        "p80_ms": 9.283688198775053,
+        "p95_ms": 9.295825297522242,
+        "samples_ms": [
+          9.30054699711036,
+          9.261631999834208,
+          9.284807998483302,
+          9.279208999942057,
+          9.261830000468763,
+          9.235557001375128,
+          9.243757998774527
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 11.543096999957925,
+      "kernel_only": {
+        "cv_percent": 0.23741659465239656,
+        "max_ms": 9.28166389465332,
+        "median_ms": 9.248607635498047,
+        "min_ms": 9.221887588500977,
+        "p80_ms": 9.270994949340821,
+        "p95_ms": 9.278812599182128,
+        "samples_ms": [
+          9.28166389465332,
+          9.248576164245605,
+          9.272159576416016,
+          9.266336441040039,
+          9.248607635498047,
+          9.221887588500977,
+          9.230143547058105
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1293003264,
+      "peak_incremental_bytes": 692704256,
+      "peak_reserved_bytes": 3175088128,
+      "persistent_bytes": 8912860
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.6533355102593013,
+        "max_ms": 1.0032219979621004,
+        "median_ms": 0.9901400007947814,
+        "min_ms": 0.9626809987821616,
+        "p80_ms": 1.0002501992858015,
+        "p95_ms": 1.0025103983934969,
+        "samples_ms": [
+          0.9978509988286532,
+          1.0032219979621004,
+          0.9626809987821616,
+          1.0008499994000886,
+          0.9737959990161471,
+          0.9901400007947814,
+          0.970938999671489
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 1.6117345798268778,
+        "max_ms": 0.9898880124092102,
+        "median_ms": 0.9775679707527161,
+        "min_ms": 0.9500160217285156,
+        "p80_ms": 0.9866623878479004,
+        "p95_ms": 0.9894080042839051,
+        "samples_ms": [
+          0.9801599979400635,
+          0.9898880124092102,
+          0.9500160217285156,
+          0.9882879853248596,
+          0.961184024810791,
+          0.9775679707527161,
+          0.9582080245018005
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 27196,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.301880519971218,
+        "max_ms": 5.869149001227925,
+        "median_ms": 5.85365900042234,
+        "min_ms": 5.820858998049516,
+        "p80_ms": 5.863394600601168,
+        "p95_ms": 5.867640001088148,
+        "samples_ms": [
+          5.853123002452776,
+          5.85365900042234,
+          5.8319819981988985,
+          5.869149001227925,
+          5.860496999957832,
+          5.8641190007620025,
+          5.820858998049516
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 6.843799001217121,
+      "kernel_only": {
+        "cv_percent": 0.29839370708845997,
+        "max_ms": 5.85481595993042,
+        "median_ms": 5.837344169616699,
+        "min_ms": 5.807007789611816,
+        "p80_ms": 5.8494974136352536,
+        "p95_ms": 5.853433513641358,
+        "samples_ms": [
+          5.834047794342041,
+          5.837344169616699,
+          5.818528175354004,
+          5.85481595993042,
+          5.84665584564209,
+          5.850207805633545,
+          5.807007789611816
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 286417408,
+      "peak_incremental_bytes": 159917568,
+      "peak_reserved_bytes": 304087040,
+      "persistent_bytes": 1981956
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.7462545772714915,
+        "max_ms": 0.9617729992896784,
+        "median_ms": 0.9507279974059202,
+        "min_ms": 0.9443569979339372,
+        "p80_ms": 0.9609710024960805,
+        "p95_ms": 0.9617583004001062,
+        "samples_ms": [
+          0.9617729992896784,
+          0.9617240029911045,
+          0.9507279974059202,
+          0.9579590005159844,
+          0.9443569979339372,
+          0.9492699973634444,
+          0.9472700003243517
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.6598430320458057,
+        "max_ms": 0.9493119716644287,
+        "median_ms": 0.937824010848999,
+        "min_ms": 0.9317119717597961,
+        "p80_ms": 0.9449600219726563,
+        "p95_ms": 0.9481887876987457,
+        "samples_ms": [
+          0.9425280094146729,
+          0.9493119716644287,
+          0.937824010848999,
+          0.9455680251121521,
+          0.9317119717597961,
+          0.936735987663269,
+          0.9352319836616516
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 35388,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 115.79027342997139,
+        "max_ms": 51.01808800100116,
+        "median_ms": 7.930771997052943,
+        "min_ms": 7.832849001715658,
+        "p80_ms": 7.966105402010726,
+        "p95_ms": 38.10421930138543,
+        "samples_ms": [
+          7.832849001715658,
+          7.876440999098122,
+          51.01808800100116,
+          7.9718590022821445,
+          7.943091000925051,
+          7.930771997052943,
+          7.921050000732066
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 8.881499994458864,
+      "kernel_only": {
+        "cv_percent": 115.91145474917457,
+        "max_ms": 51.004608154296875,
+        "median_ms": 7.916736125946045,
+        "min_ms": 7.8145599365234375,
+        "p80_ms": 7.952601718902588,
+        "p95_ms": 38.09075536727902,
+        "samples_ms": [
+          7.8145599365234375,
+          7.86300802230835,
+          51.004608154296875,
+          7.958432197570801,
+          7.929279804229736,
+          7.916736125946045,
+          7.9069437980651855
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 627354112,
+      "peak_incremental_bytes": 374232576,
+      "peak_reserved_bytes": 727711744,
+      "persistent_bytes": 4086788
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.556290184131051,
+        "max_ms": 1.298434999625897,
+        "median_ms": 1.2892929989902768,
+        "min_ms": 1.2769370005116798,
+        "p80_ms": 1.2940317988977768,
+        "p95_ms": 1.297331299429061,
+        "samples_ms": [
+          1.298434999625897,
+          1.2911349986097775,
+          1.2947559989697766,
+          1.2867140030721202,
+          1.2892929989902768,
+          1.2769370005116798,
+          1.283378998778062
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.4939505594117624,
+        "max_ms": 1.282304048538208,
+        "median_ms": 1.277343988418579,
+        "min_ms": 1.2639360427856445,
+        "p80_ms": 1.2804159641265869,
+        "p95_ms": 1.2819008231163025,
+        "samples_ms": [
+          1.280959963798523,
+          1.2782399654388428,
+          1.282304048538208,
+          1.2741440534591675,
+          1.277343988418579,
+          1.2639360427856445,
+          1.2715519666671753
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 51772,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.23140527482311515,
+        "max_ms": 11.985416000243276,
+        "median_ms": 11.948662002396304,
+        "min_ms": 11.898626999027329,
+        "p80_ms": 11.954192598932423,
+        "p95_ms": 11.976244699690142,
+        "samples_ms": [
+          11.985416000243276,
+          11.954844998399494,
+          11.93076699928497,
+          11.922285000764532,
+          11.898626999027329,
+          11.948662002396304,
+          11.951583001064137
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 13.237955001386581,
+      "kernel_only": {
+        "cv_percent": 0.2194258778461106,
+        "max_ms": 11.966400146484375,
+        "median_ms": 11.934656143188477,
+        "min_ms": 11.884991645812988,
+        "p80_ms": 11.940806007385254,
+        "p95_ms": 11.958931159973144,
+        "samples_ms": [
+          11.966400146484375,
+          11.941503524780273,
+          11.91756820678711,
+          11.909248352050781,
+          11.884991645812988,
+          11.934656143188477,
+          11.938015937805176
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1383746560,
+      "peak_incremental_bytes": 877320192,
+      "peak_reserved_bytes": 1849688064,
+      "persistent_bytes": 8296452
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.5104357588216719,
+        "max_ms": 2.576822000264656,
+        "median_ms": 2.551541998400353,
+        "min_ms": 2.538270000513876,
+        "p80_ms": 2.564703600364737,
+        "p95_ms": 2.574072500283364,
+        "samples_ms": [
+          2.576822000264656,
+          2.547806998336455,
+          2.567657000327017,
+          2.548991997173289,
+          2.551541998400353,
+          2.5528900005156174,
+          2.538270000513876
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.45897422997414233,
+        "max_ms": 2.5587520599365234,
+        "median_ms": 2.5388479232788086,
+        "min_ms": 2.5254080295562744,
+        "p80_ms": 2.5519424438476563,
+        "p95_ms": 2.5576096534729005,
+        "samples_ms": [
+          2.5587520599365234,
+          2.5346879959106445,
+          2.5549440383911133,
+          2.5366721153259277,
+          2.5388479232788086,
+          2.539936065673828,
+          2.5254080295562744
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 1.0230088403586697,
+        "max_ms": 20.9289060003357,
+        "median_ms": 20.398190998093924,
+        "min_ms": 20.33205000043381,
+        "p80_ms": 20.409091200417606,
+        "p95_ms": 20.773317300336203,
+        "samples_ms": [
+          20.394413000758504,
+          20.404348000738537,
+          20.34639200064703,
+          20.398190998093924,
+          20.9289060003357,
+          20.410277000337373,
+          20.33205000043381
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 22.949732996494276,
+      "kernel_only": {
+        "cv_percent": 1.0213344119270824,
+        "max_ms": 20.912992477416992,
+        "median_ms": 20.384767532348633,
+        "min_ms": 20.318687438964844,
+        "p80_ms": 20.3951171875,
+        "p95_ms": 20.75795249938965,
+        "samples_ms": [
+          20.37299156188965,
+          20.39081573486328,
+          20.333215713500977,
+          20.384767532348633,
+          20.912992477416992,
+          20.39619255065918,
+          20.318687438964844
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 3093203456,
+      "peak_incremental_bytes": 2080290304,
+      "peak_reserved_bytes": 4987027456,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_uniform_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.19309450038971804,
+        "max_ms": 2.331945001060376,
+        "median_ms": 2.3249750011018477,
+        "min_ms": 2.3199509996629786,
+        "p80_ms": 2.3267729993676767,
+        "p95_ms": 2.3305113005335443,
+        "samples_ms": [
+          2.32035699809785,
+          2.325200999621302,
+          2.3199509996629786,
+          2.319999002793338,
+          2.331945001060376,
+          2.3271659993042704,
+          2.3249750011018477
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2487966528710819,
+        "max_ms": 2.319744110107422,
+        "median_ms": 2.311583995819092,
+        "min_ms": 2.3020479679107666,
+        "p80_ms": 2.314073610305786,
+        "p95_ms": 2.318169689178467,
+        "samples_ms": [
+          2.3020479679107666,
+          2.311583995819092,
+          2.30732798576355,
+          2.3071999549865723,
+          2.319744110107422,
+          2.3144960403442383,
+          2.3123838901519775
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.12304130353767781,
+        "max_ms": 14.06541599862976,
+        "median_ms": 14.040221001778264,
+        "min_ms": 14.012356998136966,
+        "p80_ms": 14.050842401047703,
+        "p95_ms": 14.061672899333644,
+        "samples_ms": [
+          14.012356998136966,
+          14.052939000976039,
+          14.06541599862976,
+          14.042456001334358,
+          14.040221001778264,
+          14.027168999746209,
+          14.03308200315223
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 16.36519600288011,
+      "kernel_only": {
+        "cv_percent": 0.13209628960723901,
+        "max_ms": 14.05196762084961,
+        "median_ms": 14.025919914245605,
+        "min_ms": 13.993696212768555,
+        "p80_ms": 14.036338996887206,
+        "p95_ms": 14.047983646392822,
+        "samples_ms": [
+          13.993696212768555,
+          14.038687705993652,
+          14.05196762084961,
+          14.026944160461426,
+          14.025919914245605,
+          14.013440132141113,
+          14.019552230834961
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 2524404224,
+      "peak_incremental_bytes": 1519355904,
+      "peak_reserved_bytes": 4435476480,
+      "persistent_bytes": 8911704
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_local_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.4637383624814488,
+        "max_ms": 2.2755380014132243,
+        "median_ms": 2.270476998091908,
+        "min_ms": 2.2446949988079723,
+        "p80_ms": 2.2736310005711857,
+        "p95_ms": 2.2750883013941348,
+        "samples_ms": [
+          2.2740390013495926,
+          2.2755380014132243,
+          2.264568996906746,
+          2.2719989974575583,
+          2.270476998091908,
+          2.2446949988079723,
+          2.2674159990856424
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.44050252606403983,
+        "max_ms": 2.262495994567871,
+        "median_ms": 2.2555201053619385,
+        "min_ms": 2.2320640087127686,
+        "p80_ms": 2.258118486404419,
+        "p95_ms": 2.261200022697449,
+        "samples_ms": [
+          2.2555201053619385,
+          2.262495994567871,
+          2.2519679069519043,
+          2.25817608833313,
+          2.257888078689575,
+          2.2320640087127686,
+          2.2553279399871826
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.06305379462801568,
+        "max_ms": 17.73474299989175,
+        "median_ms": 17.7220169971406,
+        "min_ms": 17.707810999127105,
+        "p80_ms": 17.732306200196035,
+        "p95_ms": 17.734659599955194,
+        "samples_ms": [
+          17.708920997392852,
+          17.713842000375735,
+          17.723671000567265,
+          17.7220169971406,
+          17.707810999127105,
+          17.734465000103228,
+          17.73474299989175
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 19.992493995232508,
+      "kernel_only": {
+        "cv_percent": 0.06747016217369382,
+        "max_ms": 17.720991134643555,
+        "median_ms": 17.708223342895508,
+        "min_ms": 17.690271377563477,
+        "p80_ms": 17.71845703125,
+        "p95_ms": 17.720904731750487,
+        "samples_ms": [
+          17.690271377563477,
+          17.700895309448242,
+          17.70947265625,
+          17.708223342895508,
+          17.694751739501953,
+          17.720703125,
+          17.720991134643555
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1990255104,
+      "peak_incremental_bytes": 977403392,
+      "peak_reserved_bytes": 3850371072,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_local_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.3856408009393697,
+        "max_ms": 2.202687002863968,
+        "median_ms": 2.1888989977014717,
+        "min_ms": 2.177676997234812,
+        "p80_ms": 2.1927560002950486,
+        "p95_ms": 2.199876602026052,
+        "samples_ms": [
+          2.202687002863968,
+          2.185979999921983,
+          2.1888989977014717,
+          2.177676997234812,
+          2.1933190000709146,
+          2.1905040011915844,
+          2.1798260022478644
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3295366794101511,
+        "max_ms": 2.18451189994812,
+        "median_ms": 2.175935983657837,
+        "min_ms": 2.164799928665161,
+        "p80_ms": 2.180128049850464,
+        "p95_ms": 2.1833791494369508,
+        "samples_ms": [
+          2.18451189994812,
+          2.1731839179992676,
+          2.175935983657837,
+          2.164799928665161,
+          2.1807360649108887,
+          2.1776959896087646,
+          2.166656017303467
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.07459082027558478,
+        "max_ms": 12.543345997983124,
+        "median_ms": 12.525130998255918,
+        "min_ms": 12.515190999693004,
+        "p80_ms": 12.527511201187735,
+        "p95_ms": 12.538608098839177,
+        "samples_ms": [
+          12.519715000962606,
+          12.515190999693004,
+          12.517849001596915,
+          12.543345997983124,
+          12.527344002592145,
+          12.527553000836633,
+          12.525130998255918
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 14.71402999595739,
+      "kernel_only": {
+        "cv_percent": 0.07993923277390919,
+        "max_ms": 12.529888153076172,
+        "median_ms": 12.51148796081543,
+        "min_ms": 12.50102424621582,
+        "p80_ms": 12.51400966644287,
+        "p95_ms": 12.525126552581787,
+        "samples_ms": [
+          12.50102424621582,
+          12.501952171325684,
+          12.50438404083252,
+          12.529888153076172,
+          12.514016151428223,
+          12.513983726501465,
+          12.51148796081543
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1850926080,
+      "peak_incremental_bytes": 845517824,
+      "peak_reserved_bytes": 3726639104,
+      "persistent_bytes": 8911704
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.18343809261563632,
+        "max_ms": 2.335175002372125,
+        "median_ms": 2.330417999473866,
+        "min_ms": 2.3222359995997977,
+        "p80_ms": 2.3336265978286974,
+        "p95_ms": 2.3349383009190205,
+        "samples_ms": [
+          2.3305889990297146,
+          2.330417999473866,
+          2.328320999367861,
+          2.335175002372125,
+          2.334385997528443,
+          2.3297139996429905,
+          2.3222359995997977
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.19789380943657492,
+        "max_ms": 2.3223040103912354,
+        "median_ms": 2.316704034805298,
+        "min_ms": 2.309760093688965,
+        "p80_ms": 2.3208639144897463,
+        "p95_ms": 2.322150373458862,
+        "samples_ms": [
+          2.312351942062378,
+          2.3171520233154297,
+          2.3153600692749023,
+          2.3223040103912354,
+          2.321791887283325,
+          2.316704034805298,
+          2.309760093688965
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.1994871003464561,
+        "max_ms": 17.657518001215067,
+        "median_ms": 17.599890998099,
+        "min_ms": 17.564990997925634,
+        "p80_ms": 17.640186800417723,
+        "p95_ms": 17.654431601113174,
+        "samples_ms": [
+          17.657518001215067,
+          17.647230000875425,
+          17.593194999790285,
+          17.599890998099,
+          17.612013998586917,
+          17.572347998793703,
+          17.564990997925634
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 19.930308997572865,
+      "kernel_only": {
+        "cv_percent": 0.18834035903237534,
+        "max_ms": 17.635007858276367,
+        "median_ms": 17.586368560791016,
+        "min_ms": 17.5515193939209,
+        "p80_ms": 17.627130126953126,
+        "p95_ms": 17.634768104553224,
+        "samples_ms": [
+          17.635007858276367,
+          17.63420867919922,
+          17.579999923706055,
+          17.586368560791016,
+          17.59881591796875,
+          17.55891227722168,
+          17.5515193939209
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1973232128,
+      "peak_incremental_bytes": 960380416,
+      "peak_reserved_bytes": 3833593856,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_t64k_sink_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 4,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.37357450319390684,
+        "max_ms": 2.2909260005690157,
+        "median_ms": 2.276799001265317,
+        "min_ms": 2.2686789998260792,
+        "p80_ms": 2.2861881981953047,
+        "p95_ms": 2.289848099826486,
+        "samples_ms": [
+          2.281608998600859,
+          2.2686789998260792,
+          2.2909260005690157,
+          2.2707719981553964,
+          2.2727049981767777,
+          2.287332998093916,
+          2.276799001265317
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3615673569745015,
+        "max_ms": 2.277951955795288,
+        "median_ms": 2.263904094696045,
+        "min_ms": 2.2561919689178467,
+        "p80_ms": 2.2723392963409426,
+        "p95_ms": 2.2768671989440916,
+        "samples_ms": [
+          2.263904094696045,
+          2.2561919689178467,
+          2.277951955795288,
+          2.258143901824951,
+          2.2603840827941895,
+          2.274336099624634,
+          2.2643520832061768
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 84540,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.14469905547460912,
+        "max_ms": 13.492347999999765,
+        "median_ms": 13.489853001374286,
+        "min_ms": 13.440015001833672,
+        "p80_ms": 13.49090000076103,
+        "p95_ms": 13.491973000418511,
+        "samples_ms": [
+          13.492347999999765,
+          13.486028001352679,
+          13.489853001374286,
+          13.440015001833672,
+          13.466787000652403,
+          13.490107998222811,
+          13.491098001395585
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 15.766652002639603,
+      "kernel_only": {
+        "cv_percent": 0.1417840764444722,
+        "max_ms": 13.478048324584961,
+        "median_ms": 13.473600387573242,
+        "min_ms": 13.426400184631348,
+        "p80_ms": 13.47656307220459,
+        "p95_ms": 13.477606582641602,
+        "samples_ms": [
+          13.473600387573242,
+          13.471839904785156,
+          13.47651195526123,
+          13.426400184631348,
+          13.453184127807617,
+          13.47657585144043,
+          13.478048324584961
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1833805312,
+      "peak_incremental_bytes": 828756992,
+      "peak_reserved_bytes": 3709861888,
+      "persistent_bytes": 8911704
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.8223756751878332,
+        "max_ms": 0.9875989999272861,
+        "median_ms": 0.9808409995457623,
+        "min_ms": 0.9646280013839714,
+        "p80_ms": 0.9863026003586128,
+        "p95_ms": 0.9872405000351137,
+        "samples_ms": [
+          0.9864040002867114,
+          0.9773729980224743,
+          0.9808409995457623,
+          0.9646280013839714,
+          0.9858970006462187,
+          0.9764970018295571,
+          0.9875989999272861
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.7847937763301414,
+        "max_ms": 0.9752640128135681,
+        "median_ms": 0.9681280255317688,
+        "min_ms": 0.9522879719734192,
+        "p80_ms": 0.9725567817687988,
+        "p95_ms": 0.9747648000717163,
+        "samples_ms": [
+          0.9683840274810791,
+          0.964352011680603,
+          0.9681280255317688,
+          0.9522879719734192,
+          0.9735999703407288,
+          0.9641919732093811,
+          0.9752640128135681
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 27200,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.4071369818091614,
+        "max_ms": 10.874986000999343,
+        "median_ms": 10.772751997137675,
+        "min_ms": 10.75397000022349,
+        "p80_ms": 10.822483599622501,
+        "p95_ms": 10.860780400616932,
+        "samples_ms": [
+          10.772751997137675,
+          10.801881999213947,
+          10.761139998066938,
+          10.82763399972464,
+          10.75397000022349,
+          10.874986000999343,
+          10.767485997348558
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 11.753592996683437,
+      "kernel_only": {
+        "cv_percent": 0.4110065230187975,
+        "max_ms": 10.86137580871582,
+        "median_ms": 10.754143714904785,
+        "min_ms": 10.74015998840332,
+        "p80_ms": 10.808178901672363,
+        "p95_ms": 10.846937370300292,
+        "samples_ms": [
+          10.754143714904785,
+          10.787903785705566,
+          10.747584342956543,
+          10.813247680664062,
+          10.74015998840332,
+          10.86137580871582,
+          10.753888130187988
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 421683712,
+      "peak_incremental_bytes": 193996288,
+      "peak_reserved_bytes": 440401920,
+      "persistent_bytes": 1981956
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.9275472171444928,
+        "max_ms": 0.9599889999662992,
+        "median_ms": 0.9439589994144626,
+        "min_ms": 0.933572999201715,
+        "p80_ms": 0.9527094007353298,
+        "p95_ms": 0.958127200283343,
+        "samples_ms": [
+          0.9599889999662992,
+          0.9484149995842017,
+          0.933572999201715,
+          0.9401930001331493,
+          0.9439589994144626,
+          0.9431940015929285,
+          0.9537830010231119
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.7980768625994973,
+        "max_ms": 0.9420160055160522,
+        "median_ms": 0.9320639967918396,
+        "min_ms": 0.9211840033531189,
+        "p80_ms": 0.9404927849769592,
+        "p95_ms": 0.9419103980064392,
+        "samples_ms": [
+          0.9420160055160522,
+          0.935808002948761,
+          0.9211840033531189,
+          0.9281280040740967,
+          0.9320639967918396,
+          0.9309120178222656,
+          0.9416639804840088
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 35392,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.24242574438769884,
+        "max_ms": 14.785692001169082,
+        "median_ms": 14.725343000463909,
+        "min_ms": 14.679448999231681,
+        "p80_ms": 14.741419201163808,
+        "p95_ms": 14.772730801269063,
+        "samples_ms": [
+          14.697703998535872,
+          14.698577997478424,
+          14.737143999809632,
+          14.679448999231681,
+          14.785692001169082,
+          14.725343000463909,
+          14.742488001502352
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 15.669301999878371,
+      "kernel_only": {
+        "cv_percent": 0.24696581405769072,
+        "max_ms": 14.771871566772461,
+        "median_ms": 14.711935997009277,
+        "min_ms": 14.665599822998047,
+        "p80_ms": 14.72744960784912,
+        "p95_ms": 14.758844470977783,
+        "samples_ms": [
+          14.678784370422363,
+          14.68505573272705,
+          14.723456382751465,
+          14.665599822998047,
+          14.771871566772461,
+          14.711935997009277,
+          14.728447914123535
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 898009600,
+      "peak_incremental_bytes": 442512896,
+      "peak_reserved_bytes": 996147200,
+      "persistent_bytes": 4086788
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.7903703125198446,
+        "max_ms": 1.2931979981658515,
+        "median_ms": 1.2789079992217012,
+        "min_ms": 1.2644950002140831,
+        "p80_ms": 1.285205599560868,
+        "p95_ms": 1.2911075984447962,
+        "samples_ms": [
+          1.2931979981658515,
+          1.2644950002140831,
+          1.2811080014216714,
+          1.26968899712665,
+          1.2789079992217012,
+          1.2708130016108043,
+          1.2862299990956672
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.7176095339249177,
+        "max_ms": 1.2755199670791626,
+        "median_ms": 1.2665280103683472,
+        "min_ms": 1.2513600587844849,
+        "p80_ms": 1.2722879886627196,
+        "p95_ms": 1.2748095750808717,
+        "samples_ms": [
+          1.2755199670791626,
+          1.2513600587844849,
+          1.2688319683074951,
+          1.2567360401153564,
+          1.2665280103683472,
+          1.2580159902572632,
+          1.2731519937515259
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 51776,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.10320005577449015,
+        "max_ms": 22.7977459981048,
+        "median_ms": 22.746652000932954,
+        "min_ms": 22.72433400139562,
+        "p80_ms": 22.76254680182319,
+        "p95_ms": 22.788293899429846,
+        "samples_ms": [
+          22.7977459981048,
+          22.740487998817116,
+          22.747777999029495,
+          22.743669000192313,
+          22.766239002521615,
+          22.746652000932954,
+          22.72433400139562
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 24.025560000154655,
+      "kernel_only": {
+        "cv_percent": 0.09555697082002272,
+        "max_ms": 22.77872085571289,
+        "median_ms": 22.732927322387695,
+        "min_ms": 22.71062469482422,
+        "p80_ms": 22.748691177368165,
+        "p95_ms": 22.7708101272583,
+        "samples_ms": [
+          22.77872085571289,
+          22.727231979370117,
+          22.73404884338379,
+          22.730144500732422,
+          22.752351760864258,
+          22.732927322387695,
+          22.71062469482422
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1929762304,
+      "peak_incremental_bytes": 1018585600,
+      "peak_reserved_bytes": 2390753280,
+      "persistent_bytes": 8296452
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.34600937085501976,
+        "max_ms": 2.5682189989311155,
+        "median_ms": 2.5622979992476758,
+        "min_ms": 2.5414560004719533,
+        "p80_ms": 2.565254201181233,
+        "p95_ms": 2.5674956996226683,
+        "samples_ms": [
+          2.5682189989311155,
+          2.561216999311,
+          2.5622979992476758,
+          2.5414560004719533,
+          2.5658080012362916,
+          2.5630390009609982,
+          2.556882998760557
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3271244389280896,
+        "max_ms": 2.5536959171295166,
+        "median_ms": 2.5496959686279297,
+        "min_ms": 2.528640031814575,
+        "p80_ms": 2.550195264816284,
+        "p95_ms": 2.5526495695114138,
+        "samples_ms": [
+          2.5501439571380615,
+          2.548288106918335,
+          2.5496959686279297,
+          2.528640031814575,
+          2.5536959171295166,
+          2.55020809173584,
+          2.5442240238189697
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.07763034187061468,
+        "max_ms": 38.97290799795883,
+        "median_ms": 38.94153900182573,
+        "min_ms": 38.885264002601616,
+        "p80_ms": 38.9581736017135,
+        "p95_ms": 38.96938719917671,
+        "samples_ms": [
+          38.97290799795883,
+          38.91249600201263,
+          38.920333001442486,
+          38.94618000049377,
+          38.96117200201843,
+          38.94153900182573,
+          38.885264002601616
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 41.50383700107341,
+      "kernel_only": {
+        "cv_percent": 0.07417630014786167,
+        "max_ms": 38.95430374145508,
+        "median_ms": 38.92745590209961,
+        "min_ms": 38.87254333496094,
+        "p80_ms": 38.944129180908206,
+        "p95_ms": 38.95214424133301,
+        "samples_ms": [
+          38.95430374145508,
+          38.898494720458984,
+          38.90697479248047,
+          38.93222427368164,
+          38.947105407714844,
+          38.92745590209961,
+          38.87254333496094
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 4175456768,
+      "peak_incremental_bytes": 2353042944,
+      "peak_reserved_bytes": 6085935104,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_uniform_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.4799173819529979,
+        "max_ms": 2.335346998734167,
+        "median_ms": 2.3267450014827773,
+        "min_ms": 2.3013749996607658,
+        "p80_ms": 2.3307172014028765,
+        "p95_ms": 2.334218399482779,
+        "samples_ms": [
+          2.335346998734167,
+          2.3013749996607658,
+          2.3267450014827773,
+          2.327246002096217,
+          2.323323002201505,
+          2.318379996722797,
+          2.3315850012295414
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.4588904106388902,
+        "max_ms": 2.3191680908203125,
+        "median_ms": 2.3140480518341064,
+        "min_ms": 2.288127899169922,
+        "p80_ms": 2.3167935371398927,
+        "p95_ms": 2.3185824394226073,
+        "samples_ms": [
+          2.317215919494629,
+          2.288127899169922,
+          2.3140480518341064,
+          2.3151040077209473,
+          2.3108160495758057,
+          2.305919885635376,
+          2.3191680908203125
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.073215813156272,
+        "max_ms": 26.509841001825407,
+        "median_ms": 26.469569002074422,
+        "min_ms": 26.4456250006333,
+        "p80_ms": 26.477963198703947,
+        "p95_ms": 26.50090670067584,
+        "samples_ms": [
+          26.509841001825407,
+          26.48005999799352,
+          26.466687002539402,
+          26.469576001545647,
+          26.4456250006333,
+          26.469569002074422,
+          26.467075000255136
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 28.7963140035572,
+      "kernel_only": {
+        "cv_percent": 0.05757502584173462,
+        "max_ms": 26.482847213745117,
+        "median_ms": 26.45599937438965,
+        "min_ms": 26.432575225830078,
+        "p80_ms": 26.464480590820312,
+        "p95_ms": 26.47797088623047,
+        "samples_ms": [
+          26.482847213745117,
+          26.46659278869629,
+          26.452800750732422,
+          26.456031799316406,
+          26.432575225830078,
+          26.45599937438965,
+          26.452991485595703
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 3579304448,
+      "peak_incremental_bytes": 1764754432,
+      "peak_reserved_bytes": 5481955328,
+      "persistent_bytes": 8912808
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_local_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.24260419249970366,
+        "max_ms": 2.2734340018359944,
+        "median_ms": 2.2657629997411277,
+        "min_ms": 2.2584420003113337,
+        "p80_ms": 2.2704021983372513,
+        "p95_ms": 2.272770400668378,
+        "samples_ms": [
+          2.2712219979439396,
+          2.260605000628857,
+          2.2734340018359944,
+          2.2584420003113337,
+          2.2657629997411277,
+          2.267122999910498,
+          2.262476999021601
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2113257808561126,
+        "max_ms": 2.2602241039276123,
+        "median_ms": 2.2528319358825684,
+        "min_ms": 2.2458879947662354,
+        "p80_ms": 2.2543039321899414,
+        "p95_ms": 2.2585344552993774,
+        "samples_ms": [
+          2.2528319358825684,
+          2.2477118968963623,
+          2.2602241039276123,
+          2.2458879947662354,
+          2.2531518936157227,
+          2.254591941833496,
+          2.2500479221343994
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.2734670310097508,
+        "max_ms": 34.217557000374654,
+        "median_ms": 34.002623997366754,
+        "min_ms": 33.95568799896864,
+        "p80_ms": 34.10156560057658,
+        "p95_ms": 34.189543000320555,
+        "samples_ms": [
+          34.0111200021056,
+          33.95568799896864,
+          34.12417700019432,
+          34.002623997366754,
+          34.002134001639206,
+          34.217557000374654,
+          33.98820900110877
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 36.26838699710788,
+      "kernel_only": {
+        "cv_percent": 0.2737403876877486,
+        "max_ms": 34.203712463378906,
+        "median_ms": 33.98921585083008,
+        "min_ms": 33.94268798828125,
+        "p80_ms": 34.08700714111328,
+        "p95_ms": 34.1757568359375,
+        "samples_ms": [
+          33.99292755126953,
+          33.94268798828125,
+          34.11052703857422,
+          33.98921585083008,
+          33.98876953125,
+          34.203712463378906,
+          33.97478485107422
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 3072416256,
+      "peak_incremental_bytes": 1249818112,
+      "peak_reserved_bytes": 4924112896,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_local_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.3406146519481611,
+        "max_ms": 2.188682999985758,
+        "median_ms": 2.1840299996256363,
+        "min_ms": 2.1672470029443502,
+        "p80_ms": 2.18766639882233,
+        "p95_ms": 2.188497599490802,
+        "samples_ms": [
+          2.1840299996256363,
+          2.1880649983359035,
+          2.188682999985758,
+          2.1860720007680357,
+          2.18014799975208,
+          2.1672470029443502,
+          2.1791319995827507
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3450013684947701,
+        "max_ms": 2.1760001182556152,
+        "median_ms": 2.1676480770111084,
+        "min_ms": 2.154304027557373,
+        "p80_ms": 2.1748608112335206,
+        "p95_ms": 2.175798487663269,
+        "samples_ms": [
+          2.165760040283203,
+          2.175328016281128,
+          2.1760001182556152,
+          2.172991991043091,
+          2.1676480770111084,
+          2.154304027557373,
+          2.1667520999908447
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.11050123841320805,
+        "max_ms": 23.6770859992248,
+        "median_ms": 23.64167799896677,
+        "min_ms": 23.59861199875013,
+        "p80_ms": 23.662848398817005,
+        "p95_ms": 23.674284298977,
+        "samples_ms": [
+          23.667746998398798,
+          23.640931998670567,
+          23.59861199875013,
+          23.643254000489833,
+          23.624231002031593,
+          23.64167799896677,
+          23.6770859992248
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 25.825707998592407,
+      "kernel_only": {
+        "cv_percent": 0.10734602751248358,
+        "max_ms": 23.663904190063477,
+        "median_ms": 23.62816047668457,
+        "min_ms": 23.585439682006836,
+        "p80_ms": 23.64542007446289,
+        "p95_ms": 23.65952625274658,
+        "samples_ms": [
+          23.649311065673828,
+          23.626815795898438,
+          23.585439682006836,
+          23.62985610961914,
+          23.61065673828125,
+          23.62816047668457,
+          23.663904190063477
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 2972680704,
+      "peak_incremental_bytes": 1158130688,
+      "peak_reserved_bytes": 4802478080,
+      "persistent_bytes": 8912808
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.2953734895248832,
+        "max_ms": 2.333591997739859,
+        "median_ms": 2.3290200006158557,
+        "min_ms": 2.3139639997680206,
+        "p80_ms": 2.332421600294765,
+        "p95_ms": 2.3333627985266503,
+        "samples_ms": [
+          2.333591997739859,
+          2.3231579980347306,
+          2.330796000023838,
+          2.3139639997680206,
+          2.3290200006158557,
+          2.325311001186492,
+          2.332828000362497
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2781797547118678,
+        "max_ms": 2.319808006286621,
+        "median_ms": 2.31548810005188,
+        "min_ms": 2.300800085067749,
+        "p80_ms": 2.3178176879882812,
+        "p95_ms": 2.3193088293075563,
+        "samples_ms": [
+          2.31548810005188,
+          2.3100481033325195,
+          2.3181440830230713,
+          2.300800085067749,
+          2.316512107849121,
+          2.312448024749756,
+          2.319808006286621
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.08071718488712533,
+        "max_ms": 33.74438399987412,
+        "median_ms": 33.71374400012428,
+        "min_ms": 33.685055997921154,
+        "p80_ms": 33.741573400766356,
+        "p95_ms": 33.743662200140534,
+        "samples_ms": [
+          33.71374400012428,
+          33.74438399987412,
+          33.68852299900027,
+          33.685055997921154,
+          33.68988899819669,
+          33.741978000762174,
+          33.739955000783084
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 36.042764000740135,
+      "kernel_only": {
+        "cv_percent": 0.08200275281433111,
+        "max_ms": 33.731201171875,
+        "median_ms": 33.69456100463867,
+        "min_ms": 33.6712646484375,
+        "p80_ms": 33.72814102172852,
+        "p95_ms": 33.730413818359374,
+        "samples_ms": [
+          33.69456100463867,
+          33.731201171875,
+          33.674400329589844,
+          33.6712646484375,
+          33.67580795288086,
+          33.72857666015625,
+          33.72639846801758
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 3055393280,
+      "peak_incremental_bytes": 1232795136,
+      "peak_reserved_bytes": 4907335680,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_t64k_sink_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 8,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.35427983339278085,
+        "max_ms": 2.2979509994911496,
+        "median_ms": 2.2795639997639228,
+        "min_ms": 2.2752570002921857,
+        "p80_ms": 2.2888042010890786,
+        "p95_ms": 2.295320900157094,
+        "samples_ms": [
+          2.2891840017109644,
+          2.2752570002921857,
+          2.2872849986015353,
+          2.2775229990656953,
+          2.2979509994911496,
+          2.2795639997639228,
+          2.279206000821432
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3467420787511215,
+        "max_ms": 2.285536050796509,
+        "median_ms": 2.266688108444214,
+        "min_ms": 2.2623679637908936,
+        "p80_ms": 2.273740816116333,
+        "p95_ms": 2.282233643531799,
+        "samples_ms": [
+          2.270591974258423,
+          2.2623679637908936,
+          2.2745280265808105,
+          2.264672040939331,
+          2.285536050796509,
+          2.2665278911590576,
+          2.266688108444214
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 32,
+    "seed": 84544,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.19328040228292895,
+        "max_ms": 22.83667400115519,
+        "median_ms": 22.738904001016635,
+        "min_ms": 22.708312997565372,
+        "p80_ms": 22.784648197557544,
+        "p95_ms": 22.824422600024263,
+        "samples_ms": [
+          22.708312997565372,
+          22.73613899888005,
+          22.83667400115519,
+          22.79583599738544,
+          22.738880998076638,
+          22.738904001016635,
+          22.739896998245968
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 25.018468000780558,
+      "kernel_only": {
+        "cv_percent": 0.19550734637994638,
+        "max_ms": 22.821664810180664,
+        "median_ms": 22.72550392150879,
+        "min_ms": 22.69001579284668,
+        "p80_ms": 22.77079620361328,
+        "p95_ms": 22.809779548645018,
+        "samples_ms": [
+          22.69001579284668,
+          22.72275161743164,
+          22.821664810180664,
+          22.782047271728516,
+          22.724576950073242,
+          22.725791931152344,
+          22.72550392150879
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 2972680704,
+      "peak_incremental_bytes": 1158130688,
+      "peak_reserved_bytes": 4785700864,
+      "persistent_bytes": 8912808
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t8k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 8192,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.5324054137860592,
+        "max_ms": 0.9913100002449937,
+        "median_ms": 0.9817560021474492,
+        "min_ms": 0.9761309993336909,
+        "p80_ms": 0.9840257982432377,
+        "p95_ms": 0.9892738995404216,
+        "samples_ms": [
+          0.9913100002449937,
+          0.9845229978964198,
+          0.9762330009834841,
+          0.9817560021474492,
+          0.9761309993336909,
+          0.9820369996305089,
+          0.9800940024433658
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3754727891165599,
+        "max_ms": 0.9728000164031982,
+        "median_ms": 0.9692800045013428,
+        "min_ms": 0.9637439846992493,
+        "p80_ms": 0.9716479897499084,
+        "p95_ms": 0.9726080060005188,
+        "samples_ms": [
+          0.9728000164031982,
+          0.9721599817276001,
+          0.9637759923934937,
+          0.9692800045013428,
+          0.9637439846992493,
+          0.9696000218391418,
+          0.9676480293273926
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 27208,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.2789373108034151,
+        "max_ms": 20.659986999817193,
+        "median_ms": 20.544618997519137,
+        "min_ms": 20.488433001446538,
+        "p80_ms": 20.579428202472627,
+        "p95_ms": 20.637449800778995,
+        "samples_ms": [
+          20.519469999271678,
+          20.5848630030232,
+          20.50967099785339,
+          20.544618997519137,
+          20.488433001446538,
+          20.55768900027033,
+          20.659986999817193
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 21.526374999666587,
+      "kernel_only": {
+        "cv_percent": 0.27996229381439813,
+        "max_ms": 20.64588737487793,
+        "median_ms": 20.530399322509766,
+        "min_ms": 20.475200653076172,
+        "p80_ms": 20.565119171142577,
+        "p95_ms": 20.62326011657715,
+        "samples_ms": [
+          20.501216888427734,
+          20.570463180541992,
+          20.496095657348633,
+          20.530399322509766,
+          20.475200653076172,
+          20.543743133544922,
+          20.64588737487793
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 710964224,
+      "peak_incremental_bytes": 280901632,
+      "peak_reserved_bytes": 840957952,
+      "persistent_bytes": 1981956
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t16k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 16384,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 1.6474780738884895,
+        "max_ms": 0.9727060023578815,
+        "median_ms": 0.934978001168929,
+        "min_ms": 0.9255369986931328,
+        "p80_ms": 0.9430375990632456,
+        "p95_ms": 0.9639658012019936,
+        "samples_ms": [
+          0.9727060023578815,
+          0.934978001168929,
+          0.9332510016974993,
+          0.9435719985049218,
+          0.9312050024163909,
+          0.9255369986931328,
+          0.9409000012965407
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 1.4584679310359134,
+        "max_ms": 0.9544960260391235,
+        "median_ms": 0.9222720265388489,
+        "min_ms": 0.9129599928855896,
+        "p80_ms": 0.9306432127952575,
+        "p95_ms": 0.9474976241588592,
+        "samples_ms": [
+          0.9544960260391235,
+          0.9222720265388489,
+          0.9207360148429871,
+          0.9311680197715759,
+          0.9191039800643921,
+          0.9129599928855896,
+          0.9285439848899841
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 35400,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.1709852613673752,
+        "max_ms": 28.673324999545002,
+        "median_ms": 28.572557999723358,
+        "min_ms": 28.5499899982824,
+        "p80_ms": 28.633063397865044,
+        "p95_ms": 28.665608399023768,
+        "samples_ms": [
+          28.647602997807553,
+          28.572557999723358,
+          28.5499899982824,
+          28.574904998095008,
+          28.56044500003918,
+          28.673324999545002,
+          28.55718600039836
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 29.507536000892287,
+      "kernel_only": {
+        "cv_percent": 0.1672313740720567,
+        "max_ms": 28.659072875976562,
+        "median_ms": 28.55939292907715,
+        "min_ms": 28.535968780517578,
+        "p80_ms": 28.615232467651367,
+        "p95_ms": 28.649971961975098,
+        "samples_ms": [
+          28.62873649597168,
+          28.55939292907715,
+          28.535968780517578,
+          28.561216354370117,
+          28.54627227783203,
+          28.659072875976562,
+          28.543743133544922
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 1439552000,
+      "peak_incremental_bytes": 579304960,
+      "peak_reserved_bytes": 1803550720,
+      "persistent_bytes": 4086788
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t32k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 32768,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.6637219045004151,
+        "max_ms": 1.2862579969805665,
+        "median_ms": 1.2754220006172545,
+        "min_ms": 1.263887999812141,
+        "p80_ms": 1.2846048011851963,
+        "p95_ms": 1.2859858983574668,
+        "samples_ms": [
+          1.285351001570234,
+          1.2862579969805665,
+          1.281619999645045,
+          1.263887999812141,
+          1.2733969997498207,
+          1.2754220006172545,
+          1.2686840018432122
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.5996485169568884,
+        "max_ms": 1.2734719514846802,
+        "median_ms": 1.2630399465560913,
+        "min_ms": 1.2513920068740845,
+        "p80_ms": 1.268844771385193,
+        "p95_ms": 1.2722335577011108,
+        "samples_ms": [
+          1.2668479681015015,
+          1.2734719514846802,
+          1.2693439722061157,
+          1.2513920068740845,
+          1.2612160444259644,
+          1.2630399465560913,
+          1.2565439939498901
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 51784,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.05905422573072844,
+        "max_ms": 44.31254299925058,
+        "median_ms": 44.26482800045051,
+        "min_ms": 44.23643200061633,
+        "p80_ms": 44.286248402204365,
+        "p95_ms": 44.30484470030933,
+        "samples_ms": [
+          44.31254299925058,
+          44.28371399990283,
+          44.258810001338134,
+          44.246781999390805,
+          44.26482800045051,
+          44.28688200277975,
+          44.23643200061633
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 45.54025000106776,
+      "kernel_only": {
+        "cv_percent": 0.05595426688694886,
+        "max_ms": 44.29315185546875,
+        "median_ms": 44.25136184692383,
+        "min_ms": 44.22217559814453,
+        "p80_ms": 44.27245941162109,
+        "p95_ms": 44.287132263183594,
+        "samples_ms": [
+          44.29315185546875,
+          44.26995086669922,
+          44.244384765625,
+          44.23331069946289,
+          44.25136184692383,
+          44.27308654785156,
+          44.22217559814453
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 3004256256,
+      "peak_incremental_bytes": 1283640320,
+      "peak_reserved_bytes": 4068474880,
+      "persistent_bytes": 8296452
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_uniform_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.4420104253519895,
+        "max_ms": 2.5836919994617347,
+        "median_ms": 2.5644859997555614,
+        "min_ms": 2.5498240029264707,
+        "p80_ms": 2.5672044001112226,
+        "p95_ms": 2.5787536997086136,
+        "samples_ms": [
+          2.5836919994617347,
+          2.5644859997555614,
+          2.5610550001147203,
+          2.5498240029264707,
+          2.5672310002846643,
+          2.5515899978927337,
+          2.567097999417456
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.390101929141121,
+        "max_ms": 2.565471887588501,
+        "median_ms": 2.5516159534454346,
+        "min_ms": 2.536832094192505,
+        "p80_ms": 2.5546879291534426,
+        "p95_ms": 2.562246298789978,
+        "samples_ms": [
+          2.565471887588501,
+          2.5516159534454346,
+          2.548288106918335,
+          2.536832094192505,
+          2.554719924926758,
+          2.5384960174560547,
+          2.5545599460601807
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.3259826349763333,
+        "max_ms": 77.27027899818495,
+        "median_ms": 76.7591910007468,
+        "min_ms": 76.5905059997749,
+        "p80_ms": 77.07212800014531,
+        "p95_ms": 77.21528509900963,
+        "samples_ms": [
+          76.7591910007468,
+          77.01277599699097,
+          77.0869660009339,
+          77.27027899818495,
+          76.71155799835105,
+          76.5905059997749,
+          76.68637900133035
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 79.32367700050236,
+      "kernel_only": {
+        "cv_percent": 0.32691478515380706,
+        "max_ms": 77.25641632080078,
+        "median_ms": 76.74063873291016,
+        "min_ms": 76.57520294189453,
+        "p80_ms": 77.05815124511719,
+        "p95_ms": 77.20132217407226,
+        "samples_ms": [
+          76.74063873291016,
+          76.99967956542969,
+          77.07276916503906,
+          77.25641632080078,
+          76.69657897949219,
+          76.57520294189453,
+          76.67340850830078
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 6333479936,
+      "peak_incremental_bytes": 2892126208,
+      "peak_reserved_bytes": 8229224448,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_uniform_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "uniform",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.27322972055075373,
+        "max_ms": 2.338575002795551,
+        "median_ms": 2.3262760005309246,
+        "min_ms": 2.321004998520948,
+        "p80_ms": 2.333945201098686,
+        "p95_ms": 2.337300902217976,
+        "samples_ms": [
+          2.338575002795551,
+          2.3246429991559125,
+          2.3343280008703005,
+          2.3324140020122286,
+          2.321004998520948,
+          2.3262760005309246,
+          2.3244020012498368
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.22505562420204364,
+        "max_ms": 2.3217599391937256,
+        "median_ms": 2.3134400844573975,
+        "min_ms": 2.308288097381592,
+        "p80_ms": 2.320198345184326,
+        "p95_ms": 2.321318340301514,
+        "samples_ms": [
+          2.3202879428863525,
+          2.3118081092834473,
+          2.3217599391937256,
+          2.3198399543762207,
+          2.308288097381592,
+          2.3134400844573975,
+          2.312000036239624
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.0910333542760078,
+        "max_ms": 51.66839199955575,
+        "median_ms": 51.62028799895779,
+        "min_ms": 51.544549998652656,
+        "p80_ms": 51.646978999633575,
+        "p95_ms": 51.66348219936481,
+        "samples_ms": [
+          51.62679100249079,
+          51.65202599891927,
+          51.55927300074836,
+          51.544549998652656,
+          51.66839199955575,
+          51.62028799895779,
+          51.580515999376075
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 53.94656399948872,
+      "kernel_only": {
+        "cv_percent": 0.09084469836321597,
+        "max_ms": 51.655391693115234,
+        "median_ms": 51.606849670410156,
+        "min_ms": 51.53123092651367,
+        "p80_ms": 51.6330062866211,
+        "p95_ms": 51.650563430786136,
+        "samples_ms": [
+          51.60784149169922,
+          51.63929748535156,
+          51.545631408691406,
+          51.53123092651367,
+          51.655391693115234,
+          51.606849670410156,
+          51.567039489746094
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 5751526912,
+      "peak_incremental_bytes": 2317976064,
+      "peak_reserved_bytes": 8709472256,
+      "persistent_bytes": 8911628
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_local_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.49941651259469405,
+        "max_ms": 2.291288001288194,
+        "median_ms": 2.269862001412548,
+        "min_ms": 2.255343999422621,
+        "p80_ms": 2.2775085984903853,
+        "p95_ms": 2.2873373003676534,
+        "samples_ms": [
+          2.291288001288194,
+          2.2750669995730277,
+          2.269862001412548,
+          2.267128998937551,
+          2.2650469982181676,
+          2.2781189982197247,
+          2.255343999422621
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.432601083766044,
+        "max_ms": 2.2733120918273926,
+        "median_ms": 2.25711989402771,
+        "min_ms": 2.2429440021514893,
+        "p80_ms": 2.264505672454834,
+        "p95_ms": 2.270844888687134,
+        "samples_ms": [
+          2.2733120918273926,
+          2.262176036834717,
+          2.25711989402771,
+          2.2545599937438965,
+          2.2523839473724365,
+          2.2650880813598633,
+          2.2429440021514893
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.29537335194634556,
+        "max_ms": 67.31460700029857,
+        "median_ms": 66.9520379997266,
+        "min_ms": 66.7911290001939,
+        "p80_ms": 67.13215179988765,
+        "p95_ms": 67.26419590013393,
+        "samples_ms": [
+          67.31460700029857,
+          66.81881699842052,
+          66.7911290001939,
+          66.82385699969018,
+          66.9520379997266,
+          67.07447900043917,
+          67.14656999974977
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 69.22190000113915,
+      "kernel_only": {
+        "cv_percent": 0.29189932797082546,
+        "max_ms": 67.29267120361328,
+        "median_ms": 66.93843078613281,
+        "min_ms": 66.77811431884766,
+        "p80_ms": 67.11898651123047,
+        "p95_ms": 67.2449104309082,
+        "samples_ms": [
+          67.29267120361328,
+          66.80518341064453,
+          66.77811431884766,
+          66.81084442138672,
+          66.93843078613281,
+          67.0610580444336,
+          67.13346862792969
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 5689658368,
+      "peak_incremental_bytes": 2248058880,
+      "peak_reserved_bytes": 8145338368,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_local_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "local",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.33907040313764464,
+        "max_ms": 2.192164000007324,
+        "median_ms": 2.180617997510126,
+        "min_ms": 2.174395001929952,
+        "p80_ms": 2.1899325991398655,
+        "p95_ms": 2.192011299848673,
+        "samples_ms": [
+          2.192164000007324,
+          2.1916549994784873,
+          2.1754000008513685,
+          2.174395001929952,
+          2.180617997510126,
+          2.1830429977853782,
+          2.176755002437858
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.2944746782090135,
+        "max_ms": 2.1789441108703613,
+        "median_ms": 2.167936086654663,
+        "min_ms": 2.1618239879608154,
+        "p80_ms": 2.1733056545257567,
+        "p95_ms": 2.177494502067566,
+        "samples_ms": [
+          2.17411208152771,
+          2.1789441108703613,
+          2.162559986114502,
+          2.1618239879608154,
+          2.167936086654663,
+          2.1700799465179443,
+          2.163872003555298
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.10532400707117613,
+        "max_ms": 45.97924200061243,
+        "median_ms": 45.92601900003501,
+        "min_ms": 45.856212000217056,
+        "p80_ms": 45.96249840033124,
+        "p95_ms": 45.976057500593015,
+        "samples_ms": [
+          45.97924200061243,
+          45.96862700054771,
+          45.92601900003501,
+          45.93798399946536,
+          45.856212000217056,
+          45.874257000832586,
+          45.8789109979989
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 48.10663699754514,
+      "kernel_only": {
+        "cv_percent": 0.10294963400410145,
+        "max_ms": 45.96022415161133,
+        "median_ms": 45.911903381347656,
+        "min_ms": 45.842559814453125,
+        "p80_ms": 45.948926544189455,
+        "p95_ms": 45.95867805480957,
+        "samples_ms": [
+          45.96022415161133,
+          45.95507049560547,
+          45.911903381347656,
+          45.92435073852539,
+          45.842559814453125,
+          45.86006546020508,
+          45.86582565307617
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 5673812480,
+      "peak_incremental_bytes": 2240261632,
+      "peak_reserved_bytes": 8023703552,
+      "persistent_bytes": 8911628
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_sink_fixed",
+    "count_mode": "fixed",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.13505272292183737,
+        "max_ms": 2.331105999473948,
+        "median_ms": 2.3264669980562758,
+        "min_ms": 2.321680000022752,
+        "p80_ms": 2.3285463990760036,
+        "p95_ms": 2.330358699327917,
+        "samples_ms": [
+          2.331105999473948,
+          2.3264669980562758,
+          2.3282719994313084,
+          2.3242159986693878,
+          2.321680000022752,
+          2.3286149989871774,
+          2.3251019993040245
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.09867615221992955,
+        "max_ms": 2.3156800270080566,
+        "median_ms": 2.3127360343933105,
+        "min_ms": 2.309119939804077,
+        "p80_ms": 2.3150464057922364,
+        "p95_ms": 2.3156416177749635,
+        "samples_ms": [
+          2.3130240440368652,
+          2.3123838901519775,
+          2.315551996231079,
+          2.3115200996398926,
+          2.309119939804077,
+          2.3156800270080566,
+          2.3127360343933105
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.08252129931693729,
+        "max_ms": 66.17729299978237,
+        "median_ms": 66.11500099825207,
+        "min_ms": 66.04249299925868,
+        "p80_ms": 66.16582679998828,
+        "p95_ms": 66.17483359987091,
+        "samples_ms": [
+          66.04249299925868,
+          66.07475900091231,
+          66.06238300082623,
+          66.1690950000775,
+          66.11500099825207,
+          66.17729299978237,
+          66.15275399963139
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 68.44146799630835,
+      "kernel_only": {
+        "cv_percent": 0.0843377414097813,
+        "max_ms": 66.16368103027344,
+        "median_ms": 66.10102081298828,
+        "min_ms": 66.02377319335938,
+        "p80_ms": 66.15243225097656,
+        "p95_ms": 66.1612434387207,
+        "samples_ms": [
+          66.02377319335938,
+          66.06063842773438,
+          66.04946899414062,
+          66.15555572509766,
+          66.10102081298828,
+          66.16368103027344,
+          66.13993835449219
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 5690005504,
+      "peak_incremental_bytes": 2248058880,
+      "peak_reserved_bytes": 8128561152,
+      "persistent_bytes": 16715780
+    }
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_t64k_sink_variable",
+    "count_mode": "variable",
+    "dk_dv": {
+      "separately_available": false
+    },
+    "dq": {
+      "separately_available": false
+    },
+    "gqa_ratio": 16,
+    "implementation": "fsa",
+    "kv_heads": 4,
+    "length": 65536,
+    "pattern": "sink",
+    "preprocessing": {
+      "end_to_end": {
+        "cv_percent": 0.39491395560252046,
+        "max_ms": 2.2912700005690567,
+        "median_ms": 2.2812780007370748,
+        "min_ms": 2.265971001179423,
+        "p80_ms": 2.289156400365755,
+        "p95_ms": 2.2908938004547963,
+        "samples_ms": [
+          2.2900160001881886,
+          2.265971001179423,
+          2.2744630005036015,
+          2.2857180010760203,
+          2.2812780007370748,
+          2.2912700005690567,
+          2.2779739992984105
+        ]
+      },
+      "kernel_only": {
+        "cv_percent": 0.3609129352391859,
+        "max_ms": 2.2783679962158203,
+        "median_ms": 2.268735885620117,
+        "min_ms": 2.2532799243927,
+        "p80_ms": 2.2727104663848876,
+        "p95_ms": 2.2767168283462524,
+        "samples_ms": [
+          2.2720959186553955,
+          2.2532799243927,
+          2.262144088745117,
+          2.2728641033172607,
+          2.268735885620117,
+          2.2783679962158203,
+          2.2662079334259033
+        ]
+      },
+      "native_backward_also_builds_topk_q_idx": true
+    },
+    "qk_dim": 128,
+    "query_heads": 64,
+    "seed": 84552,
+    "status": "pass",
+    "timing": {
+      "end_to_end": {
+        "cv_percent": 0.12419642306355247,
+        "max_ms": 44.26607499772217,
+        "median_ms": 44.15840900037438,
+        "min_ms": 44.125290998636046,
+        "p80_ms": 44.222967998939566,
+        "p95_ms": 44.25480729805713,
+        "samples_ms": [
+          44.20077599934302,
+          44.13271600060398,
+          44.125290998636046,
+          44.15840900037438,
+          44.13303100227495,
+          44.2285159988387,
+          44.26607499772217
+        ]
+      },
+      "end_to_end_including_preprocess_median_ms": 46.43968700111145,
+      "kernel_only": {
+        "cv_percent": 0.12386558235840148,
+        "max_ms": 44.252864837646484,
+        "median_ms": 44.1446418762207,
+        "min_ms": 44.111263275146484,
+        "p80_ms": 44.208594512939456,
+        "p95_ms": 44.241584396362306,
+        "samples_ms": [
+          44.18191909790039,
+          44.11958312988281,
+          44.111263275146484,
+          44.1446418762207,
+          44.11948776245117,
+          44.21526336669922,
+          44.252864837646484
+        ]
+      }
+    },
+    "topk": 16,
+    "value_dim": 128,
+    "workspace": {
+      "peak_allocated_bytes": 5673812480,
+      "peak_incremental_bytes": 2240261632,
+      "peak_reserved_bytes": 8006926336,
+      "persistent_bytes": 8911628
+    }
+  }
+]

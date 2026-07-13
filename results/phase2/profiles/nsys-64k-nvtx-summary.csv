@@ -1,0 +1,9 @@
+
+NOTICE: Existing SQLite export found: results/phase2/profiles/nsys-64k-backward.sqlite
+        It is assumed file was previously exported from: results/phase2/profiles/nsys-64k-backward.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [results/phase2/profiles/nsys-64k-backward.sqlite] with [/Datastorage/apps/codes/cuda-12.8/nsight-systems-2024.6.2/host-linux-x64/reports/nvtx_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
+100.0,1085214,1,1085214.0,1085214.0,1085214,1085214,0.0,PushPop,:phase2b_backward_total
+

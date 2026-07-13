@@ -1,0 +1,252 @@
+{
+  "categories": {
+    "competitor_correctness": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/correctness-fla.json",
+        "readable": true,
+        "size": 79492
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/correctness-flex.json",
+        "readable": true,
+        "size": 92977
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/correctness-fsa.json",
+        "readable": true,
+        "size": 84044
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/correctness-comparison.csv",
+        "readable": true,
+        "size": 24129
+      }
+    ],
+    "competitor_timings": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/benchmarks-fla.json",
+        "readable": true,
+        "size": 97842
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/benchmarks-flex.json",
+        "readable": true,
+        "size": 150131
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/benchmarks-fsa.json",
+        "readable": true,
+        "size": 130944
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/latency-comparison.csv",
+        "readable": true,
+        "size": 21321
+      }
+    ],
+    "design_comparison": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/phase2c-report.md",
+        "readable": true,
+        "size": 8057
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/phase2c-summary.json",
+        "readable": true,
+        "size": 618
+      }
+    ],
+    "design_decision": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/design-decision.md",
+        "readable": true,
+        "size": 23557
+      }
+    ],
+    "environment": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/environment-report.md",
+        "readable": true,
+        "size": 2879
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/environment-raw.txt",
+        "readable": true,
+        "size": 1727
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/environment-report.md",
+        "readable": true,
+        "size": 1848
+      }
+    ],
+    "exact_commits": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/repository-state.txt",
+        "readable": true,
+        "size": 412
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/comparison/environment-report.md",
+        "readable": true,
+        "size": 1848
+      }
+    ],
+    "machine_profiler_summaries": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/launch-map.json",
+        "readable": true,
+        "size": 30675
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/nsys-warmed-timeline.json",
+        "readable": true,
+        "size": 76349
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/phase2b-summary.json",
+        "readable": true,
+        "size": 13447
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/selection-controls.json",
+        "readable": true,
+        "size": 29353
+      }
+    ],
+    "nsys_reports": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/nsys-8k-backward.nsys-rep",
+        "readable": true,
+        "size": 969546
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/nsys-32k-backward.nsys-rep",
+        "readable": true,
+        "size": 925195
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiles/nsys-64k-backward.nsys-rep",
+        "readable": true,
+        "size": 922221
+      }
+    ],
+    "profiling_matrix": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/profiling-matrix.json",
+        "readable": true,
+        "size": 30715
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/profiling-matrix.csv",
+        "readable": true,
+        "size": 5940
+      }
+    ],
+    "raw_benchmark_samples": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduction/t8k.json",
+        "readable": true,
+        "size": 4197
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduction/t16k.json",
+        "readable": true,
+        "size": 4202
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduction/t32k.json",
+        "readable": true,
+        "size": 4176
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduction/t64k.json",
+        "readable": true,
+        "size": 4167
+      }
+    ],
+    "reproduced_phase1_timings": [
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduced-timings.json",
+        "readable": true,
+        "size": 23992
+      },
+      {
+        "exists": true,
+        "is_file": true,
+        "path": "results/phase2/profiling-setup/reproduced-timings.csv",
+        "readable": true,
+        "size": 3752
+      }
+    ]
+  },
+  "empty_files": [],
+  "json_parse_errors": [],
+  "ncu_permission_probe": {
+    "exists": true,
+    "path": "results/phase2/profiles/ncu-permission-probe-raw.txt",
+    "text": "$ CUDA_VISIBLE_DEVICES=0 ncu --set basic ... dK/dV diagnostic\n==PROF== Connected to process 154497 (/home/scdlds_abhikrana/miniconda3/envs/research/bin/python3.11)\n==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM\n==PROF== Disconnected from process 154497\nexit_status=1\n"
+  },
+  "ncu_reports_found": [],
+  "unreadable_files": []
+}

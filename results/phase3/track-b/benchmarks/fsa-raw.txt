@@ -1,0 +1,8 @@
+{"case_id": "equal_d128_gqa1_t8k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 2.2351020015776157}
+{"case_id": "equal_d128_gqa2_t8k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 3.4493279963498935}
+{"case_id": "equal_d128_gqa4_t8k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 5.901812997763045}
+{"case_id": "equal_d128_gqa8_t8k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 10.88581999647431}
+{"case_id": "equal_d128_gqa1_t32k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 4.0714450005907565}
+{"case_id": "equal_d128_gqa2_t32k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 6.682905004709028}
+{"case_id": "equal_d128_gqa4_t32k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 12.016993001452647}
+{"case_id": "equal_d128_gqa8_t32k_uniform_fixed", "implementation": "fsa", "status": "pass", "median_ms": 22.87212599912891}

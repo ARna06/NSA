@@ -1,0 +1,19 @@
+$ rg --files -g README* -g pyproject.toml -g setup.py -g setup.cfg -g requirements\*.txt -g environment\*.yml -g environment\*.yaml -g Dockerfile\* -g Makefile
+README.md
+
+$ rg --files | sort
+README.md
+results/environment/cuda-smoke.txt
+results/environment/cuda_smoke.py
+results/environment/host.txt
+results/environment/nvidia-smi-topo.txt
+results/environment/nvidia-smi.txt
+results/environment/pip-list.txt
+results/environment/project-discovery.txt
+results/environment/repository-state.txt
+results/environment/research-pip-list.txt
+results/environment/research-toolchain.txt
+results/environment/toolchain.txt
+
+$ rg -n selected|attention|backward|benchmark|pytest|triton (tracked repository files)
+HEAD:README.md:2:Native sparse attention in blackwell 

@@ -1,0 +1,15 @@
+{
+  "physical_gpu_used": 1,
+  "cuda_visible_devices": "1",
+  "visible_gpu": "NVIDIA H100 NVL",
+  "compute_capability": "9.0",
+  "driver": "570.124.06",
+  "python": "3.11.15",
+  "python_compiler": "GCC 14.3.0",
+  "pytorch": "2.11.0+cu128",
+  "pytorch_cuda": "12.8",
+  "triton": "3.6.0",
+  "protected_gpu_counters": "unavailable; not used",
+  "clock_policy": "unlocked; clocks were observed but not changed",
+  "competing_processes": "No competing process was present on physical GPU 1 during the completed benchmark runs. Physical GPU 0 remained occupied by an unrelated process."
+}

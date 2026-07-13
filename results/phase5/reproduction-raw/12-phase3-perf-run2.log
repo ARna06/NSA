@@ -1,0 +1,12 @@
+{"case_id": "t8k_uniform_fixed_sorted", "baseline_total_ms": 19.66703987121582, "remediated_total_ms": 13.584176063537598}
+{"case_id": "t8k_local_fixed_sorted", "baseline_total_ms": 16.448351860046387, "remediated_total_ms": 11.305776119232178}
+{"case_id": "t8k_sink_fixed_sorted", "baseline_total_ms": 34.06270408630371, "remediated_total_ms": 20.166239738464355}
+{"case_id": "t16k_uniform_fixed_sorted", "baseline_total_ms": 39.988895416259766, "remediated_total_ms": 24.592384338378906}
+{"case_id": "t16k_local_fixed_sorted", "baseline_total_ms": 36.20984077453613, "remediated_total_ms": 22.67854404449463}
+{"case_id": "t16k_sink_fixed_sorted", "baseline_total_ms": 71.41585540771484, "remediated_total_ms": 40.47081756591797}
+{"case_id": "t32k_uniform_fixed_sorted", "baseline_total_ms": 91.56841659545898, "remediated_total_ms": 46.61249542236328}
+{"case_id": "t32k_local_fixed_sorted", "baseline_total_ms": 96.58395004272461, "remediated_total_ms": 46.05620765686035}
+{"case_id": "t32k_sink_fixed_sorted", "baseline_total_ms": 165.04185485839844, "remediated_total_ms": 82.74844741821289}
+{"case_id": "t64k_uniform_fixed_sorted", "baseline_total_ms": 270.5711975097656, "remediated_total_ms": 92.76998519897461}
+{"case_id": "t64k_local_fixed_sorted", "baseline_total_ms": 295.4529571533203, "remediated_total_ms": 94.57606506347656}
+{"case_id": "t64k_sink_fixed_sorted", "baseline_total_ms": 411.09776306152344, "remediated_total_ms": 170.3070526123047}

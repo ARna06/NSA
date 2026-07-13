@@ -1,0 +1,3 @@
+{"case": "t65536_sink_variable_unsorted_seed17", "status": "starting"}
+{"case": "t65536_sink_variable_unsorted_seed17", "status": "pass", "reference_seconds": 50.467178528007935}
+{"cases": 1, "classification": "PARTIALLY_VALIDATED", "passed": 1}

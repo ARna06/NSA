@@ -1,0 +1,1602 @@
+{
+  "candidate": "explicit_fma",
+  "duplicate_rejection": {
+    "message": "GQA4 prototype requires unique active valid block IDs; duplicates must use fallback",
+    "status": "pass"
+  },
+  "g4_1_cases": 8,
+  "rows": [
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.44321060180664,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 7.858065509935841e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.443211555480957,
+          "relative_l2_error": 1.310513937369251e-07,
+          "relative_rmse": 1.310514079477798e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.37403392791748,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.7014905097312294e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.37403392791748,
+          "relative_l2_error": 7.101479582161119e-08,
+          "relative_rmse": 7.101479582161119e-08,
+          "worst_error_location": [
+            0,
+            5,
+            1,
+            0
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 13.555213928222656,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.462407564962632e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 13.555214881896973,
+          "relative_l2_error": 1.1944644029426854e-07,
+          "relative_rmse": 1.1944644029426854e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 14.77263355255127,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 1.4055998690309934e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 14.77263355255127,
+          "relative_l2_error": 5.0062336498513105e-08,
+          "relative_rmse": 5.0062336498513105e-08,
+          "worst_error_location": [
+            0,
+            4,
+            2,
+            7
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.354225158691406,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 1.3720915376325138e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.354224681854248,
+          "relative_l2_error": 1.41580827062171e-07,
+          "relative_rmse": 1.41580827062171e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            15
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.53814697265625,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 2.6819718186743557e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.53814697265625,
+          "relative_l2_error": 1.0341556588855383e-07,
+          "relative_rmse": 1.0341555878312647e-07,
+          "worst_error_location": [
+            0,
+            6,
+            0,
+            3
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.135645866394043,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 3.622912799983169e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.135644912719727,
+          "relative_l2_error": 8.542230034436216e-08,
+          "relative_rmse": 8.54222932389348e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.369379997253418,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 2.2397521206585225e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.369379043579102,
+          "relative_l2_error": 6.612792446958338e-08,
+          "relative_rmse": 6.612792446958338e-08,
+          "worst_error_location": [
+            0,
+            8,
+            2,
+            1
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.470325469970703,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 5.261517344479216e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.470324993133545,
+          "relative_l2_error": 1.1073389316607063e-07,
+          "relative_rmse": 1.1073390027149799e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            5
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.367730140686035,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 0.00010587612632662058,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.367730140686035,
+          "relative_l2_error": 7.550337954853603e-08,
+          "relative_rmse": 7.550338665396339e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.169153213500977,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.2554019122035243e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.169153213500977,
+          "relative_l2_error": 9.486841889838615e-08,
+          "relative_rmse": 9.486842600381351e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.49997329711914,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.504106871332624e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.49997329711914,
+          "relative_l2_error": 5.8557283466598165e-08,
+          "relative_rmse": 5.855727636117081e-08,
+          "worst_error_location": [
+            0,
+            4,
+            0,
+            10
+          ]
+        }
+      },
+      "seed": 97,
+      "status": "pass"
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 592,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 78.03280639648438,
+          "max_absolute_error": 0.012148380279541016,
+          "max_relative_error": 13.824288368225098,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 78.02099609375,
+          "relative_l2_error": 0.0029779302421957254,
+          "relative_rmse": 0.0029779302421957254,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            181
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 76.51193237304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 76.51011657714844,
+          "relative_l2_error": 0.0029616854153573513,
+          "relative_rmse": 0.002961685648187995,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.94172668457031,
+          "max_absolute_error": 0.02800750732421875,
+          "max_relative_error": 7.121757984161377,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.93859100341797,
+          "relative_l2_error": 0.002022665925323963,
+          "relative_rmse": 0.0020226656924933195,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            46
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.59004211425781,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 63.140647888183594,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.58951568603516,
+          "relative_l2_error": 0.0021016113460063934,
+          "relative_rmse": 0.0021016113460063934,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 592,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 82.4124526977539,
+          "max_absolute_error": 0.012361288070678711,
+          "max_relative_error": 89.81471252441406,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 82.41305541992188,
+          "relative_l2_error": 0.002941170707345009,
+          "relative_rmse": 0.002941170707345009,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            19
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 81.79568481445312,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 81.80645751953125,
+          "relative_l2_error": 0.00293968478217721,
+          "relative_rmse": 0.002939684549346566,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.46883392333984,
+          "max_absolute_error": 0.0184783935546875,
+          "max_relative_error": 29.437915802001953,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.45993041992188,
+          "relative_l2_error": 0.00200001266784966,
+          "relative_rmse": 0.00200001266784966,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            109
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 114.2164077758789,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 114.21766662597656,
+          "relative_l2_error": 0.0021111182868480682,
+          "relative_rmse": 0.0021111182868480682,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 592,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.1949691772461,
+          "max_absolute_error": 0.012366294860839844,
+          "max_relative_error": 142.51248168945312,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.1865005493164,
+          "relative_l2_error": 0.0028830033261328936,
+          "relative_rmse": 0.00288300309330225,
+          "worst_error_location": [
+            0,
+            0,
+            3,
+            136
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.80986785888672,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 122.3059310913086,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.79385375976562,
+          "relative_l2_error": 0.002936900593340397,
+          "relative_rmse": 0.0029369003605097532,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.38497161865234,
+          "max_absolute_error": 0.023529052734375,
+          "max_relative_error": 6.3316264152526855,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.38719177246094,
+          "relative_l2_error": 0.0020185024477541447,
+          "relative_rmse": 0.0020185024477541447,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            82
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 113.22333526611328,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 43.412418365478516,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 113.2259521484375,
+          "relative_l2_error": 0.0021596357692033052,
+          "relative_rmse": 0.0021596357692033052,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "seed": 97,
+      "status": "pass"
+    },
+    {
+      "case": "target_boundary_t64",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 1584,
+      "length": 64,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 93.68275451660156,
+          "max_absolute_error": 0.012706518173217773,
+          "max_relative_error": 25.87935447692871,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 93.67035675048828,
+          "relative_l2_error": 0.0029317510779947042,
+          "relative_rmse": 0.002931751310825348,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            79
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 92.64149475097656,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 92.634765625,
+          "relative_l2_error": 0.0029320591129362583,
+          "relative_rmse": 0.0029320591129362583,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.3952178955078,
+          "max_absolute_error": 0.01993703842163086,
+          "max_relative_error": 210.14825439453125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.4003448486328,
+          "relative_l2_error": 0.002060297643765807,
+          "relative_rmse": 0.002060297643765807,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            31
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.1821746826172,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 92.42857360839844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.17941284179688,
+          "relative_l2_error": 0.002194714266806841,
+          "relative_rmse": 0.002194714266806841,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "target_partial_t65_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 1648,
+      "length": 65,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.8359603881836,
+          "max_absolute_error": 0.013150691986083984,
+          "max_relative_error": 146.2584228515625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.83446502685547,
+          "relative_l2_error": 0.0028750153724104166,
+          "relative_rmse": 0.0028750156052410603,
+          "worst_error_location": [
+            0,
+            1,
+            1,
+            31
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.84675598144531,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.85371398925781,
+          "relative_l2_error": 0.002897559432312846,
+          "relative_rmse": 0.002897559432312846,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 129.9606475830078,
+          "max_absolute_error": 0.016312599182128906,
+          "max_relative_error": 502.8522644042969,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 129.95758056640625,
+          "relative_l2_error": 0.002037575701251626,
+          "relative_rmse": 0.0020375754684209824,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            86
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 128.11676025390625,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 128.11911010742188,
+          "relative_l2_error": 0.0022091143764555454,
+          "relative_rmse": 0.0022091143764555454,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 3188,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 104.53291320800781,
+          "max_absolute_error": 0.013399600982666016,
+          "max_relative_error": 66.70247650146484,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 104.5208969116211,
+          "relative_l2_error": 0.0028953885193914175,
+          "relative_rmse": 0.0028953885193914175,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            99
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 103.4325180053711,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 103.42538452148438,
+          "relative_l2_error": 0.002897573634982109,
+          "relative_rmse": 0.002897573634982109,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 140.67111206054688,
+          "max_absolute_error": 0.031096458435058594,
+          "max_relative_error": 25.273571014404297,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 140.67596435546875,
+          "relative_l2_error": 0.0020685968920588493,
+          "relative_rmse": 0.002068597124889493,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            46
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 139.79701232910156,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 103.96980285644531,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 139.79412841796875,
+          "relative_l2_error": 0.0022485775407403708,
+          "relative_rmse": 0.002248577307909727,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 3188,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.00707244873047,
+          "max_absolute_error": 0.014392375946044922,
+          "max_relative_error": 124.32193756103516,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.00614166259766,
+          "relative_l2_error": 0.0028722991701215506,
+          "relative_rmse": 0.0028722991701215506,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            43
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.2530517578125,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.262451171875,
+          "relative_l2_error": 0.002891046926379204,
+          "relative_rmse": 0.00289104669354856,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 138.93186950683594,
+          "max_absolute_error": 0.018152713775634766,
+          "max_relative_error": 382.54681396484375,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 138.9313507080078,
+          "relative_l2_error": 0.0021006253082305193,
+          "relative_rmse": 0.0021006250753998756,
+          "worst_error_location": [
+            0,
+            6,
+            3,
+            82
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.5181427001953,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.52059936523438,
+          "relative_l2_error": 0.00226556695997715,
+          "relative_rmse": 0.00226556695997715,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 3188,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.5086441040039,
+          "max_absolute_error": 0.014990568161010742,
+          "max_relative_error": 219.71844482421875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.50506591796875,
+          "relative_l2_error": 0.0028533448930829763,
+          "relative_rmse": 0.0028533448930829763,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            58
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.5378646850586,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 181.62371826171875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.52703094482422,
+          "relative_l2_error": 0.0028908930253237486,
+          "relative_rmse": 0.0028908932581543922,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 139.22962951660156,
+          "max_absolute_error": 0.029188156127929688,
+          "max_relative_error": 34.992637634277344,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 139.227783203125,
+          "relative_l2_error": 0.0020993815269321203,
+          "relative_rmse": 0.0020993815269321203,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            75
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.1837921142578,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 90.82608795166016,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.18565368652344,
+          "relative_l2_error": 0.002288650721311569,
+          "relative_rmse": 0.002288650721311569,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "seed": 97,
+      "status": "pass"
+    },
+    {
+      "case": "target_partial_t131",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 3128,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 111.92434692382812,
+          "max_absolute_error": 0.015238761901855469,
+          "max_relative_error": 423.0130920410156,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 111.91792297363281,
+          "relative_l2_error": 0.002907677087932825,
+          "relative_rmse": 0.0029076773207634687,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            97
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 110.77755737304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1655.6044921875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 110.77079772949219,
+          "relative_l2_error": 0.0029106545262038708,
+          "relative_rmse": 0.002910654293373227,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.31915283203125,
+          "max_absolute_error": 0.026525497436523438,
+          "max_relative_error": 573.6814575195312,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.3184356689453,
+          "relative_l2_error": 0.002051242161542177,
+          "relative_rmse": 0.002051242161542177,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            96
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.80711364746094,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 175.48663330078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.80349731445312,
+          "relative_l2_error": 0.0022268365137279034,
+          "relative_rmse": 0.0022268365137279034,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 6020,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 120.1484375,
+          "max_absolute_error": 0.012644052505493164,
+          "max_relative_error": 691.1018676757812,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 120.1417007446289,
+          "relative_l2_error": 0.0028874122072011232,
+          "relative_rmse": 0.002887412440031767,
+          "worst_error_location": [
+            0,
+            1,
+            3,
+            99
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 118.833740234375,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.730224609375,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 118.82748413085938,
+          "relative_l2_error": 0.002883867360651493,
+          "relative_rmse": 0.0028838671278208494,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 153.894775390625,
+          "max_absolute_error": 0.023532867431640625,
+          "max_relative_error": 1159.1837158203125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 153.89352416992188,
+          "relative_l2_error": 0.002102944767102599,
+          "relative_rmse": 0.002102944767102599,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            105
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.89248657226562,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 187.8000030517578,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.88919067382812,
+          "relative_l2_error": 0.00231813732534647,
+          "relative_rmse": 0.00231813732534647,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 6020,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 122.84748077392578,
+          "max_absolute_error": 0.012592315673828125,
+          "max_relative_error": 317.631591796875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 122.85148620605469,
+          "relative_l2_error": 0.0028701480478048325,
+          "relative_rmse": 0.0028701480478048325,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            147
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 122.745849609375,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 122.75248718261719,
+          "relative_l2_error": 0.002880245912820101,
+          "relative_rmse": 0.002880245912820101,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.15213012695312,
+          "max_absolute_error": 0.017670154571533203,
+          "max_relative_error": 131.16001892089844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.14993286132812,
+          "relative_l2_error": 0.00212267367169261,
+          "relative_rmse": 0.0021226739045232534,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            109
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.7113037109375,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.71322631835938,
+          "relative_l2_error": 0.002336362609639764,
+          "relative_rmse": 0.00233636237680912,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fma_candidate",
+      "explicit_workspace_bytes": 6020,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 123.46776580810547,
+          "max_absolute_error": 0.014319896697998047,
+          "max_relative_error": 354.7966003417969,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 123.46187591552734,
+          "relative_l2_error": 0.002859617816284299,
+          "relative_rmse": 0.002859617816284299,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            124
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 123.67361450195312,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 550.027587890625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 123.66584014892578,
+          "relative_l2_error": 0.002886344911530614,
+          "relative_rmse": 0.002886344911530614,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.91661071777344,
+          "max_absolute_error": 0.02947235107421875,
+          "max_relative_error": 172.98455810546875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.9166717529297,
+          "relative_l2_error": 0.0021350430324673653,
+          "relative_rmse": 0.0021350427996367216,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            82
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.7011260986328,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 549.7587890625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.70254516601562,
+          "relative_l2_error": 0.0023645644541829824,
+          "relative_rmse": 0.002364564221352339,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "seed": 97,
+      "status": "pass"
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fallback_duplicate",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.536345481872559,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 5.002118996344507e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.536345481872559,
+          "relative_l2_error": 2.0236819864294375e-07,
+          "relative_rmse": 2.0236821285379847e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.75719928741455,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 2.0616431356756948e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.75719928741455,
+          "relative_l2_error": 6.999508883609451e-08,
+          "relative_rmse": 6.999508173066715e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            11
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.18858814239502,
+          "max_absolute_error": 1.9073486328125e-06,
+          "max_relative_error": 6.259134352148976e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.18858814239502,
+          "relative_l2_error": 1.9924361538414814e-07,
+          "relative_rmse": 1.9924360117329343e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.943158149719238,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.3748714081884827e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.943158149719238,
+          "relative_l2_error": 5.091802890433428e-08,
+          "relative_rmse": 5.09180253516206e-08,
+          "worst_error_location": [
+            0,
+            1,
+            3,
+            0
+          ]
+        }
+      },
+      "seed": 17,
+      "status": "pass"
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fallback_duplicate",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.9455437660217285,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.0599876986816525e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.9455437660217285,
+          "relative_l2_error": 2.19235062104417e-07,
+          "relative_rmse": 2.1923507631527173e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.60230016708374,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 8.509466169925872e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.602299690246582,
+          "relative_l2_error": 8.819981900387575e-08,
+          "relative_rmse": 8.81998261093031e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            5
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.614871978759766,
+          "max_absolute_error": 5.960464477539062e-07,
+          "max_relative_error": 1.0265704077028204e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.614871978759766,
+          "relative_l2_error": 1.285718411736525e-07,
+          "relative_rmse": 1.285718411736525e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            4
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.84929084777832,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.2067044963259832e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.84929084777832,
+          "relative_l2_error": 4.899867178664863e-08,
+          "relative_rmse": 4.899867178664863e-08,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "seed": 41,
+      "status": "pass"
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "disposition": "fallback_duplicate",
+      "explicit_workspace_bytes": 0,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.127787113189697,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.1087258573970757e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.127786636352539,
+          "relative_l2_error": 2.3348097499820142e-07,
+          "relative_rmse": 2.3348098920905613e-07,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.398577690124512,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.1464564522611909e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.398577690124512,
+          "relative_l2_error": 6.117469553146293e-08,
+          "relative_rmse": 6.117469553146293e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.31536865234375,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.233633495052345e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.31536865234375,
+          "relative_l2_error": 1.4825414496044687e-07,
+          "relative_rmse": 1.4825415917130158e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.753774642944336,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.822527560259914e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.753774642944336,
+          "relative_l2_error": 4.090928840128072e-08,
+          "relative_rmse": 4.090928484856704e-08,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            10
+          ]
+        }
+      },
+      "seed": 97,
+      "status": "pass"
+    }
+  ],
+  "seeded_runs": 18,
+  "status": "pass",
+  "thresholds": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}

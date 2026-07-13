@@ -1,0 +1,210 @@
+[
+  {
+    "file": "t32k-gqa1.sqlite",
+    "gpu_span_ms_per_iteration": 26.7405822,
+    "kernels": {
+      "DeviceCompactInitKernel": {
+        "instances": 5,
+        "median_ms": 0.001376
+      },
+      "DeviceRadixSortExclusiveSumKernel": {
+        "instances": 5,
+        "median_ms": 0.00208
+      },
+      "DeviceRadixSortHistogramKernel": {
+        "instances": 5,
+        "median_ms": 0.01328
+      },
+      "DeviceRadixSortOnesweepKernel": {
+        "instances": 40,
+        "median_ms": 0.030784
+      },
+      "DeviceReduceKernel": {
+        "instances": 5,
+        "median_ms": 0.00288
+      },
+      "DeviceReduceSingleTileKernel": {
+        "instances": 5,
+        "median_ms": 0.002048
+      },
+      "DeviceScanInitKernel": {
+        "instances": 5,
+        "median_ms": 0.00144
+      },
+      "DeviceScanKernel": {
+        "instances": 5,
+        "median_ms": 0.002176
+      },
+      "DeviceSelectSweepKernel": {
+        "instances": 5,
+        "median_ms": 0.009856
+      },
+      "elementwise_kernel": {
+        "instances": 25,
+        "median_ms": 0.002688
+      },
+      "elementwise_kernel_with_index": {
+        "instances": 10,
+        "median_ms": 0.0018080000000000001
+      },
+      "fill_reverse_indices_kernel": {
+        "instances": 5,
+        "median_ms": 0.01008
+      },
+      "index_elementwise_kernel": {
+        "instances": 5,
+        "median_ms": 0.017888
+      },
+      "kernelHistogram1D": {
+        "instances": 5,
+        "median_ms": 0.202592
+      },
+      "parallel_nsa_bwd_kernel_dkv_padded_gqa": {
+        "instances": 5,
+        "median_ms": 11.041771
+      },
+      "parallel_nsa_bwd_kernel_dq": {
+        "instances": 5,
+        "median_ms": 14.398436
+      },
+      "parallel_nsa_bwd_kernel_preprocess": {
+        "instances": 5,
+        "median_ms": 0.088512
+      },
+      "reduce_kernel": {
+        "instances": 25,
+        "median_ms": 0.013184
+      },
+      "tensor_kernel_scan_innermost_dim": {
+        "instances": 5,
+        "median_ms": 0.00288
+      },
+      "unrolled_elementwise_kernel": {
+        "instances": 15,
+        "median_ms": 0.002368
+      },
+      "vectorized_elementwise_kernel": {
+        "instances": 100,
+        "median_ms": 0.0077280000000000005
+      }
+    },
+    "launch_count": 290,
+    "launches_per_iteration": 58,
+    "padded_kernel": {
+      "block_x": 128,
+      "dynamic_shared_bytes": 57600,
+      "grid": [
+        1,
+        512,
+        4
+      ],
+      "instances": 5,
+      "median_ms": 11.041771,
+      "registers_per_thread": 253
+    }
+  },
+  {
+    "file": "t32k-gqa8.sqlite",
+    "gpu_span_ms_per_iteration": 28.2003572,
+    "kernels": {
+      "DeviceCompactInitKernel": {
+        "instances": 5,
+        "median_ms": 0.001536
+      },
+      "DeviceRadixSortExclusiveSumKernel": {
+        "instances": 5,
+        "median_ms": 0.00208
+      },
+      "DeviceRadixSortHistogramKernel": {
+        "instances": 5,
+        "median_ms": 0.01328
+      },
+      "DeviceRadixSortOnesweepKernel": {
+        "instances": 40,
+        "median_ms": 0.0308
+      },
+      "DeviceReduceKernel": {
+        "instances": 5,
+        "median_ms": 0.002944
+      },
+      "DeviceReduceSingleTileKernel": {
+        "instances": 5,
+        "median_ms": 0.00208
+      },
+      "DeviceScanInitKernel": {
+        "instances": 5,
+        "median_ms": 0.00144
+      },
+      "DeviceScanKernel": {
+        "instances": 5,
+        "median_ms": 0.002176
+      },
+      "DeviceSelectSweepKernel": {
+        "instances": 5,
+        "median_ms": 0.009888
+      },
+      "elementwise_kernel": {
+        "instances": 25,
+        "median_ms": 0.00272
+      },
+      "elementwise_kernel_with_index": {
+        "instances": 10,
+        "median_ms": 0.001728
+      },
+      "fill_reverse_indices_kernel": {
+        "instances": 5,
+        "median_ms": 0.010112
+      },
+      "index_elementwise_kernel": {
+        "instances": 5,
+        "median_ms": 0.017952
+      },
+      "kernelHistogram1D": {
+        "instances": 5,
+        "median_ms": 0.205504
+      },
+      "parallel_nsa_bwd_kernel_dkv_padded_gqa": {
+        "instances": 5,
+        "median_ms": 11.487178
+      },
+      "parallel_nsa_bwd_kernel_dq": {
+        "instances": 5,
+        "median_ms": 14.545573
+      },
+      "parallel_nsa_bwd_kernel_preprocess": {
+        "instances": 5,
+        "median_ms": 0.694174
+      },
+      "reduce_kernel": {
+        "instances": 25,
+        "median_ms": 0.012928
+      },
+      "tensor_kernel_scan_innermost_dim": {
+        "instances": 5,
+        "median_ms": 0.00288
+      },
+      "unrolled_elementwise_kernel": {
+        "instances": 15,
+        "median_ms": 0.002464
+      },
+      "vectorized_elementwise_kernel": {
+        "instances": 100,
+        "median_ms": 0.007904
+      }
+    },
+    "launch_count": 290,
+    "launches_per_iteration": 58,
+    "padded_kernel": {
+      "block_x": 128,
+      "dynamic_shared_bytes": 57600,
+      "grid": [
+        1,
+        512,
+        4
+      ],
+      "instances": 5,
+      "median_ms": 11.487178,
+      "registers_per_thread": 252
+    }
+  }
+]

@@ -1,0 +1,25 @@
+$ CUDA_VISIBLE_DEVICES=0 conda run -n research python results/environment/cuda_smoke.py
+{
+  "allocated_after_backward_mib": 104.0,
+  "allocated_after_matmul_mib": 56.0,
+  "compute_capability": [
+    9,
+    0
+  ],
+  "cuda_available": true,
+  "device_name": "NVIDIA H100 NVL",
+  "dtype": "torch.bfloat16",
+  "gradients_ok": true,
+  "loss": 2049.359375,
+  "peak_allocated_mib": 136.0,
+  "peak_reserved_mib": 186.0,
+  "reserved_after_backward_mib": 186.0,
+  "shape": [
+    2048,
+    2048
+  ],
+  "torch_cuda_version": "12.8",
+  "torch_version": "2.11.0+cu128",
+  "total_memory_mib": 95330.5,
+  "visible_device_count": 1
+}

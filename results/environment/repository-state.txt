@@ -1,0 +1,16 @@
+$ git ls-remote --heads --tags origin
+4b95fabc87623e995d904502617bb6be928ec89e	refs/heads/main
+
+$ git rev-list --all --count
+1
+
+$ git log --all --oneline --decorate --graph
+* 4b95fab (HEAD -> main, origin/main, origin/HEAD) Initial commit
+
+$ git status --short --branch (before Phase 0 artifacts: clean, recorded at start)
+## main...origin/main
+?? results/
+
+$ git ls-tree -r --name-only HEAD
+.gitignore
+README.md

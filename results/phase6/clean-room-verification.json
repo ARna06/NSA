@@ -1,0 +1,152 @@
+{
+  "classification": "PORTABLE_REPRODUCTION_SUCCESS",
+  "portable_source": {
+    "checkpoint": "6bf967542a5228e40611f73e3e65ba063fdd8083",
+    "outer_bundle": "results/phase6/release/nsa-a1-phase6-6bf9675.bundle",
+    "outer_bundle_sha256": "397c166951ae83d298136db187238d0beffe3778c1d2858b3e572ad9937d77fc",
+    "outer_bundle_complete_history": true,
+    "dependency_bundles_complete_history": true
+  },
+  "isolation": {
+    "new_directory_outside_existing_repositories": true,
+    "git_alternates_unset": true,
+    "object_alternates_files_found": 0,
+    "local_clone_hardlinks_disabled": true,
+    "empty_initial_triton_cache": true,
+    "existing_compiler_cache_used": false,
+    "existing_repository_object_store_used": false,
+    "undeclared_local_file_used": false,
+    "nsa_independent_pack_objects": 474,
+    "fla_independent_pack_objects": 9725
+  },
+  "reconstructed_dependencies": {
+    "native_sparse_attention": {
+      "commit": "135cf9ab3aaa61e0b047679d51a79ecf714e8293",
+      "source": "artifact/bundles/native-sparse-attention-135cf9a.bundle",
+      "head_verified": true
+    },
+    "flash_linear_attention": {
+      "commit": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b",
+      "source": "artifact/bundles/flash-linear-attention-1db7dea.bundle",
+      "head_and_gitlink_verified": true
+    }
+  },
+  "environment": {
+    "python": "3.11.15",
+    "pytorch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "cuda_runtime": "12.8",
+    "driver": "570.124.06",
+    "gpu": "NVIDIA H100 NVL",
+    "physical_device": 1,
+    "compute_capability": "9.0",
+    "environment_verifier_passed": true,
+    "protected_gpu_counters_available": false,
+    "blackwell_validation_claimed": false
+  },
+  "tests": {
+    "compatibility_oracle": "3 passed",
+    "compatibility_seeded_matrix": "30/30 passed",
+    "phase1": {
+      "supported_correct": 2,
+      "unsupported_small_gqa": 4,
+      "documented_duplicate_failures": 2,
+      "high_precision": "pass"
+    },
+    "a1_correctness": "36/36 passed",
+    "phase3_focused": "17 passed, 4 expected xfailed",
+    "dispatcher": "32 passed",
+    "chunked_oracle_equivalence": "7 passed",
+    "exact_length": {
+      "classification": "EXACT_LENGTH_VALIDATED",
+      "passed": 12,
+      "requested": 12,
+      "includes_three_64k_seeds": true,
+      "maximum_metric_scalar_difference_from_phase5": 0.0
+    },
+    "final_checkpoint_minimum_suite": {
+      "compatibility_seeded_matrix": "30/30 passed",
+      "a1_correctness": "36/36 passed",
+      "phase3_focused": "17 passed, 4 expected xfailed",
+      "dispatcher": "32 passed",
+      "chunked_oracle_equivalence": "7 passed",
+      "exact_64k": "1/1 passed",
+      "eligible_end_to_end_benchmark": "pass"
+    }
+  },
+  "integrity": {
+    "a1_original_sha256": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240",
+    "a1_remediated_sha256": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1",
+    "phase1_oracle_sha256": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a",
+    "dispatcher_sha256": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd",
+    "track_b_sha256": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee",
+    "nsa_integration_sha256": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2",
+    "mean_pooling_sha256": "f19ce94dd86eaf1f8f892318277b1fa5250a7909b048918864632193ae8c0208",
+    "dispatch_decision_table_sha256": "b4ea02555d8b0cc466da4bcb17b11ef730818a645040a45fe0b964408820fa56",
+    "pre_and_post_test_hash_verification": "pass",
+    "implementation_changed_during_phase6": false
+  },
+  "workspace": {
+    "definition_unchanged": true,
+    "ceiling_bytes": 3238002688,
+    "baseline_fla_runs_bytes": [3238002688, 3238002688, 3238002688],
+    "original_a1_runs_bytes": [3254673920, 3254673920, 3254673920],
+    "remediated_a1_runs_bytes": [3238002688, 3238002688, 3238002688],
+    "remediated_passes": 3,
+    "difference_from_phase5_bytes": 0
+  },
+  "phase3_performance": {
+    "processes": 3,
+    "warmups_per_process": 3,
+    "samples_per_case_per_process": 10,
+    "cases": 12,
+    "a1_faster_cases": 12,
+    "maximum_absolute_median_delta_from_phase5_percent": {
+      "baseline": 1.5521925384978874,
+      "a1": 1.2359321980892846
+    },
+    "maximum_clean_room_cross_process_cv_percent": {
+      "baseline": 0.7061617589856172,
+      "a1": 0.3136861074910405
+    }
+  },
+  "end_to_end": [
+    {
+      "length": 2048,
+      "baseline_step_median_ms": 7.6405439376831055,
+      "auto_step_median_ms": 6.453744173049927,
+      "speedup": 1.1838932149788512,
+      "auto_a1_hit_percent": 100.0
+    },
+    {
+      "length": 16384,
+      "baseline_step_median_ms": 52.347328186035156,
+      "auto_step_median_ms": 37.44683265686035,
+      "speedup": 1.3979107035757534,
+      "auto_a1_hit_percent": 100.0
+    },
+    {
+      "length": 65536,
+      "baseline_step_median_ms": 322.4934997558594,
+      "auto_step_median_ms": 142.12422943115234,
+      "speedup": 2.2690958540048323,
+      "auto_a1_hit_percent": 100.0
+    },
+    {
+      "length": 12288,
+      "unsupported_fallback": true,
+      "auto_a1_hit_percent": 0.0
+    }
+  ],
+  "timing_comparison": {
+    "maximum_eligible_complete_step_delta_from_phase5_percent": 0.9847503698471094,
+    "timing_identity_required": false,
+    "timing_differences_reported": true
+  },
+  "limitations": [
+    "The artifact pins but does not redistribute PyTorch/CUDA binary wheels.",
+    "The validated platform is H100 SM90 only.",
+    "Protected NVIDIA performance counters remain unavailable and no modeled counter value is presented as measured."
+  ],
+  "raw_directory": "results/phase6/clean-room-raw"
+}

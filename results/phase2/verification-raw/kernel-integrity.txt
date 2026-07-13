@@ -1,0 +1,18 @@
+OUTER
+ M .gitignore
+?? .vscode/
+?? fla-native-sparse-attention/
+?? phase1/
+?? phase2/
+?? phase2c/
+?? results/
+phase2a-profiling
+4b95fabc87623e995d904502617bb6be928ec89e
+FLA
+main
+bd67af59b90afa34b25f61d2922e612d10dba3bd
+PRODUCTION KERNEL TREE
+native_sparse_attention/ops/__init__.py
+native_sparse_attention/ops/naive.py
+native_sparse_attention/ops/parallel.py
+native_sparse_attention/ops/utils.py

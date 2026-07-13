@@ -1,0 +1,18 @@
+skip /home/scdlds_abhikrana/project-files/NSA/results/gqa4/g4-3-raw/padded/t2k_seed17.json
+{"case_id": "gqa4_t2k_paper_geometry_seed41", "implementation": "padded", "total_ms": 3.994191996753216, "dkdv_ms": 1.920639991760254}
+{"case_id": "gqa4_t2k_paper_geometry_seed97", "implementation": "padded", "total_ms": 3.9880000113043934, "dkdv_ms": 1.916864037513733}
+{"case_id": "gqa4_t4k_paper_geometry_seed17", "implementation": "padded", "total_ms": 7.153065002057701, "dkdv_ms": 3.5937600135803223}
+{"case_id": "gqa4_t4k_paper_geometry_seed41", "implementation": "padded", "total_ms": 7.214004988782108, "dkdv_ms": 3.6334400177001953}
+{"case_id": "gqa4_t4k_paper_geometry_seed97", "implementation": "padded", "total_ms": 7.191266005975194, "dkdv_ms": 3.6372480392456055}
+{"case_id": "gqa4_t8k_paper_geometry_seed17", "implementation": "padded", "total_ms": 11.949730003834702, "dkdv_ms": 5.331071853637695}
+{"case_id": "gqa4_t8k_paper_geometry_seed41", "implementation": "padded", "total_ms": 11.889224988408387, "dkdv_ms": 5.247551918029785}
+{"case_id": "gqa4_t8k_paper_geometry_seed97", "implementation": "padded", "total_ms": 11.987884005066007, "dkdv_ms": 5.317887783050537}
+{"case_id": "gqa4_t16k_paper_geometry_seed17", "implementation": "padded", "total_ms": 21.484074997715652, "dkdv_ms": 8.402048110961914}
+{"case_id": "gqa4_t16k_paper_geometry_seed41", "implementation": "padded", "total_ms": 21.466842998052016, "dkdv_ms": 8.650400161743164}
+{"case_id": "gqa4_t16k_paper_geometry_seed97", "implementation": "padded", "total_ms": 21.88844200281892, "dkdv_ms": 9.01750373840332}
+{"case_id": "gqa4_t32k_paper_geometry_seed17", "implementation": "padded", "total_ms": 41.37101898959372, "dkdv_ms": 14.31760025024414}
+{"case_id": "gqa4_t32k_paper_geometry_seed41", "implementation": "padded", "total_ms": 40.122082995367236, "dkdv_ms": 14.311103820800781}
+{"case_id": "gqa4_t32k_paper_geometry_seed97", "implementation": "padded", "total_ms": 40.05375500128139, "dkdv_ms": 14.348352432250977}
+{"case_id": "gqa4_t64k_paper_geometry_seed17", "implementation": "padded", "total_ms": 77.6372380059911, "dkdv_ms": 25.513151168823242}
+{"case_id": "gqa4_t64k_paper_geometry_seed41", "implementation": "padded", "total_ms": 77.63331999012735, "dkdv_ms": 25.342559814453125}
+{"case_id": "gqa4_t64k_paper_geometry_seed97", "implementation": "padded", "total_ms": 77.29151099920273, "dkdv_ms": 24.9682559967041}

@@ -1,0 +1,36 @@
+$ conda run -n research python -m pip install pytest
+Collecting pytest
+  Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting iniconfig>=1.0.1 (from pytest)
+  Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: packaging>=22 in /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages (from pytest) (26.0)
+Collecting pluggy<2,>=1.5 (from pytest)
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Requirement already satisfied: pygments>=2.7.2 in /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages (from pytest) (2.20.0)
+Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Installing collected packages: pluggy, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.0 pluggy-1.6.0 pytest-9.1.1
+elapsed_seconds=1.92 exit_status=0
+
+$ conda run -n research python -c <dependency probe after install>
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/native_sparse_attention/__init__.py", line 6, in <module>
+    from native_sparse_attention.modeling_nsa import NSAForCausalLM, NSAModel
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/native_sparse_attention/modeling_nsa.py", line 19, in <module>
+    from fla.models.utils import Cache
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/fla/__init__.py", line 22, in <module>
+    from fla.models import (
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/fla/models/__init__.py", line 4, in <module>
+    from fla.models.bitnet import BitNetConfig, BitNetForCausalLM, BitNetModel
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/fla/models/bitnet/__init__.py", line 8, in <module>
+    AutoConfig.register(BitNetConfig.model_type, BitNetConfig)
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/transformers/models/auto/configuration_auto.py", line 441, in register
+    CONFIG_MAPPING.register(model_type, config, exist_ok=exist_ok)
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/transformers/models/auto/configuration_auto.py", line 140, in register
+    raise ValueError(f"'{key}' is already used by a Transformers config, pick another name.")
+ValueError: 'bitnet' is already used by a Transformers config, pick another name.
+ERROR conda.cli.main_run:execute(148): `conda run python -c import datasets, einops, ninja, pytest, torch, transformers, triton; import native_sparse_attention; print('native_sparse_attention', native_sparse_attention.__version__); print('torch', torch.__version__); print('triton', triton.__version__); print('transformers', transformers.__version__); print('datasets', datasets.__version__); print('einops', einops.__version__); print('ninja', ninja.__version__); print('pytest', pytest.__version__)` failed. (See above for error)

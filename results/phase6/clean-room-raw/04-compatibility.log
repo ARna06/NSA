@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /tmp/nsa-phase6-cleanroom-69b35d7/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/nsa-phase6-cleanroom-69b35d7/repo
+plugins: anyio-4.14.1
+collecting ... collected 3 items
+
+compatibility/test_mean_pooling_reference.py::test_fp64_gradcheck_full_and_partial_chunks PASSED [ 33%]
+compatibility/test_mean_pooling_reference.py::test_fp64_gradcheck_variable_lengths_restart_chunks PASSED [ 66%]
+compatibility/test_mean_pooling_reference.py::test_explicit_backward_gradient_and_partial_denominator PASSED [100%]
+
+============================== 3 passed in 1.51s ===============================
+{"case": "bf16_scalar_full", "pass": true}
+{"case": "bf16_partial_63", "pass": true}
+{"case": "bf16_full_64", "pass": true}
+{"case": "bf16_partial_65", "pass": true}
+{"case": "bf16_partial_129_b32", "pass": true}
+{"case": "bf16_batch2_partial", "pass": true}
+{"case": "fp32_partial_65", "pass": true}
+{"case": "fp32_paper_length", "pass": true}
+{"case": "bf16_varlen_boundaries", "pass": true}
+{"case": "fp32_varlen_partials", "pass": true}

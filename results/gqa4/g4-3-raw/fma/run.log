@@ -1,0 +1,27 @@
+{"case_id": "gqa4_t2k_paper_geometry_seed17", "implementation": "fma", "total_ms": 98.16281900566537, "dkdv_ms": 74.83430480957031}
+{"case_id": "gqa4_t2k_paper_geometry_seed41", "implementation": "fma", "total_ms": 98.12312098802067, "dkdv_ms": 74.69699096679688}
+{"case_id": "gqa4_t2k_paper_geometry_seed97", "implementation": "fma", "total_ms": 98.11344499757979, "dkdv_ms": 74.5663070678711}
+{"case_id": "gqa4_t4k_paper_geometry_seed17", "implementation": "fma", "total_ms": 167.72885298996698, "dkdv_ms": 147.5900421142578}
+{"case_id": "gqa4_t4k_paper_geometry_seed41", "implementation": "fma", "total_ms": 168.28541399445385, "dkdv_ms": 147.37274169921875}
+{"case_id": "gqa4_t4k_paper_geometry_seed97", "implementation": "fma", "total_ms": 171.5694870072184, "dkdv_ms": 143.70361328125}
+{"case_id": "gqa4_t8k_paper_geometry_seed17", "implementation": "fma", "total_ms": 287.2376289888052, "dkdv_ms": 253.4881591796875}
+{"case_id": "gqa4_t8k_paper_geometry_seed41", "implementation": "fma", "total_ms": 287.99601100035943, "dkdv_ms": 249.78799438476562}
+{"case_id": "gqa4_t8k_paper_geometry_seed97", "implementation": "fma", "total_ms": 287.51791999093257, "dkdv_ms": 248.70623779296875}
+{"case_id": "gqa4_t16k_paper_geometry_seed17", "implementation": "fma", "total_ms": 521.1581479961751, "dkdv_ms": 470.1015625}
+Traceback (most recent call last):
+  File "/tmp/nsa-gqa4-g4-0/gqa4/run_g4_3_benchmarks.py", line 231, in <module>
+    main()
+  File "/tmp/nsa-gqa4-g4-0/gqa4/run_g4_3_benchmarks.py", line 224, in main
+    result = run(args.length, args.seed, args.implementation)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/nsa-gqa4-g4-0/gqa4/run_g4_3_benchmarks.py", line 184, in run
+    timings = {name: measure_cuda(fn) for name, fn in functions.items()}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/nsa-gqa4-g4-0/gqa4/run_g4_3_benchmarks.py", line 184, in <dictcomp>
+    timings = {name: measure_cuda(fn) for name, fn in functions.items()}
+                     ^^^^^^^^^^^^^^^^
+  File "/tmp/nsa-gqa4-g4-0/gqa4/run_g4_3_benchmarks.py", line 65, in measure_cuda
+    end.synchronize()
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/cuda/streams.py", line 254, in synchronize
+    super().synchronize()
+KeyboardInterrupt

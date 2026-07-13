@@ -1,0 +1,11 @@
+2026-07-11T18:38:01+05:30
+CUDA_VISIBLE_DEVICES=<unset>
+NVIDIA H100 NVL, 570.124.06, 95830 MiB, 9.0
+python 3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]
+torch 2.11.0+cu128 torch_cuda 12.8
+triton 3.6.0
+device_count 1 device NVIDIA H100 NVL capability (9, 0)
+NVIDIA Nsight Systems version 2024.6.2.225-246235244400v0
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)

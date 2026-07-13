@@ -1,0 +1,21 @@
+$ python --version
+Python 3.13.13
+
+$ which python
+/home/scdlds_abhikrana/miniconda3/bin/python
+
+$ python -m pip --version
+pip 26.0.1 from /home/scdlds_abhikrana/miniconda3/lib/python3.13/site-packages/pip (python 3.13)
+
+$ gcc --version
+gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-20)
+Copyright (C) 2018 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+$ nvcc --version
+nvcc: not found on PATH
+
+$ printenv (selected)
+PATH=/home/scdlds_abhikrana/.codex/packages/standalone/releases/0.144.1-x86_64-unknown-linux-musl/codex-path:/home/scdlds_abhikrana/miniconda3/bin:/home/scdlds_abhikrana/.codex/tmp/arg0/codex-arg027PBT8:/home/scdlds_abhikrana/.codex/packages/standalone/releases/0.144.1-x86_64-unknown-linux-musl/codex-path:/home/scdlds_abhikrana/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/remote-cli:/home/scdlds_abhikrana/miniconda3/condabin:/home/scdlds_abhikrana/.local/bin:/home/scdlds_abhikrana/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/pbs/bin:/opt/pbs/bin:/opt/pbs/bin

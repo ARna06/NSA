@@ -1,0 +1,1598 @@
+[
+  {
+    "a1": {
+      "gpu_span_ms": 416.012557,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.001888,
+          "median_ms": 0.001856,
+          "min_ms": 0.001696,
+          "registers_per_thread": 16
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00192,
+          "median_ms": 0.001888,
+          "min_ms": 0.001824,
+          "registers_per_thread": 32
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.010592,
+          "median_ms": 0.0104,
+          "min_ms": 0.010368,
+          "registers_per_thread": 70
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            449,
+            1,
+            1
+          ],
+          "instances": 40,
+          "max_ms": 0.038752,
+          "median_ms": 0.030816,
+          "min_ms": 0.027808,
+          "registers_per_thread": 80
+        },
+        "DeviceReduceKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            512,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002912,
+          "median_ms": 0.00288,
+          "min_ms": 0.00288,
+          "registers_per_thread": 30
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002304,
+          "median_ms": 0.002112,
+          "min_ms": 0.001952,
+          "registers_per_thread": 32
+        },
+        "DeviceScanInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.001728,
+          "median_ms": 0.001728,
+          "min_ms": 0.001696,
+          "registers_per_thread": 16
+        },
+        "DeviceScanKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002304,
+          "median_ms": 0.002176,
+          "min_ms": 0.002144,
+          "registers_per_thread": 48
+        },
+        "DeviceSelectSweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            497,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.01024,
+          "median_ms": 0.010016,
+          "min_ms": 0.009632,
+          "registers_per_thread": 40
+        },
+        "elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 0.009888,
+          "median_ms": 0.002688,
+          "min_ms": 0.0016,
+          "registers_per_thread": 18
+        },
+        "elementwise_kernel_with_index": {
+          "block_x": 64,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 0.001952,
+          "median_ms": 0.0017920000000000002,
+          "min_ms": 0.001632,
+          "registers_per_thread": 16
+        },
+        "fill_reverse_indices_kernel": {
+          "block_x": 1024,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2018,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.010656,
+          "median_ms": 0.01008,
+          "min_ms": 0.010048,
+          "registers_per_thread": 26
+        },
+        "index_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.018112,
+          "median_ms": 0.017856,
+          "min_ms": 0.017824,
+          "registers_per_thread": 36
+        },
+        "kernelHistogram1D": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 16392,
+          "grid": [
+            90,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.20736,
+          "median_ms": 0.200384,
+          "min_ms": 0.197664,
+          "registers_per_thread": 40
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 52.118377,
+          "median_ms": 51.811626,
+          "min_ms": 51.525674,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 27.639779,
+          "median_ms": 27.631011,
+          "min_ms": 27.483716,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 1.386399,
+          "median_ms": 1.386271,
+          "min_ms": 1.386239,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            1,
+            253,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 1.31075,
+          "median_ms": 0.01312,
+          "min_ms": 0.003168,
+          "registers_per_thread": 32
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.003072,
+          "median_ms": 0.00304,
+          "min_ms": 0.003008,
+          "registers_per_thread": 32
+        },
+        "unrolled_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 15,
+          "max_ms": 0.0064,
+          "median_ms": 0.002368,
+          "min_ms": 0.002016,
+          "registers_per_thread": 32
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "instances": 100,
+          "max_ms": 0.0136,
+          "median_ms": 0.007872,
+          "min_ms": 0.001664,
+          "registers_per_thread": 32
+        }
+      },
+      "label": "phase3_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 47.648,
+      "total_gpu_gap_us": 1425.183
+    },
+    "baseline": {
+      "gpu_span_ms": 830.619177,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 135.779017,
+          "median_ms": 134.196907,
+          "min_ms": 133.555276,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 27.643713,
+          "median_ms": 27.495777,
+          "min_ms": 27.479905,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 1.386815,
+          "median_ms": 1.386687,
+          "min_ms": 1.386399,
+          "registers_per_thread": 16
+        },
+        "parallel_nsa_kernel_mask": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            64
+          ],
+          "instances": 5,
+          "max_ms": 1.386847,
+          "median_ms": 1.386782,
+          "min_ms": 1.386718,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 1.306687,
+          "median_ms": 0.6943675,
+          "min_ms": 0.0864,
+          "registers_per_thread": 54
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.02352,
+          "median_ms": 0.02352,
+          "min_ms": 0.023424,
+          "registers_per_thread": 16
+        }
+      },
+      "label": "phase3_baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 7.616,
+      "total_gpu_gap_us": 60.895
+    },
+    "file": "t32k-sink.sqlite"
+  },
+  {
+    "a1": {
+      "gpu_span_ms": 235.811261,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.001568,
+          "median_ms": 0.001536,
+          "min_ms": 0.001536,
+          "registers_per_thread": 16
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002208,
+          "median_ms": 0.00208,
+          "min_ms": 0.002048,
+          "registers_per_thread": 32
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.013248,
+          "median_ms": 0.013184,
+          "min_ms": 0.013088,
+          "registers_per_thread": 70
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            449,
+            1,
+            1
+          ],
+          "instances": 40,
+          "max_ms": 0.038944,
+          "median_ms": 0.030559999999999997,
+          "min_ms": 0.027264,
+          "registers_per_thread": 80
+        },
+        "DeviceReduceKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            512,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002944,
+          "median_ms": 0.00288,
+          "min_ms": 0.002848,
+          "registers_per_thread": 30
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002208,
+          "median_ms": 0.002144,
+          "min_ms": 0.002112,
+          "registers_per_thread": 32
+        },
+        "DeviceScanInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00144,
+          "median_ms": 0.001408,
+          "min_ms": 0.001408,
+          "registers_per_thread": 16
+        },
+        "DeviceScanKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002176,
+          "median_ms": 0.002144,
+          "min_ms": 0.002112,
+          "registers_per_thread": 48
+        },
+        "DeviceSelectSweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            497,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.011104,
+          "median_ms": 0.010272,
+          "min_ms": 0.01008,
+          "registers_per_thread": 40
+        },
+        "elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 0.009664,
+          "median_ms": 0.00272,
+          "min_ms": 0.001888,
+          "registers_per_thread": 18
+        },
+        "elementwise_kernel_with_index": {
+          "block_x": 64,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 0.002016,
+          "median_ms": 0.00176,
+          "min_ms": 0.00144,
+          "registers_per_thread": 16
+        },
+        "fill_reverse_indices_kernel": {
+          "block_x": 1024,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2018,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.01008,
+          "median_ms": 0.010048,
+          "min_ms": 0.009984,
+          "registers_per_thread": 26
+        },
+        "index_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.017984,
+          "median_ms": 0.017728,
+          "min_ms": 0.017664,
+          "registers_per_thread": 36
+        },
+        "kernelHistogram1D": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 16392,
+          "grid": [
+            90,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.212256,
+          "median_ms": 0.19952,
+          "min_ms": 0.19456,
+          "registers_per_thread": 40
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 16.153073,
+          "median_ms": 15.764049,
+          "min_ms": 15.686097,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 27.51799,
+          "median_ms": 27.514821,
+          "min_ms": 27.511718,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 1.386398,
+          "median_ms": 1.386303,
+          "min_ms": 1.38627,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            1,
+            253,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 1.303967,
+          "median_ms": 0.01312,
+          "min_ms": 0.003168,
+          "registers_per_thread": 32
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.003072,
+          "median_ms": 0.00288,
+          "min_ms": 0.002848,
+          "registers_per_thread": 32
+        },
+        "unrolled_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4036,
+            1,
+            1
+          ],
+          "instances": 15,
+          "max_ms": 0.006848,
+          "median_ms": 0.002304,
+          "min_ms": 0.002176,
+          "registers_per_thread": 32
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "instances": 100,
+          "max_ms": 0.013824,
+          "median_ms": 0.007824,
+          "min_ms": 0.001472,
+          "registers_per_thread": 32
+        }
+      },
+      "label": "phase3_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 35.424,
+      "total_gpu_gap_us": 1210.943
+    },
+    "baseline": {
+      "gpu_span_ms": 460.681925,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            512,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 62.070372,
+          "median_ms": 60.119142,
+          "min_ms": 58.408712,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            32768,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 27.525926,
+          "median_ms": 27.519813,
+          "min_ms": 27.517061,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            2097152,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 1.386942,
+          "median_ms": 1.386686,
+          "min_ms": 1.386367,
+          "registers_per_thread": 16
+        },
+        "parallel_nsa_kernel_mask": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            64
+          ],
+          "instances": 5,
+          "max_ms": 1.386975,
+          "median_ms": 1.386751,
+          "min_ms": 1.386718,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            786432,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 1.301695,
+          "median_ms": 0.6937755,
+          "min_ms": 0.08752,
+          "registers_per_thread": 54
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            32768,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.023712,
+          "median_ms": 0.02352,
+          "min_ms": 0.023488,
+          "registers_per_thread": 16
+        }
+      },
+      "label": "phase3_baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 2.176,
+      "total_gpu_gap_us": 54.592
+    },
+    "file": "t32k-uniform.sqlite"
+  },
+  {
+    "a1": {
+      "gpu_span_ms": 846.227098,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002112,
+          "median_ms": 0.00192,
+          "min_ms": 0.001856,
+          "registers_per_thread": 16
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002112,
+          "median_ms": 0.001888,
+          "min_ms": 0.001824,
+          "registers_per_thread": 32
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.019168,
+          "median_ms": 0.018304,
+          "min_ms": 0.018176,
+          "registers_per_thread": 70
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            904,
+            1,
+            1
+          ],
+          "instances": 40,
+          "max_ms": 0.086848,
+          "median_ms": 0.054352,
+          "min_ms": 0.050304,
+          "registers_per_thread": 80
+        },
+        "DeviceReduceKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1024,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00368,
+          "median_ms": 0.003648,
+          "min_ms": 0.003584,
+          "registers_per_thread": 30
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002624,
+          "median_ms": 0.002496,
+          "min_ms": 0.002464,
+          "registers_per_thread": 32
+        },
+        "DeviceScanInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.001728,
+          "median_ms": 0.001728,
+          "min_ms": 0.001696,
+          "registers_per_thread": 16
+        },
+        "DeviceScanKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002272,
+          "median_ms": 0.002144,
+          "min_ms": 0.002144,
+          "registers_per_thread": 48
+        },
+        "DeviceSelectSweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            993,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.016736,
+          "median_ms": 0.016096,
+          "min_ms": 0.015648,
+          "registers_per_thread": 40
+        },
+        "elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8192,
+            1,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 0.016672,
+          "median_ms": 0.00256,
+          "min_ms": 0.0016,
+          "registers_per_thread": 18
+        },
+        "elementwise_kernel_with_index": {
+          "block_x": 64,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 0.002176,
+          "median_ms": 0.002048,
+          "min_ms": 0.001632,
+          "registers_per_thread": 16
+        },
+        "fill_reverse_indices_kernel": {
+          "block_x": 1024,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4066,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.019008,
+          "median_ms": 0.018912,
+          "min_ms": 0.018752,
+          "registers_per_thread": 26
+        },
+        "index_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8132,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.04208,
+          "median_ms": 0.041408,
+          "min_ms": 0.041248,
+          "registers_per_thread": 36
+        },
+        "kernelHistogram1D": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 32776,
+          "grid": [
+            91,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.342112,
+          "median_ms": 0.337056,
+          "min_ms": 0.333376,
+          "registers_per_thread": 40
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            1024,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 107.750124,
+          "median_ms": 107.414701,
+          "min_ms": 105.433899,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            65536,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 55.305719,
+          "median_ms": 55.261974,
+          "min_ms": 54.725558,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            4194304,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 2.770529,
+          "median_ms": 2.770466,
+          "min_ms": 2.770465,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            1,
+            509,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 2.622817,
+          "median_ms": 0.019968,
+          "min_ms": 0.00336,
+          "registers_per_thread": 32
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.004512,
+          "median_ms": 0.004384,
+          "min_ms": 0.004352,
+          "registers_per_thread": 32
+        },
+        "unrolled_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8132,
+            1,
+            1
+          ],
+          "instances": 15,
+          "max_ms": 0.014432,
+          "median_ms": 0.002464,
+          "min_ms": 0.002048,
+          "registers_per_thread": 32
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 100,
+          "max_ms": 0.030944,
+          "median_ms": 0.018272,
+          "min_ms": 0.001664,
+          "registers_per_thread": 32
+        }
+      },
+      "label": "phase3_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 64.736,
+      "total_gpu_gap_us": 1494.305
+    },
+    "baseline": {
+      "gpu_span_ms": 2061.132883,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            1024,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 350.099889,
+          "median_ms": 349.694218,
+          "min_ms": 347.382352,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            65536,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 55.304852,
+          "median_ms": 54.724503,
+          "min_ms": 54.696819,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            4194304,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 2.771041,
+          "median_ms": 2.770849,
+          "min_ms": 2.770593,
+          "registers_per_thread": 16
+        },
+        "parallel_nsa_kernel_mask": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            65536,
+            1,
+            64
+          ],
+          "instances": 5,
+          "max_ms": 2.771329,
+          "median_ms": 2.771296,
+          "min_ms": 2.771009,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1572864,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 2.614528,
+          "median_ms": 1.3825925,
+          "min_ms": 0.166881,
+          "registers_per_thread": 54
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            131072,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.088449,
+          "median_ms": 0.088384,
+          "min_ms": 0.088352,
+          "registers_per_thread": 16
+        }
+      },
+      "label": "phase3_baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 2.304,
+      "total_gpu_gap_us": 58.496
+    },
+    "file": "t64k-sink.sqlite"
+  },
+  {
+    "a1": {
+      "gpu_span_ms": 460.120796,
+      "kernels": {
+        "DeviceCompactInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.0016,
+          "median_ms": 0.001568,
+          "min_ms": 0.001568,
+          "registers_per_thread": 16
+        },
+        "DeviceRadixSortExclusiveSumKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00208,
+          "median_ms": 0.00208,
+          "min_ms": 0.002048,
+          "registers_per_thread": 32
+        },
+        "DeviceRadixSortHistogramKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            924,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.021792,
+          "median_ms": 0.021472,
+          "min_ms": 0.021376,
+          "registers_per_thread": 70
+        },
+        "DeviceRadixSortOnesweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            904,
+            1,
+            1
+          ],
+          "instances": 40,
+          "max_ms": 0.065664,
+          "median_ms": 0.054304000000000005,
+          "min_ms": 0.050624,
+          "registers_per_thread": 80
+        },
+        "DeviceReduceKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1024,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00368,
+          "median_ms": 0.003616,
+          "min_ms": 0.003584,
+          "registers_per_thread": 30
+        },
+        "DeviceReduceSingleTileKernel": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002816,
+          "median_ms": 0.00256,
+          "min_ms": 0.002464,
+          "registers_per_thread": 32
+        },
+        "DeviceScanInitKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.00144,
+          "median_ms": 0.001408,
+          "min_ms": 0.001408,
+          "registers_per_thread": 16
+        },
+        "DeviceScanKernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.002304,
+          "median_ms": 0.00224,
+          "min_ms": 0.002176,
+          "registers_per_thread": 48
+        },
+        "DeviceSelectSweepKernel": {
+          "block_x": 384,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            993,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.016608,
+          "median_ms": 0.016384,
+          "min_ms": 0.015424,
+          "registers_per_thread": 40
+        },
+        "elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8192,
+            1,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 0.017216,
+          "median_ms": 0.002688,
+          "min_ms": 0.001888,
+          "registers_per_thread": 18
+        },
+        "elementwise_kernel_with_index": {
+          "block_x": 64,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 0.0024,
+          "median_ms": 0.001856,
+          "min_ms": 0.001408,
+          "registers_per_thread": 16
+        },
+        "fill_reverse_indices_kernel": {
+          "block_x": 1024,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4066,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.02,
+          "median_ms": 0.019008,
+          "min_ms": 0.018912,
+          "registers_per_thread": 26
+        },
+        "index_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8132,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.042304,
+          "median_ms": 0.042048,
+          "min_ms": 0.041472,
+          "registers_per_thread": 36
+        },
+        "kernelHistogram1D": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 32776,
+          "grid": [
+            91,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.333376,
+          "median_ms": 0.31984,
+          "min_ms": 0.317632,
+          "registers_per_thread": 40
+        },
+        "parallel_nsa_bwd_kernel_dkv_a1": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 86272,
+          "grid": [
+            1,
+            1024,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 27.6254,
+          "median_ms": 27.537464,
+          "min_ms": 27.517944,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            65536,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 57.617424,
+          "median_ms": 57.261008,
+          "min_ms": 57.247407,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            4194304,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 2.770464,
+          "median_ms": 2.770463,
+          "min_ms": 2.770431,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 512,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            1,
+            509,
+            1
+          ],
+          "instances": 25,
+          "max_ms": 2.620735,
+          "median_ms": 0.020256,
+          "min_ms": 0.003392,
+          "registers_per_thread": 32
+        },
+        "tensor_kernel_scan_innermost_dim": {
+          "block_x": 256,
+          "dynamic_shared_bytes": 4096,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.004224,
+          "median_ms": 0.004224,
+          "min_ms": 0.004192,
+          "registers_per_thread": 32
+        },
+        "unrolled_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            8132,
+            1,
+            1
+          ],
+          "instances": 15,
+          "max_ms": 0.013888,
+          "median_ms": 0.002432,
+          "min_ms": 0.00224,
+          "registers_per_thread": 32
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "instances": 100,
+          "max_ms": 0.030912,
+          "median_ms": 0.018272,
+          "min_ms": 0.00144,
+          "registers_per_thread": 32
+        }
+      },
+      "label": "phase3_a1_warmed",
+      "launch_count": 290,
+      "max_gpu_gap_us": 40.096,
+      "total_gpu_gap_us": 1262.047
+    },
+    "baseline": {
+      "gpu_span_ms": 1362.664259,
+      "kernels": {
+        "parallel_nsa_bwd_kernel_dkv": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            1,
+            1024,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 207.108885,
+          "median_ms": 206.71426,
+          "min_ms": 206.346357,
+          "registers_per_thread": 255
+        },
+        "parallel_nsa_bwd_kernel_dq": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 61440,
+          "grid": [
+            65536,
+            1,
+            4
+          ],
+          "instances": 5,
+          "max_ms": 57.784939,
+          "median_ms": 57.262603,
+          "min_ms": 57.257613,
+          "registers_per_thread": 242
+        },
+        "parallel_nsa_bwd_kernel_preprocess": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 16,
+          "grid": [
+            4194304,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 2.770911,
+          "median_ms": 2.770847,
+          "min_ms": 2.770591,
+          "registers_per_thread": 16
+        },
+        "parallel_nsa_kernel_mask": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            65536,
+            1,
+            64
+          ],
+          "instances": 5,
+          "max_ms": 2.771135,
+          "median_ms": 2.771039,
+          "min_ms": 2.771007,
+          "registers_per_thread": 16
+        },
+        "reduce_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            1572864,
+            1,
+            1
+          ],
+          "instances": 10,
+          "max_ms": 2.619583,
+          "median_ms": 1.388591,
+          "min_ms": 0.170272,
+          "registers_per_thread": 54
+        },
+        "vectorized_elementwise_kernel": {
+          "block_x": 128,
+          "dynamic_shared_bytes": 0,
+          "grid": [
+            131072,
+            1,
+            1
+          ],
+          "instances": 5,
+          "max_ms": 0.088608,
+          "median_ms": 0.088512,
+          "min_ms": 0.088384,
+          "registers_per_thread": 16
+        }
+      },
+      "label": "phase3_baseline_warmed",
+      "launch_count": 35,
+      "max_gpu_gap_us": 2.432,
+      "total_gpu_gap_us": 57.472
+    },
+    "file": "t64k-uniform.sqlite"
+  }
+]

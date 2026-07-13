@@ -1,0 +1,3422 @@
+[
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.0029824015218764544
+      },
+      "output": {
+        "max_abs_error": 0.0074462890625,
+        "relative_rmse": 0.002265146467834711
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.003021496580913663
+      },
+      "output": {
+        "max_abs_error": 0.0074462890625,
+        "relative_rmse": 0.002293548546731472
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.0029824015218764544
+      },
+      "output": {
+        "max_abs_error": 0.0074462890625,
+        "relative_rmse": 0.002265146467834711
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.00313885067589581
+      },
+      "output": {
+        "max_abs_error": 0.0074579715728759766,
+        "relative_rmse": 0.0022288672626018524
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.0029824015218764544
+      },
+      "output": {
+        "max_abs_error": 0.0074462890625,
+        "relative_rmse": 0.002265146467834711
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.010239601135253906,
+        "relative_rmse": 0.003021496580913663
+      },
+      "output": {
+        "max_abs_error": 0.0074462890625,
+        "relative_rmse": 0.002293548546731472
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.002959751756861806
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.0023438753560185432
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.0029424552340060472
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.002360481070354581
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.002959751756861806
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.0023438753560185432
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.002919731428846717
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.0023084115236997604
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.002959751756861806
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.0023438753560185432
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008307337760925293,
+        "relative_rmse": 0.0029424552340060472
+      },
+      "output": {
+        "max_abs_error": 0.008013486862182617,
+        "relative_rmse": 0.002360481070354581
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.00897526741027832,
+        "relative_rmse": 0.0028960579074919224
+      },
+      "output": {
+        "max_abs_error": 0.008695602416992188,
+        "relative_rmse": 0.002334246877580881
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.00897526741027832,
+        "relative_rmse": 0.002878254745155573
+      },
+      "output": {
+        "max_abs_error": 0.008695602416992188,
+        "relative_rmse": 0.0023475168272852898
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.00897526741027832,
+        "relative_rmse": 0.0028960579074919224
+      },
+      "output": {
+        "max_abs_error": 0.008695602416992188,
+        "relative_rmse": 0.002334246877580881
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009812116622924805,
+        "relative_rmse": 0.0029814676381647587
+      },
+      "output": {
+        "max_abs_error": 0.008887290954589844,
+        "relative_rmse": 0.0023064464330673218
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.00897526741027832,
+        "relative_rmse": 0.0028960579074919224
+      },
+      "output": {
+        "max_abs_error": 0.008695602416992188,
+        "relative_rmse": 0.002334246877580881
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.00897526741027832,
+        "relative_rmse": 0.002878254745155573
+      },
+      "output": {
+        "max_abs_error": 0.008695602416992188,
+        "relative_rmse": 0.0023475168272852898
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008928537368774414,
+        "relative_rmse": 0.002817698521539569
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.0023103116545826197
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008928537368774414,
+        "relative_rmse": 0.0028082041535526514
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.002320684492588043
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008928537368774414,
+        "relative_rmse": 0.002817698521539569
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.0023103116545826197
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.01044326089322567,
+        "relative_rmse": 0.002850661054253578
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.0022842243779450655
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008928537368774414,
+        "relative_rmse": 0.002817698521539569
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.0023103116545826197
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008928537368774414,
+        "relative_rmse": 0.0028082041535526514
+      },
+      "output": {
+        "max_abs_error": 0.009023666381835938,
+        "relative_rmse": 0.002320684492588043
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 17,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03943586349487305,
+        "relative_rmse": 0.003351262304931879
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.0029452836606651545
+      },
+      "dv": {
+        "max_abs_error": 0.04009819030761719,
+        "relative_rmse": 0.0025617312639951706
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.0022949802223592997
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.04492378234863281,
+        "relative_rmse": 0.0033382985275238752
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.002931863535195589
+      },
+      "dv": {
+        "max_abs_error": 0.03667449951171875,
+        "relative_rmse": 0.0025676852092146873
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.002308469731360674
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03943586349487305,
+        "relative_rmse": 0.003351262304931879
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.0029452836606651545
+      },
+      "dv": {
+        "max_abs_error": 0.04009819030761719,
+        "relative_rmse": 0.0025617312639951706
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.0022949802223592997
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.029318809509277344,
+        "relative_rmse": 0.00330012827180326
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.002937705721706152
+      },
+      "dv": {
+        "max_abs_error": 0.03787803649902344,
+        "relative_rmse": 0.0025326614268124104
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.0022702545393258333
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03943586349487305,
+        "relative_rmse": 0.003351262304931879
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.0029452836606651545
+      },
+      "dv": {
+        "max_abs_error": 0.04009819030761719,
+        "relative_rmse": 0.0025617312639951706
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.0022949802223592997
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.04492378234863281,
+        "relative_rmse": 0.0033382985275238752
+      },
+      "dq": {
+        "max_abs_error": 0.013759851455688477,
+        "relative_rmse": 0.002931863535195589
+      },
+      "dv": {
+        "max_abs_error": 0.03667449951171875,
+        "relative_rmse": 0.0025676852092146873
+      },
+      "output": {
+        "max_abs_error": 0.008836984634399414,
+        "relative_rmse": 0.002308469731360674
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02984476089477539,
+        "relative_rmse": 0.003316897200420499
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.0029399374034255743
+      },
+      "dv": {
+        "max_abs_error": 0.06056785583496094,
+        "relative_rmse": 0.002566265407949686
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002301655476912856
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.023969173431396484,
+        "relative_rmse": 0.0033122936729341745
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.0029332858975976706
+      },
+      "dv": {
+        "max_abs_error": 0.041027069091796875,
+        "relative_rmse": 0.0025349652860313654
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002315275138244033
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02984476089477539,
+        "relative_rmse": 0.003316897200420499
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.0029399374034255743
+      },
+      "dv": {
+        "max_abs_error": 0.06056785583496094,
+        "relative_rmse": 0.002566265407949686
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002301655476912856
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.025415897369384766,
+        "relative_rmse": 0.0033529894426465034
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.002948989626020193
+      },
+      "dv": {
+        "max_abs_error": 0.03951072692871094,
+        "relative_rmse": 0.002552340505644679
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002277652733027935
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02984476089477539,
+        "relative_rmse": 0.003316897200420499
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.0029399374034255743
+      },
+      "dv": {
+        "max_abs_error": 0.06056785583496094,
+        "relative_rmse": 0.002566265407949686
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002301655476912856
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.023969173431396484,
+        "relative_rmse": 0.0033122936729341745
+      },
+      "dq": {
+        "max_abs_error": 0.010994672775268555,
+        "relative_rmse": 0.0029332858975976706
+      },
+      "dv": {
+        "max_abs_error": 0.041027069091796875,
+        "relative_rmse": 0.0025349652860313654
+      },
+      "output": {
+        "max_abs_error": 0.008187294006347656,
+        "relative_rmse": 0.002315275138244033
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 17,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.0027432660572230816
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002359882928431034
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.002749481238424778
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002376065356656909
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.0027432660572230816
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002359882928431034
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.0027336047496646643
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002355885226279497
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.0027432660572230816
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002359882928431034
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009396553039550781,
+        "relative_rmse": 0.002749481238424778
+      },
+      "output": {
+        "max_abs_error": 0.006596088409423828,
+        "relative_rmse": 0.002376065356656909
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.0029737520962953568
+      },
+      "output": {
+        "max_abs_error": 0.005493521690368652,
+        "relative_rmse": 0.0022928419057279825
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.002965790219604969
+      },
+      "output": {
+        "max_abs_error": 0.006502032279968262,
+        "relative_rmse": 0.0023259934969246387
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.0029737520962953568
+      },
+      "output": {
+        "max_abs_error": 0.005493521690368652,
+        "relative_rmse": 0.0022928419057279825
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.0029832101427018642
+      },
+      "output": {
+        "max_abs_error": 0.005493521690368652,
+        "relative_rmse": 0.002220307709649205
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.0029737520962953568
+      },
+      "output": {
+        "max_abs_error": 0.005493521690368652,
+        "relative_rmse": 0.0022928419057279825
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009261012077331543,
+        "relative_rmse": 0.002965790219604969
+      },
+      "output": {
+        "max_abs_error": 0.006502032279968262,
+        "relative_rmse": 0.0023259934969246387
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.0027827550657093525
+      },
+      "output": {
+        "max_abs_error": 0.006327629089355469,
+        "relative_rmse": 0.0022970945574343204
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.0027795801870524883
+      },
+      "output": {
+        "max_abs_error": 0.006327629089355469,
+        "relative_rmse": 0.0023090203758329153
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.0027827550657093525
+      },
+      "output": {
+        "max_abs_error": 0.006327629089355469,
+        "relative_rmse": 0.0022970945574343204
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.002799342153593898
+      },
+      "output": {
+        "max_abs_error": 0.007931709289550781,
+        "relative_rmse": 0.0022589517757296562
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.0027827550657093525
+      },
+      "output": {
+        "max_abs_error": 0.006327629089355469,
+        "relative_rmse": 0.0022970945574343204
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007482290267944336,
+        "relative_rmse": 0.0027795801870524883
+      },
+      "output": {
+        "max_abs_error": 0.006327629089355469,
+        "relative_rmse": 0.0023090203758329153
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.0029153265058994293
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.002355647971853614
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.002914794022217393
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.0023627057671546936
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.0029153265058994293
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.002355647971853614
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.0029393527656793594
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.002336162840947509
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.0029153265058994293
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.002355647971853614
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.009949445724487305,
+        "relative_rmse": 0.002914794022217393
+      },
+      "output": {
+        "max_abs_error": 0.009148359298706055,
+        "relative_rmse": 0.0023627057671546936
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 41,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03149890899658203,
+        "relative_rmse": 0.0033109807409346104
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.002913762116804719
+      },
+      "dv": {
+        "max_abs_error": 0.03401470184326172,
+        "relative_rmse": 0.0026672424282878637
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.0023703020997345448
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.036644935607910156,
+        "relative_rmse": 0.003346245503053069
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.0029112952761352062
+      },
+      "dv": {
+        "max_abs_error": 0.04376220703125,
+        "relative_rmse": 0.0026824825908988714
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.002383293816819787
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03149890899658203,
+        "relative_rmse": 0.0033109807409346104
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.002913762116804719
+      },
+      "dv": {
+        "max_abs_error": 0.03401470184326172,
+        "relative_rmse": 0.0026672424282878637
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.0023703020997345448
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03735065460205078,
+        "relative_rmse": 0.0033237116876989603
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.002957759192213416
+      },
+      "dv": {
+        "max_abs_error": 0.03873634338378906,
+        "relative_rmse": 0.002674360992386937
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.002343624597415328
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03149890899658203,
+        "relative_rmse": 0.0033109807409346104
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.002913762116804719
+      },
+      "dv": {
+        "max_abs_error": 0.03401470184326172,
+        "relative_rmse": 0.0026672424282878637
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.0023703020997345448
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.036644935607910156,
+        "relative_rmse": 0.003346245503053069
+      },
+      "dq": {
+        "max_abs_error": 0.012789249420166016,
+        "relative_rmse": 0.0029112952761352062
+      },
+      "dv": {
+        "max_abs_error": 0.04376220703125,
+        "relative_rmse": 0.0026824825908988714
+      },
+      "output": {
+        "max_abs_error": 0.009470224380493164,
+        "relative_rmse": 0.002383293816819787
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03855752944946289,
+        "relative_rmse": 0.003420223481953144
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.0029810438863933086
+      },
+      "dv": {
+        "max_abs_error": 0.042222023010253906,
+        "relative_rmse": 0.0026621173601597548
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.002309993840754032
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02605581283569336,
+        "relative_rmse": 0.003413204103708267
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.0029655799735337496
+      },
+      "dv": {
+        "max_abs_error": 0.04658317565917969,
+        "relative_rmse": 0.0026571478229016066
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.0023247997742146254
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03855752944946289,
+        "relative_rmse": 0.003420223481953144
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.0029810438863933086
+      },
+      "dv": {
+        "max_abs_error": 0.042222023010253906,
+        "relative_rmse": 0.0026621173601597548
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.002309993840754032
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.031876564025878906,
+        "relative_rmse": 0.0033984784968197346
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.002971396781504154
+      },
+      "dv": {
+        "max_abs_error": 0.04182147979736328,
+        "relative_rmse": 0.0026658133137971163
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.0023026405833661556
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.03855752944946289,
+        "relative_rmse": 0.003420223481953144
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.0029810438863933086
+      },
+      "dv": {
+        "max_abs_error": 0.042222023010253906,
+        "relative_rmse": 0.0026621173601597548
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.002309993840754032
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02605581283569336,
+        "relative_rmse": 0.003413204103708267
+      },
+      "dq": {
+        "max_abs_error": 0.01067197322845459,
+        "relative_rmse": 0.0029655799735337496
+      },
+      "dv": {
+        "max_abs_error": 0.04658317565917969,
+        "relative_rmse": 0.0026571478229016066
+      },
+      "output": {
+        "max_abs_error": 0.00936579704284668,
+        "relative_rmse": 0.0023247997742146254
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 41,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.00305575062520802
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.0022141598165035248
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.003035530913621187
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.0022389902733266354
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.00305575062520802
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.0022141598165035248
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.0030626675579696894
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.002263914328068495
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.00305575062520802
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.0022141598165035248
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa1_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 1,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.007660925388336182,
+        "relative_rmse": 0.003035530913621187
+      },
+      "output": {
+        "max_abs_error": 0.006884574890136719,
+        "relative_rmse": 0.0022389902733266354
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 1,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.0028730379417538643
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.002283519832417369
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.0028531101997941732
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.002280944027006626
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.0028730379417538643
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.002283519832417369
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.002915699267759919
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.0022604833357036114
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.0028730379417538643
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.002283519832417369
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa2_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 2,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.008318662643432617,
+        "relative_rmse": 0.0028531101997941732
+      },
+      "output": {
+        "max_abs_error": 0.0061026811599731445,
+        "relative_rmse": 0.002280944027006626
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 2,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.006656646728515625,
+        "relative_rmse": 0.0029292055405676365
+      },
+      "output": {
+        "max_abs_error": 0.005334973335266113,
+        "relative_rmse": 0.0022225696593523026
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.0071631669998168945,
+        "relative_rmse": 0.0029714731499552727
+      },
+      "output": {
+        "max_abs_error": 0.005334973335266113,
+        "relative_rmse": 0.0022347746416926384
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.006656646728515625,
+        "relative_rmse": 0.0029292055405676365
+      },
+      "output": {
+        "max_abs_error": 0.005334973335266113,
+        "relative_rmse": 0.0022225696593523026
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.011330485343933105,
+        "relative_rmse": 0.0030985053163021803
+      },
+      "output": {
+        "max_abs_error": 0.007609128952026367,
+        "relative_rmse": 0.0022330456413328648
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.006656646728515625,
+        "relative_rmse": 0.0029292055405676365
+      },
+      "output": {
+        "max_abs_error": 0.005334973335266113,
+        "relative_rmse": 0.0022225696593523026
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa4_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 4,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.0071631669998168945,
+        "relative_rmse": 0.0029714731499552727
+      },
+      "output": {
+        "max_abs_error": 0.005334973335266113,
+        "relative_rmse": 0.0022347746416926384
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 4,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.0029305412899702787
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.0022609177976846695
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.002922553103417158
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.002272081794217229
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.0029305412899702787
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.0022609177976846695
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.0029673799872398376
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.002254117513075471
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.0029305412899702787
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.0022609177976846695
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa8_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 8,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dq": {
+        "max_abs_error": 0.014340400695800781,
+        "relative_rmse": 0.002922553103417158
+      },
+      "output": {
+        "max_abs_error": 0.007055759429931641,
+        "relative_rmse": 0.002272081794217229
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 8,
+    "seed": 97,
+    "status": "unsupported_by_baseline",
+    "topk": 4,
+    "unsupported_components": [
+      "dk",
+      "dv"
+    ],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.035826683044433594,
+        "relative_rmse": 0.003308210987597704
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0028900187462568283
+      },
+      "dv": {
+        "max_abs_error": 0.03381156921386719,
+        "relative_rmse": 0.002538818633183837
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.002247696742415428
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.036543846130371094,
+        "relative_rmse": 0.003367431927472353
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0028925882652401924
+      },
+      "dv": {
+        "max_abs_error": 0.04000663757324219,
+        "relative_rmse": 0.0025500834453850985
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.0022581678349524736
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.035826683044433594,
+        "relative_rmse": 0.003308210987597704
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0028900187462568283
+      },
+      "dv": {
+        "max_abs_error": 0.03381156921386719,
+        "relative_rmse": 0.002538818633183837
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.002247696742415428
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.031360626220703125,
+        "relative_rmse": 0.003299738047644496
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0029001454822719097
+      },
+      "dv": {
+        "max_abs_error": 0.04476737976074219,
+        "relative_rmse": 0.0025501681957393885
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.002245282521471381
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.035826683044433594,
+        "relative_rmse": 0.003308210987597704
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0028900187462568283
+      },
+      "dv": {
+        "max_abs_error": 0.03381156921386719,
+        "relative_rmse": 0.002538818633183837
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.002247696742415428
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "equal_d128_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.036543846130371094,
+        "relative_rmse": 0.003367431927472353
+      },
+      "dq": {
+        "max_abs_error": 0.01175832748413086,
+        "relative_rmse": 0.0028925882652401924
+      },
+      "dv": {
+        "max_abs_error": 0.04000663757324219,
+        "relative_rmse": 0.0025500834453850985
+      },
+      "output": {
+        "max_abs_error": 0.00794839859008789,
+        "relative_rmse": 0.0022581678349524736
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 128,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02525615692138672,
+        "relative_rmse": 0.003353227861225605
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0029099786188453436
+      },
+      "dv": {
+        "max_abs_error": 0.03651237487792969,
+        "relative_rmse": 0.002534620463848114
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.0022530113346874714
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_uniform_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.023032188415527344,
+        "relative_rmse": 0.0033440578263252974
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0029066307470202446
+      },
+      "dv": {
+        "max_abs_error": 0.03717994689941406,
+        "relative_rmse": 0.0025005852803587914
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.002258843509480357
+      }
+    },
+    "pattern": "uniform",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02525615692138672,
+        "relative_rmse": 0.003353227861225605
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0029099786188453436
+      },
+      "dv": {
+        "max_abs_error": 0.03651237487792969,
+        "relative_rmse": 0.002534620463848114
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.0022530113346874714
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_local_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.031096935272216797,
+        "relative_rmse": 0.003360280068591237
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0028992181178182364
+      },
+      "dv": {
+        "max_abs_error": 0.04511070251464844,
+        "relative_rmse": 0.002581798005849123
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.0022521482314914465
+      }
+    },
+    "pattern": "local",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_fixed",
+    "count_mode": "fixed",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.02525615692138672,
+        "relative_rmse": 0.003353227861225605
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0029099786188453436
+      },
+      "dv": {
+        "max_abs_error": 0.03651237487792969,
+        "relative_rmse": 0.002534620463848114
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.0022530113346874714
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  },
+  {
+    "block_size": 64,
+    "case_id": "paper_gqa16_sink_variable",
+    "count_mode": "variable",
+    "gqa_ratio": 16,
+    "implementation": "fla",
+    "kv_heads": 1,
+    "length": 129,
+    "metrics": {
+      "dk": {
+        "max_abs_error": 0.023032188415527344,
+        "relative_rmse": 0.0033440578263252974
+      },
+      "dq": {
+        "max_abs_error": 0.010957002639770508,
+        "relative_rmse": 0.0029066307470202446
+      },
+      "dv": {
+        "max_abs_error": 0.03717994689941406,
+        "relative_rmse": 0.0025005852803587914
+      },
+      "output": {
+        "max_abs_error": 0.011286497116088867,
+        "relative_rmse": 0.002258843509480357
+      }
+    },
+    "pattern": "sink",
+    "qk_dim": 192,
+    "query_heads": 16,
+    "seed": 97,
+    "status": "pass",
+    "topk": 4,
+    "unsupported_components": [],
+    "value_dim": 128
+  }
+]

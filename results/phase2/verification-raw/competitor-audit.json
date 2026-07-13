@@ -1,0 +1,121 @@
+{
+  "benchmarks": {
+    "fla": {
+      "paper_exact_pass_rows": 9,
+      "paper_exact_rows": 9,
+      "paper_substitute_rows": 0,
+      "passing_rows_with_e2e": 18,
+      "passing_rows_with_preprocessing": 18,
+      "passing_rows_with_workspace": 18,
+      "rows": 54,
+      "status_counts": {
+        "pass": 18,
+        "unsupported": 36
+      },
+      "topk_values": [
+        16
+      ]
+    },
+    "flex": {
+      "paper_exact_pass_rows": 9,
+      "paper_exact_rows": 9,
+      "paper_substitute_rows": 0,
+      "passing_rows_with_e2e": 54,
+      "passing_rows_with_preprocessing": 54,
+      "passing_rows_with_workspace": 54,
+      "rows": 54,
+      "status_counts": {
+        "pass": 54
+      },
+      "topk_values": [
+        16
+      ]
+    },
+    "fsa": {
+      "paper_exact_pass_rows": 0,
+      "paper_exact_rows": 9,
+      "paper_substitute_rows": 0,
+      "passing_rows_with_e2e": 45,
+      "passing_rows_with_preprocessing": 45,
+      "passing_rows_with_workspace": 45,
+      "rows": 54,
+      "status_counts": {
+        "pass": 45,
+        "unsupported": 9
+      },
+      "topk_values": [
+        16
+      ]
+    }
+  },
+  "correctness": {
+    "fla": {
+      "max_relative_rmse": 0.003420223481953144,
+      "paper_status_counts": {
+        "pass": 18
+      },
+      "rows": 108,
+      "seed_values": [
+        17,
+        41,
+        97
+      ],
+      "status_counts": {
+        "pass": 36,
+        "unsupported_by_baseline": 72
+      },
+      "topk_values": [
+        4
+      ]
+    },
+    "flex": {
+      "max_relative_rmse": 0.0028017465956509113,
+      "paper_status_counts": {
+        "pass": 18
+      },
+      "rows": 108,
+      "seed_values": [
+        17,
+        41,
+        97
+      ],
+      "status_counts": {
+        "pass": 108
+      },
+      "topk_values": [
+        4
+      ]
+    },
+    "fsa": {
+      "max_relative_rmse": 0.003770900657400489,
+      "paper_status_counts": {
+        "unsupported": 18
+      },
+      "rows": 108,
+      "seed_values": [
+        17,
+        41,
+        97
+      ],
+      "status_counts": {
+        "pass": 90,
+        "unsupported": 18
+      },
+      "topk_values": [
+        4
+      ]
+    }
+  },
+  "fairness": {
+    "accounting_limitation": "FSA/Flex E2E is sum of independently measured median preprocessing and backward, not a single integrated wall-time sample",
+    "correctness_gate_limitation": "correctness uses T=129, Hkv=1, topk=4; performance uses Hkv=4, topk=16 and up to T=64K",
+    "correctness_gate_scope": "same implementation/GQA/dim/pattern/count semantic classes over seeds 17,41,97",
+    "duplicate_contract": "excluded from every benchmark; cross-implementation duplicate behavior not validated",
+    "end_to_end_accounting": "FLA native preprocessing included; FSA reverse construction and Flex BlockMask construction added as separately timed medians",
+    "fixed_sorted_unique_causal_selection": "phase2.profiling_matrix.make_selection",
+    "fsa_patch_sha256": "bd4b7984ff973e788206e174134b5483f7c400583517af5ffdba51b1c2ecafdd",
+    "fsa_shape_rule": "Dqk must equal Dv; paper Dqk192/Dv128 stays unsupported",
+    "oracle": "phase1.selected_attention_reference (FP32 gather/masked-softmax)",
+    "shared_input_generator": "phase2c.common.make_inputs for all implementations"
+  }
+}

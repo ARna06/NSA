@@ -1,0 +1,95 @@
+{
+  "audit": {
+    "classification": "READY_FOR_G4_IMPLEMENTATION",
+    "created_on_branch": "gqa4/g4-0-audit",
+    "worktree": "/tmp/nsa-gqa4-g4-0"
+  },
+  "commits": {
+    "portable_checkpoint": "6bf967542a5228e40611f73e3e65ba063fdd8083",
+    "native_sparse_attention_nested": "135cf9ab3aaa61e0b047679d51a79ecf714e8293",
+    "fla_helper_nested": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b"
+  },
+  "sha256": {
+    "a1_original": {
+      "path": "phase3/a1/implementation.py",
+      "value": "2bbc925df2c777c3bdf315782efcfa617289bd58a732ab5f1b2275636320d240"
+    },
+    "a1_remediated": {
+      "path": "phase3/remediation/implementation.py",
+      "value": "880797918c69a75970a2ec6b3e9144e290e6becbd750417774ed141067057be1"
+    },
+    "dispatcher": {
+      "path": "phase4/dispatcher.py",
+      "value": "f84d12b54d8db5c3f09035aa9f683603a545eb155020c36244d5c7a2064611bd"
+    },
+    "phase1_oracle": {
+      "path": "phase1/selected_attention_reference.py",
+      "value": "bebc9b2e6ae73be271218f58e8e45e1ccdf624f15e1ab8e60d06784cada0e16a"
+    },
+    "phase5_chunked_oracle": {
+      "path": "phase5/chunked_oracle.py",
+      "value": "02be3f307b68a3619cd48a6c2e7bf86ef929de8ae96edeb41983691ff5b0dedf"
+    },
+    "track_b": {
+      "path": "phase3/track_b/implementation.py",
+      "value": "788cc3a78a07a175054f6a82d6a403e407cc4f493ede241190d7dc8dd15fb8ee"
+    },
+    "phase1_runner": {
+      "path": "phase1/run_correctness.py",
+      "value": "80e119c829e9412d2a3f1e7afba69181db41cd4452696c00bb5efd17f214c69a"
+    },
+    "phase1_stage_launch_helpers": {
+      "path": "phase1/selected_attention_stages.py",
+      "value": "0769b326f173bc40edba6980504f8a226e42b39e8c930639219becd4e9c77697"
+    },
+    "phase1_expected_failures": {
+      "path": "phase1/test_expected_failures.py",
+      "value": "4e192f137cfb36c27c922ded54638e248fb3bedc521a2d6067bed27d2ed1d31f"
+    },
+    "a1_test": {
+      "path": "phase3/a1/test_a1.py",
+      "value": "d1b1ec9d0ddd1a8bc4196cfa4e03c5861e1e91b2da251433c6047d9e58bcc605"
+    },
+    "a1_correctness_runner": {
+      "path": "phase3/a1/run_correctness.py",
+      "value": "6c059347743a6eadc1c168f8642f87e2a3a8eb31f63d21022852eb6e7313712d"
+    },
+    "remediation_test": {
+      "path": "phase3/remediation/test_remediation.py",
+      "value": "72717e1ecf5461a785874ed6bccca762df5e42bf383e8b5e4caf49c630eb85d8"
+    },
+    "track_b_test": {
+      "path": "phase3/track_b/test_track_b.py",
+      "value": "a7ee2156244be23196514a9473d16e0b98df747cea7b669d681b7c7e24026917"
+    },
+    "track_b_correctness_runner": {
+      "path": "phase3/track_b/run_correctness.py",
+      "value": "29f291b3500ceaa7197c1e0e68abf3bdc2465c24c9322631ddf55356aa4e3607"
+    },
+    "track_b_report": {
+      "path": "results/phase3/track-b/report.md",
+      "value": "64ee810376539e768bed5a024213a34695afa9a4c45bfd22305ded480785d32f"
+    },
+    "dispatcher_test": {
+      "path": "phase4/test_dispatcher.py",
+      "value": "1d38cfa272e889e3195a26db7c5b9a6932eb355ba27916fb1c128225245f3099"
+    },
+    "phase5_chunked_oracle_test": {
+      "path": "phase5/test_chunked_oracle.py",
+      "value": "675d13043dba8bc75f5c3dbd65a0fe1af72947a4ac61eb275d09ce5080086b95"
+    },
+    "dispatch_decision_table": {
+      "path": "results/phase4/dispatch-decision-table.csv",
+      "value": "b4ea02555d8b0cc466da4bcb17b11ef730818a645040a45fe0b964408820fa56"
+    },
+    "upstream_selected_attention_parallel_kernel": {
+      "path": "fla-native-sparse-attention/native_sparse_attention/ops/parallel.py",
+      "value": "9d032c5167dce989117d694fd66847b2e2e029ca54fc3a2a95590faff670b8a2"
+    },
+    "gqa4_failure_log": {
+      "path": "results/gqa4/g4-0-failure.log",
+      "value": "2a62db36d3aa6ed86b3d73a9f3345764689e2e4505a86a8923f046237f607714"
+    }
+  },
+  "integrity_statement": "No implementation, oracle, dispatcher, or test file was modified during G4-0. Only results/gqa4 audit artifacts were created. Existing unrelated working-tree changes were preserved."
+}

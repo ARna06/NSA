@@ -1,0 +1,23 @@
+{
+  "fla_gqa4": {
+    "status": "unsupported",
+    "reason": "The unchanged selected-attention dK/dV kernel fails Triton compilation at dV [BS,4] @ [4,BV], because tl.dot requires K >= 16. Forward and dQ remain compilable.",
+    "failure_evidence": "results/gqa4/g4-1-baseline-failure.log",
+    "source_commit": "1db7dea53b612c70f9389a5e0d1833e76fda1f2b"
+  },
+  "fsa_gqa4": {
+    "status": "unsupported_exact_shape",
+    "reason": "FSA_topk_sparse_attention uses one shared head_dim for Q, K, V, O and cannot represent Dqk=192 with Dv=128.",
+    "commit": "7ff144fd7ff485dc4220d439f31cc1708b64fef3",
+    "local_modification": "Previously recorded one-line lse_ptrs compatibility patch; no G4-3 modification.",
+    "validated_neighboring_shape": "GQA4, Dqk=Dv=128, BS64, topk16 passed the independent oracle in Phase 3; its timing is not substituted for the requested 192/128 shape."
+  },
+  "pytorch_reference": {
+    "status": "not_measured_at_benchmark_lengths",
+    "reason": "The ordinary-PyTorch query-loop reference is a correctness oracle, not a practical primary 2K-64K performance baseline. Exact T=193 evidence remains in G4-1."
+  },
+  "gqa16_a1": {
+    "status": "control_only",
+    "reason": "Measured at all six lengths with seed 17. Hq=64 performs different arithmetic and is not used as a GQA4 speedup baseline."
+  }
+}

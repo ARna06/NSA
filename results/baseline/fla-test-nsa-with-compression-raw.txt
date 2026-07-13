@@ -1,0 +1,36 @@
+$ CUDA_VISIBLE_DEVICES=0 conda run -n research pytest tests/test_nsa_with_compression.py
+ERROR conda.cli.main_run:execute(148): `conda run pytest tests/test_nsa_with_compression.py` failed. (See above for error)
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0
+rootdir: /home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention
+configfile: pyproject.toml
+plugins: anyio-4.14.1
+collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/test_nsa_with_compression.py ______________
+ImportError while importing test module '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/tests/test_nsa_with_compression.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../miniconda3/envs/research/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_nsa_with_compression.py:9: in <module>
+    from native_sparse_attention.ops.parallel import parallel_nsa_with_compression
+E   ImportError: cannot import name 'parallel_nsa_with_compression' from 'native_sparse_attention.ops.parallel' (/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/tests/native_sparse_attention/ops/parallel.py)
+=============================== warnings summary ===============================
+../../../miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:365: 14 warnings
+  /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+../../../miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:1488
+  /home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR tests/test_nsa_with_compression.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+======================== 15 warnings, 1 error in 3.36s =========================
+Command exited with non-zero status 2
+elapsed_seconds=5.49 exit_status=2

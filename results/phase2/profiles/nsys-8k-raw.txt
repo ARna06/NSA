@@ -1,0 +1,6 @@
+$ CUDA_VISIBLE_DEVICES=0 nsys profile ... --length 8192 --stage backward_total
+Collecting data...
+Generating '/tmp/nsys-report-3df2.qdstrm'
+[1/1] [0%                          ] nsys-8k-backward.nsys-rep[1/1] [0%                          ] nsys-8k-backward.nsys-rep[1/1] [11%                         ] nsys-8k-backward.nsys-rep[1/1] [==21%                       ] nsys-8k-backward.nsys-rep[1/1] [===22%                      ] nsys-8k-backward.nsys-rep[1/1] [===23%                      ] nsys-8k-backward.nsys-rep[1/1] [===24%                      ] nsys-8k-backward.nsys-rep[1/1] [==========49%               ] nsys-8k-backward.nsys-rep[1/1] [==============64%           ] nsys-8k-backward.nsys-rep[1/1] [========================100%] nsys-8k-backward.nsys-rep[1/1] [========================100%] nsys-8k-backward.nsys-rep
+Generated:
+    /home/scdlds_abhikrana/project-files/NSA/results/phase2/profiles/nsys-8k-backward.nsys-rep

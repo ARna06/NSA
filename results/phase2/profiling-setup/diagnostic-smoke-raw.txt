@@ -1,0 +1,1 @@
+$ CUDA_VISIBLE_DEVICES=0 conda run -n research python -m phase2.profile_target --length 2048 --pattern uniform --count-mode fixed --index-order sorted --stage dk_dv --warmup 3 --iterations 1

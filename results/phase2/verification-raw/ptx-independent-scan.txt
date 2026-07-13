@@ -1,0 +1,1 @@
+results/phase2/profiles/triton-dump-64k/LSON5FVHMHW5XEHBBI5N2X2SRJIPKB62UY3LQHZGM6IZVVBQJHGA/parallel_nsa_bwd_kernel_dkv.ptx atom= wgmma=38 ldglobal=35 stglobal=24

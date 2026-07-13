@@ -1,0 +1,6 @@
+{"case_id": "gqa16_t2k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 16.52407000074163, "dkdv_ms": 4.80841588973999}
+{"case_id": "gqa16_t4k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 22.68145298876334, "dkdv_ms": 6.501728057861328}
+{"case_id": "gqa16_t8k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 13.585573004093021, "dkdv_ms": 5.886752128601074}
+{"case_id": "gqa16_t16k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 62.772514997050166, "dkdv_ms": 19.860448837280273}
+{"case_id": "gqa16_t32k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 110.5285020021256, "dkdv_ms": 33.94559860229492}
+{"case_id": "gqa16_t64k_paper_geometry_seed17", "implementation": "gqa16_control", "total_ms": 215.36144000128843, "dkdv_ms": 61.61945724487305}

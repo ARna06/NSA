@@ -1,0 +1,25 @@
+{"case": "t2048_uniform_fixed_sorted_seed17", "status": "starting"}
+{"case": "t2048_uniform_fixed_sorted_seed17", "status": "pass", "reference_seconds": 0.9017887189984322}
+{"case": "t4096_local_variable_unsorted_seed17", "status": "starting"}
+{"case": "t4096_local_variable_unsorted_seed17", "status": "pass", "reference_seconds": 3.51614217099268}
+{"case": "t8192_sink_fixed_unsorted_seed17", "status": "starting"}
+{"case": "t8192_sink_fixed_unsorted_seed17", "status": "pass", "reference_seconds": 0.9979721639974741}
+{"case": "t16384_uniform_variable_sorted_seed17", "status": "starting"}
+{"case": "t16384_uniform_variable_sorted_seed17", "status": "pass", "reference_seconds": 12.881256395005039}
+{"case": "t32768_local_fixed_sorted_seed17", "status": "starting"}
+{"case": "t32768_local_fixed_sorted_seed17", "status": "pass", "reference_seconds": 1.7594086430035532}
+{"case": "t65536_sink_variable_unsorted_seed17", "status": "starting"}
+{"case": "t65536_sink_variable_unsorted_seed17", "status": "pass", "reference_seconds": 50.40339592800592}
+{"case": "t2048_uniform_fixed_sorted_seed41", "status": "starting"}
+{"case": "t2048_uniform_fixed_sorted_seed41", "status": "pass", "reference_seconds": 0.8128267739957664}
+{"case": "t2048_uniform_fixed_sorted_seed97", "status": "starting"}
+{"case": "t2048_uniform_fixed_sorted_seed97", "status": "pass", "reference_seconds": 0.8158746380067896}
+{"case": "t16384_uniform_variable_sorted_seed41", "status": "starting"}
+{"case": "t16384_uniform_variable_sorted_seed41", "status": "pass", "reference_seconds": 12.873805622002692}
+{"case": "t16384_uniform_variable_sorted_seed97", "status": "starting"}
+{"case": "t16384_uniform_variable_sorted_seed97", "status": "pass", "reference_seconds": 12.880350823004846}
+{"case": "t65536_sink_variable_unsorted_seed41", "status": "starting"}
+{"case": "t65536_sink_variable_unsorted_seed41", "status": "pass", "reference_seconds": 50.421629963006126}
+{"case": "t65536_sink_variable_unsorted_seed97", "status": "starting"}
+{"case": "t65536_sink_variable_unsorted_seed97", "status": "pass", "reference_seconds": 50.39903870499984}
+{"cases": 12, "classification": "EXACT_LENGTH_VALIDATED", "passed": 12}

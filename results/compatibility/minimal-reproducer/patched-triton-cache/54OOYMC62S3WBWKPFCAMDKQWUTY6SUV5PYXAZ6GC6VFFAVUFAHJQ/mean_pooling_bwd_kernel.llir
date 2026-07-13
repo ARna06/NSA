@@ -1,0 +1,110 @@
+; ModuleID = 'LLVMDialectModule'
+source_filename = "LLVMDialectModule"
+target datalayout = "e-p3:32:32-p4:32:32-p5:32:32-p6:32:32-p7:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64"
+
+; Function Attrs: nounwind
+define ptx_kernel void @mean_pooling_bwd_kernel(ptr addrspace(1) %0, ptr addrspace(1) %1, i32 %2, ptr addrspace(1) readnone captures(none) %3, ptr addrspace(1) readnone captures(none) %4) local_unnamed_addr #0 !dbg !4 {
+  %6 = tail call i32 @llvm.nvvm.read.ptx.sreg.ctaid.x(), !dbg !7
+  %7 = tail call i32 @llvm.nvvm.read.ptx.sreg.ctaid.y(), !dbg !8
+  %8 = tail call i32 @llvm.nvvm.read.ptx.sreg.ctaid.z(), !dbg !9
+  %9 = mul i32 %2, %8, !dbg !10
+  %10 = add i32 %9, %7, !dbg !11
+  %11 = sext i32 %9 to i64, !dbg !12
+  %12 = getelementptr bfloat, ptr addrspace(1) %1, i64 %11, !dbg !12
+  %13 = shl i32 %6, 6, !dbg !13
+  %14 = zext nneg i32 %7 to i64, !dbg !14
+  %15 = sext i32 %13 to i64, !dbg !14
+  %16 = sext i32 %10 to i64, !dbg !15
+  %17 = getelementptr bfloat, ptr addrspace(1) %0, i64 %16, !dbg !15
+  %18 = tail call i32 @llvm.nvvm.read.ptx.sreg.tid.x(), !dbg !16
+  %19 = and i32 %18, 31, !dbg !16
+  %20 = or disjoint i32 %19, 32, !dbg !16
+  %21 = zext nneg i32 %19 to i64, !dbg !16
+  %22 = zext nneg i32 %20 to i64, !dbg !16
+  %23 = or disjoint i64 %15, %21, !dbg !16
+  %24 = or disjoint i64 %22, %15, !dbg !16
+  %25 = getelementptr bfloat, ptr addrspace(1) %17, i64 %23, !dbg !16
+  %26 = getelementptr bfloat, ptr addrspace(1) %17, i64 %24, !dbg !16
+  %27 = icmp sgt i32 %13, -1, !dbg !16
+  %28 = icmp slt i64 %23, 1, !dbg !16
+  %29 = icmp slt i64 %24, 1, !dbg !16
+  %30 = and i1 %27, %28, !dbg !16
+  %31 = and i1 %27, %29, !dbg !16
+  %32 = tail call i16 asm sideeffect "mov.u16 $0, 0x0;\0A\09@$2 ld.global.b16 { $0 }, [ $1 + 0 ];", "=c,l,b"(ptr addrspace(1) %25, i1 %30) #3, !dbg !16
+  %33 = bitcast i16 %32 to bfloat, !dbg !16
+  %34 = tail call i16 asm sideeffect "mov.u16 $0, 0x0;\0A\09@$2 ld.global.b16 { $0 }, [ $1 + 0 ];", "=c,l,b"(ptr addrspace(1) %26, i1 %31) #3, !dbg !16
+  %35 = bitcast i16 %34 to bfloat, !dbg !16
+  %36 = fpext bfloat %33 to float, !dbg !17
+  %37 = fpext bfloat %35 to float, !dbg !17
+  %38 = sub i32 %2, %7, !dbg !18
+  %39 = tail call i32 @llvm.smin.i32(i32 %38, i32 1), !dbg !19
+  %40 = sitofp i32 %39 to float, !dbg !20
+  %41 = tail call float @llvm.nvvm.div.full(float %36, float %40), !dbg !21
+  %42 = tail call float @llvm.nvvm.div.full(float %37, float %40), !dbg !21
+  %43 = fptrunc float %41 to bfloat, !dbg !22
+  %44 = fptrunc float %42 to bfloat, !dbg !22
+  %45 = getelementptr bfloat, ptr addrspace(1) %12, i64 %23, !dbg !23
+  %46 = getelementptr bfloat, ptr addrspace(1) %45, i64 %14, !dbg !23
+  %47 = getelementptr bfloat, ptr addrspace(1) %12, i64 %24, !dbg !23
+  %48 = getelementptr bfloat, ptr addrspace(1) %47, i64 %14, !dbg !23
+  %49 = icmp slt i32 %7, %2, !dbg !23
+  %50 = and i1 %49, %30, !dbg !23
+  %51 = and i1 %49, %31, !dbg !23
+  %52 = bitcast bfloat %43 to i16, !dbg !23
+  tail call void asm sideeffect "@$2 st.global.b16 [ $1 + 0 ], { $0 };", "c,l,b"(i16 %52, ptr addrspace(1) %46, i1 %50) #3, !dbg !23
+  %53 = bitcast bfloat %44 to i16, !dbg !23
+  tail call void asm sideeffect "@$2 st.global.b16 [ $1 + 0 ], { $0 };", "c,l,b"(i16 %53, ptr addrspace(1) %48, i1 %51) #3, !dbg !23
+  ret void, !dbg !24
+}
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 2147483647) i32 @llvm.nvvm.read.ptx.sreg.ctaid.x() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 65535) i32 @llvm.nvvm.read.ptx.sreg.ctaid.y() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 65535) i32 @llvm.nvvm.read.ptx.sreg.ctaid.z() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 1024) i32 @llvm.nvvm.read.ptx.sreg.tid.x() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare i32 @llvm.smin.i32(i32, i32) #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind willreturn memory(none)
+declare float @llvm.nvvm.div.full(float, float) #2
+
+attributes #0 = { nounwind "nvvm.reqntid"="32" }
+attributes #1 = { mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none) }
+attributes #2 = { mustprogress nocallback nofree nosync nounwind willreturn memory(none) }
+attributes #3 = { nounwind }
+
+!llvm.dbg.cu = !{!0}
+!llvm.module.flags = !{!2, !3}
+
+!0 = distinct !DICompileUnit(language: DW_LANG_C, file: !1, producer: "triton", isOptimized: true, runtimeVersion: 0, emissionKind: LineTablesOnly)
+!1 = !DIFile(filename: "pooling.py", directory: "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/fla/ops/utils")
+!2 = !{i32 2, !"Debug Info Version", i32 3}
+!3 = !{i32 4, !"nvvm-reflect-ftz", i32 1}
+!4 = distinct !DISubprogram(name: "mean_pooling_bwd_kernel", linkageName: "mean_pooling_bwd_kernel", scope: !1, file: !1, line: 75, type: !5, scopeLine: 75, spFlags: DISPFlagDefinition | DISPFlagOptimized, unit: !0)
+!5 = !DISubroutineType(cc: DW_CC_normal, types: !6)
+!6 = !{}
+!7 = !DILocation(line: 88, column: 35, scope: !4)
+!8 = !DILocation(line: 88, column: 53, scope: !4)
+!9 = !DILocation(line: 88, column: 71, scope: !4)
+!10 = !DILocation(line: 98, column: 21, scope: !4)
+!11 = !DILocation(line: 98, column: 26, scope: !4)
+!12 = !DILocation(line: 101, column: 34, scope: !4)
+!13 = !DILocation(line: 101, column: 90, scope: !4)
+!14 = !DILocation(line: 101, column: 105, scope: !4)
+!15 = !DILocation(line: 102, column: 34, scope: !4)
+!16 = !DILocation(line: 104, column: 19, scope: !4)
+!17 = !DILocation(line: 104, column: 49, scope: !4)
+!18 = !DILocation(line: 106, column: 45, scope: !4)
+!19 = !DILocation(line: 106, column: 41, scope: !4)
+!20 = !DILocation(line: 106, column: 33, scope: !4)
+!21 = !DILocation(line: 106, column: 18, scope: !4)
+!22 = !DILocation(line: 107, column: 27, scope: !4)
+!23 = !DILocation(line: 107, column: 19, scope: !4)
+!24 = !DILocation(line: 107, column: 4, scope: !4)

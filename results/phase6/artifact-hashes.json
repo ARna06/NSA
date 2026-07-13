@@ -21,7 +21,8 @@
   "bundles": {
     "artifact/bundles/native-sparse-attention-135cf9a.bundle": "8275ea33e492ef04be5e6fed58c85244d6abc43118d32fad3df57a5b310d912d",
     "artifact/bundles/flash-linear-attention-1db7dea.bundle": "a564cc2a1fec3298969c11cebae775e30b8784bcbbfe0317b51d10013d72432f",
-    "results/phase6/release/nsa-a1-phase6-69b35d7.bundle": "3e9e4da3332394da62d541229f115494b02219db22f1fb9ab897aecf6ba1a68b"
+    "results/phase6/release/nsa-a1-phase6-69b35d7.bundle": "3e9e4da3332394da62d541229f115494b02219db22f1fb9ab897aecf6ba1a68b",
+    "results/phase6/release/nsa-a1-phase6-6bf9675.bundle": "397c166951ae83d298136db187238d0beffe3778c1d2858b3e572ad9937d77fc"
   },
   "phase5_oracle_payload": {
     "phase5/__init__.py": "46e192bda87593a702e04dab7a7c260f864f84984f3ce95675ec46e328c475ef",

@@ -1,0 +1,99 @@
+Phase 5B command-by-command reproduction log
+Working tree: /tmp/nsa-phase5b-reproduction
+Python overlay: /tmp/nsa-phase5b-venv
+Physical device: CUDA_VISIBLE_DEVICES=1
+
+01. Inspect frozen checkpoint and recorded protocol
+git branch --show-current
+git rev-parse HEAD
+git log --oneline --decorate -12
+git status --short
+sed -n '1,260p' results/phase4/milestone/freeze-manifest.md
+
+02. Create clean outer worktree
+git worktree add --detach /tmp/nsa-phase5b-reproduction e0f60b81d8fd175c218b9c645c2c4b3b331f0496
+
+03. Create exact nested NSA worktree
+git -C fla-native-sparse-attention worktree add --detach /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention 135cf9ab3aaa61e0b047679d51a79ecf714e8293
+
+04. Attempt the documented recursive initialization
+git -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention submodule update --init --recursive
+
+Result: the public remotes supplied default heads for two submodules because
+the recorded local compatibility commits are not advertised by those remotes.
+The mismatches were detected by `git submodule status` before installation.
+
+05. Restore exact parent gitlinks from the declared local repositories
+git -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flame fetch /home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flame b3c9e3004517b5b9e15a5defcda0f0e9292d7118
+git -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flame checkout --detach FETCH_HEAD
+git -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flash-linear-attention fetch /home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flash-linear-attention 1db7dea53b612c70f9389a5e0d1833e76fda1f2b
+git -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flash-linear-attention checkout --detach FETCH_HEAD
+git -c protocol.file.allow=always -C /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flame submodule update --init 3rdparty/lm-evaluation-harness 3rdparty/torchtitan
+
+06. Create isolated overlay while preserving the recorded binary stack
+/home/scdlds_abhikrana/miniconda3/envs/research/bin/python -m venv --system-site-packages /tmp/nsa-phase5b-venv
+/tmp/nsa-phase5b-venv/bin/python -m pip install --no-deps --no-build-isolation -e /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention
+
+07. Declare and copy the post-freeze Phase 5A verification payload
+mkdir -p /tmp/nsa-phase5b-reproduction/phase5
+cp phase5/__init__.py phase5/chunked_oracle.py phase5/test_chunked_oracle.py phase5/run_exact_length.py /tmp/nsa-phase5b-reproduction/phase5/
+
+08. Phase 1 correctness
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase1.run_correctness --output-dir /tmp/nsa-phase5b-output/phase1
+
+09. Compatibility independent oracle
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. /tmp/nsa-phase5b-venv/bin/python -m pytest -q compatibility/test_mean_pooling_reference.py -vv
+
+10. Compatibility seeded matrix
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m compatibility.run_mean_pooling_correctness --output /tmp/nsa-phase5b-output/compat-correctness.json
+
+11. Initial upstream-pooling invocation from the outer directory
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m pytest -q tests/ops/test_utils.py -k mean_pooling -ra
+
+Result: command-location error, `tests/ops/test_utils.py` not found. This was
+not an implementation or test failure. The corrected command follows.
+
+12. Correct upstream mean-pooling suite
+cd /tmp/nsa-phase5b-reproduction/fla-native-sparse-attention/3rdparty/flash-linear-attention
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m pytest -q tests/ops/test_utils.py -k mean_pooling -ra
+
+13. Phase 3 complete A1 correctness matrix
+cd /tmp/nsa-phase5b-reproduction
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase3.remediation.run_correctness --phase1-json /tmp/nsa-phase5b-output/phase1/correctness.json --output /tmp/nsa-phase5b-output/phase3-correctness.json
+
+14. Phase 3 focused and expected-failure tests
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m pytest -q phase3/a1/test_a1.py phase3/remediation/test_remediation.py phase1/test_expected_failures.py -rxX
+
+15. Dispatcher tests
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m pytest -q phase4/test_dispatcher.py -ra
+
+16. Chunked-oracle equivalence tests
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m pytest -q phase5/test_chunked_oracle.py -vv
+
+17. Full exact dispatched-length matrix
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase5.run_exact_length --json /tmp/nsa-phase5b-output/exact-length.json --csv /tmp/nsa-phase5b-output/exact-length.csv
+
+18. Frozen 64K workspace protocol
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase3.remediation.measure_memory --output /tmp/nsa-phase5b-output/workspace.csv
+
+19. Phase 3 timing repetition 1
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase3.remediation.counter_free_benchmark --output /tmp/nsa-phase5b-output/phase3-perf-run1.json
+
+20. Phase 3 timing repetition 2
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase3.remediation.counter_free_benchmark --output /tmp/nsa-phase5b-output/phase3-perf-run2.json
+
+21. Phase 3 timing repetition 3
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase3.remediation.counter_free_benchmark --output /tmp/nsa-phase5b-output/phase3-perf-run3.json
+
+22. Phase 4C end-to-end correctness
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase4.end_to_end correctness --output /tmp/nsa-phase5b-output/end-to-end-correctness.json
+
+23. Phase 4C end-to-end benchmark
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-phase5b-triton-cache /tmp/nsa-phase5b-venv/bin/python -m phase4.end_to_end benchmark --output /tmp/nsa-phase5b-output/end-to-end.json --csv /tmp/nsa-phase5b-output/end-to-end.csv --prediction /tmp/nsa-phase5b-output/amdahl-prediction.json --warmups 3 --repetitions 10 --calibration-repetitions 5
+
+24. Final source/status/device audit
+sha256sum phase1/selected_attention_reference.py phase3/a1/implementation.py phase3/remediation/implementation.py phase4/dispatcher.py fla-native-sparse-attention/native_sparse_attention/ops/parallel.py fla-native-sparse-attention/3rdparty/flash-linear-attention/fla/ops/utils/pooling.py
+git status --short --untracked-files=all
+git -C fla-native-sparse-attention status --short --untracked-files=all
+nvidia-smi --id=1 --query-gpu=index,name,uuid,memory.used,temperature.gpu,pstate,clocks.current.graphics,clocks.current.memory --format=csv
+nvidia-smi --query-compute-apps=gpu_uuid,pid,process_name,used_memory --format=csv,noheader

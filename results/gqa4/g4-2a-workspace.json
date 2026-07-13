@@ -1,0 +1,165 @@
+{
+  "definition": "explicit workspace is persistent reverse-map offsets plus query IDs; padding uses no global workspace",
+  "includes_map_construction_in_peak": true,
+  "measurements": [
+    {
+      "case": "target_short_t33",
+      "length": 33,
+      "measurement_protocol": "compile warm-up; synchronize; release warm outputs; empty cache; reset peak; one forward plus map construction plus backward; synchronize",
+      "samples": [
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 67537408,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 67963904,
+          "current_reserved_bytes": 69206016,
+          "explicit_workspace_bytes": 592,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 68084736,
+          "peak_allocated_increment_bytes": 547328,
+          "peak_reserved_bytes": 69206016,
+          "peak_reserved_increment_bytes": 0,
+          "repetition": 0,
+          "reverse_map_edges": 136
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 67537408,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 67963904,
+          "current_reserved_bytes": 69206016,
+          "explicit_workspace_bytes": 592,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 68084736,
+          "peak_allocated_increment_bytes": 547328,
+          "peak_reserved_bytes": 69206016,
+          "peak_reserved_increment_bytes": 0,
+          "repetition": 1,
+          "reverse_map_edges": 136
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 67537408,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 67963904,
+          "current_reserved_bytes": 69206016,
+          "explicit_workspace_bytes": 592,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 68084736,
+          "peak_allocated_increment_bytes": 547328,
+          "peak_reserved_bytes": 69206016,
+          "peak_reserved_increment_bytes": 0,
+          "repetition": 2,
+          "reverse_map_edges": 136
+        }
+      ],
+      "seed": 17
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "length": 99,
+      "measurement_protocol": "compile warm-up; synchronize; release warm outputs; empty cache; reset peak; one forward plus map construction plus backward; synchronize",
+      "samples": [
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 68430336,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 69708288,
+          "current_reserved_bytes": 71303168,
+          "explicit_workspace_bytes": 3188,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 70069760,
+          "peak_allocated_increment_bytes": 1639424,
+          "peak_reserved_bytes": 71303168,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 0,
+          "reverse_map_edges": 777
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 68430336,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 69708288,
+          "current_reserved_bytes": 71303168,
+          "explicit_workspace_bytes": 3188,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 70069760,
+          "peak_allocated_increment_bytes": 1639424,
+          "peak_reserved_bytes": 71303168,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 1,
+          "reverse_map_edges": 777
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 68430336,
+          "before_reserved_bytes": 69206016,
+          "current_allocated_bytes": 69708288,
+          "current_reserved_bytes": 71303168,
+          "explicit_workspace_bytes": 3188,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 70069760,
+          "peak_allocated_increment_bytes": 1639424,
+          "peak_reserved_bytes": 71303168,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 2,
+          "reverse_map_edges": 777
+        }
+      ],
+      "seed": 17
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "length": 193,
+      "measurement_protocol": "compile warm-up; synchronize; release warm outputs; empty cache; reset peak; one forward plus map construction plus backward; synchronize",
+      "samples": [
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 69684736,
+          "before_reserved_bytes": 90177536,
+          "current_allocated_bytes": 72174592,
+          "current_reserved_bytes": 92274688,
+          "explicit_workspace_bytes": 6020,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 72879104,
+          "peak_allocated_increment_bytes": 3194368,
+          "peak_reserved_bytes": 92274688,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 0,
+          "reverse_map_edges": 1485
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 69684736,
+          "before_reserved_bytes": 90177536,
+          "current_allocated_bytes": 72174592,
+          "current_reserved_bytes": 92274688,
+          "explicit_workspace_bytes": 6020,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 72879104,
+          "peak_allocated_increment_bytes": 3194368,
+          "peak_reserved_bytes": 92274688,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 1,
+          "reverse_map_edges": 1485
+        },
+        {
+          "all_outputs_finite": true,
+          "before_allocated_bytes": 69684736,
+          "before_reserved_bytes": 90177536,
+          "current_allocated_bytes": 72174592,
+          "current_reserved_bytes": 92274688,
+          "explicit_workspace_bytes": 6020,
+          "padding_workspace_bytes": 0,
+          "peak_allocated_bytes": 72879104,
+          "peak_allocated_increment_bytes": 3194368,
+          "peak_reserved_bytes": 92274688,
+          "peak_reserved_increment_bytes": 2097152,
+          "repetition": 2,
+          "reverse_map_edges": 1485
+        }
+      ],
+      "seed": 17
+    }
+  ]
+}

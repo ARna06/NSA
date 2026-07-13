@@ -1,0 +1,56 @@
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    360 bytes stack frame, 900 bytes spill stores, 632 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 360 bytes cumulative stack size
+ptxas info    : Compile time = 165.827 ms
+
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 254 registers, used 1 barriers
+ptxas info    : Compile time = 79.068 ms
+
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 43.996 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_preprocess' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_preprocess
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 15 registers, used 1 barriers
+ptxas info    : Compile time = 2.821 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_kernel_mask' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_kernel_mask
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 9 registers, used 0 barriers
+ptxas info    : Compile time = 2.870 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    4840 bytes stack frame, 12512 bytes spill stores, 11312 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 4840 bytes cumulative stack size
+ptxas info    : Compile time = 926.275 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    2208 bytes stack frame, 3908 bytes spill stores, 3700 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 2208 bytes cumulative stack size
+ptxas info    : Compile time = 279.495 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    168 bytes stack frame, 172 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 168 bytes cumulative stack size
+ptxas info    : Compile time = 128.129 ms
+

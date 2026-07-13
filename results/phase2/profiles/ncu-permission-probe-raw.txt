@@ -1,0 +1,5 @@
+$ CUDA_VISIBLE_DEVICES=0 ncu --set basic ... dK/dV diagnostic
+==PROF== Connected to process 154497 (/home/scdlds_abhikrana/miniconda3/envs/research/bin/python3.11)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+==PROF== Disconnected from process 154497
+exit_status=1

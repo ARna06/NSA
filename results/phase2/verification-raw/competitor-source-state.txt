@@ -1,0 +1,20 @@
+FLA
+bd67af59b90afa34b25f61d2922e612d10dba3bd
+FSA
+7ff144fd7ff485dc4220d439f31cc1708b64fef3
+ M fsa/ops/FSA_topk_sparse_attention.py
+diff --git a/fsa/ops/FSA_topk_sparse_attention.py b/fsa/ops/FSA_topk_sparse_attention.py
+index 9c63cdb..218dd6e 100644
+--- a/fsa/ops/FSA_topk_sparse_attention.py
++++ b/fsa/ops/FSA_topk_sparse_attention.py
+@@ -206,7 +206,7 @@ def reduce_kernel(
+     acc_o = tl.zeros((BLOCK_SIZE_D,), dtype=tl.float32)
+     acc_o += last_acc_o
+ 
+-    lse_ptrs = (lse_ptr + pid_q_j * stride_lse_n,)
++    lse_ptrs = lse_ptr + pid_q_j * stride_lse_n
+     # Load lse
+     lse = tl.load(lse_ptrs, mask=pid_q_j < total_len, other=float("-inf"))
+ 
+PATCH HASH
+bd4b7984ff973e788206e174134b5483f7c400583517af5ffdba51b1c2ecafdd  results/phase2/comparison/fsa-compatibility.patch

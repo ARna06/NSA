@@ -1,0 +1,55 @@
+$ grep RmProfilingAdminOnly /proc/driver/nvidia/params
+RmProfilingAdminOnly: 1
+
+$ stat profiler executables
+-rwxr-xr-x root:root /Datastorage/apps/codes/cuda-12.8/bin/nsys
+-rwxr-xr-x root:root /Datastorage/apps/codes/cuda-12.8/bin/ncu
+
+$ maximum absolute reproduction delta
+3.3348848786619367
+
+$ pre-state throttling summaries
+
+[results/phase2/profiling-setup/gpu-state/pre-t16k.txt]
+compute_processes=<none>
+summary=2026/07/11 15:31:44.185, 0, NVIDIA H100 NVL, P0, 33, 95.69, 1785, 2619, 0, 14
+        Idle                              : Not Active
+        Applications Clocks Setting       : Not Active
+        SW Power Cap                      : Not Active
+        HW Slowdown                       : Not Active
+            HW Thermal Slowdown           : Not Active
+            HW Power Brake Slowdown       : Not Active
+        SW Thermal Slowdown               : Not Active
+
+[results/phase2/profiling-setup/gpu-state/pre-t32k.txt]
+compute_processes=<none>
+summary=2026/07/11 15:31:58.986, 0, NVIDIA H100 NVL, P0, 35, 102.69, 1785, 2619, 0, 14
+        Idle                              : Not Active
+        Applications Clocks Setting       : Not Active
+        SW Power Cap                      : Not Active
+        HW Slowdown                       : Not Active
+            HW Thermal Slowdown           : Not Active
+            HW Power Brake Slowdown       : Not Active
+        SW Thermal Slowdown               : Not Active
+
+[results/phase2/profiling-setup/gpu-state/pre-t64k.txt]
+compute_processes=<none>
+summary=2026/07/11 15:32:18.213, 0, NVIDIA H100 NVL, P0, 38, 89.88, 1785, 2619, 0, 14
+        Idle                              : Active
+        Applications Clocks Setting       : Not Active
+        SW Power Cap                      : Not Active
+        HW Slowdown                       : Not Active
+            HW Thermal Slowdown           : Not Active
+            HW Power Brake Slowdown       : Not Active
+        SW Thermal Slowdown               : Not Active
+
+[results/phase2/profiling-setup/gpu-state/pre-t8k.txt]
+compute_processes=<none>
+summary=2026/07/11 15:31:35.680, 0, NVIDIA H100 NVL, P0, 31, 60.47, 345, 2619, 0, 14
+        Idle                              : Active
+        Applications Clocks Setting       : Not Active
+        SW Power Cap                      : Not Active
+        HW Slowdown                       : Not Active
+            HW Thermal Slowdown           : Not Active
+            HW Power Brake Slowdown       : Not Active
+        SW Thermal Slowdown               : Not Active

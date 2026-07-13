@@ -1,0 +1,324 @@
+{
+  "claim_classification": {
+    "contradicted": [
+      "atomic contention causes the baseline cliff",
+      "a length-triggered increase in selected-kernel static spills causes the cliff",
+      "thermal or hardware clock throttling causes the cliff",
+      "CPU launch gaps cause the cliff"
+    ],
+    "directly_measured": [
+      "dQ/dK-dV/preprocess launch durations and launch count/timeline",
+      "static selected-kernel registers, shared memory, ptxas spill allocation",
+      "no atom instruction in selected 64K dK/dV PTX",
+      "GPU clocks, temperature, power and slowdown flags",
+      "CPU submission, synchronization waits and inter-kernel GPU gaps",
+      "selection concentration statistics and timing sensitivity"
+    ],
+    "plausible_but_unverified": [
+      "achieved occupancy or active/eligible/issued warp levels",
+      "DRAM throughput and memory-transaction efficiency",
+      "L2 hit rate or locality contribution",
+      "tensor-core/SM utilization",
+      "warp stall distribution",
+      "runtime spill traffic volume"
+    ],
+    "supported_inference": [
+      "O(T^2/BS) reverse-mask scan is the primary dK/dV length cliff",
+      "sink-heavy concentration creates an owner-CTA/grid tail",
+      "compact reverse lists should remove scan-only iterations"
+    ]
+  },
+  "compile_resources": {
+    "atomic_instructions": 0,
+    "dk_dv_64k": {
+      "dynamic_shared_bytes": 61440,
+      "registers_per_thread": 255,
+      "spill_load_bytes": 164,
+      "spill_store_bytes": 172,
+      "stack_bytes": 168
+    },
+    "dk_dv_8k": {
+      "dynamic_shared_bytes": 61440,
+      "registers_per_thread": 255,
+      "spill_load_bytes": 164,
+      "spill_store_bytes": 172,
+      "stack_bytes": 168
+    },
+    "dq": {
+      "dynamic_shared_bytes": 61440,
+      "registers_per_thread": 242,
+      "spill_load_bytes": 0,
+      "spill_store_bytes": 0
+    },
+    "ptx_difference": "reverse-mask compile-time stride constants only"
+  },
+  "nsys_resources": [
+    {
+      "length": 8192,
+      "resource_variants": [
+        {
+          "dynamic_shared_bytes": 63488,
+          "instances": 8,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 51.848399,
+          "min_ms": 50.079509,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 65536,
+          "instances": 9,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 35.952357,
+          "min_ms": 34.505834,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 24,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 13.190035,
+          "min_ms": 11.520345,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 31,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 6.607049,
+          "min_ms": 6.597993,
+          "registers_per_thread": 242
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 36,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 14.289774,
+          "min_ms": 6.663433,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 16,
+          "instances": 9,
+          "kernel": "parallel_nsa_bwd_kernel_preprocess",
+          "max_ms": 0.348671,
+          "min_ms": 0.348222,
+          "registers_per_thread": 16
+        },
+        {
+          "dynamic_shared_bytes": 0,
+          "instances": 9,
+          "kernel": "parallel_nsa_kernel_mask",
+          "max_ms": 0.348671,
+          "min_ms": 0.348255,
+          "registers_per_thread": 16
+        }
+      ]
+    },
+    {
+      "length": 32768,
+      "resource_variants": [
+        {
+          "dynamic_shared_bytes": 63488,
+          "instances": 8,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 177.326612,
+          "min_ms": 167.018154,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 65536,
+          "instances": 8,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 111.025937,
+          "min_ms": 109.452597,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 16,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 63.037482,
+          "min_ms": 58.904814,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 18,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 27.529288,
+          "min_ms": 27.516465,
+          "registers_per_thread": 242
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 18,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 62.00617,
+          "min_ms": 27.944806,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 16,
+          "instances": 9,
+          "kernel": "parallel_nsa_bwd_kernel_preprocess",
+          "max_ms": 1.387515,
+          "min_ms": 1.38646,
+          "registers_per_thread": 16
+        },
+        {
+          "dynamic_shared_bytes": 0,
+          "instances": 9,
+          "kernel": "parallel_nsa_kernel_mask",
+          "max_ms": 1.387483,
+          "min_ms": 1.386716,
+          "registers_per_thread": 16
+        }
+      ]
+    },
+    {
+      "length": 65536,
+      "resource_variants": [
+        {
+          "dynamic_shared_bytes": 63488,
+          "instances": 8,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 361.366748,
+          "min_ms": 350.779942,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 65536,
+          "instances": 8,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 232.68216,
+          "min_ms": 227.783038,
+          "registers_per_thread": 168
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 16,
+          "kernel": "parallel_nsa_bwd_kernel_dkv",
+          "max_ms": 207.110345,
+          "min_ms": 205.590875,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 16,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 57.307823,
+          "min_ms": 57.280815,
+          "registers_per_thread": 242
+        },
+        {
+          "dynamic_shared_bytes": 61440,
+          "instances": 16,
+          "kernel": "parallel_nsa_bwd_kernel_dq",
+          "max_ms": 134.210521,
+          "min_ms": 58.2561,
+          "registers_per_thread": 255
+        },
+        {
+          "dynamic_shared_bytes": 16,
+          "instances": 9,
+          "kernel": "parallel_nsa_bwd_kernel_preprocess",
+          "max_ms": 2.772121,
+          "min_ms": 2.770683,
+          "registers_per_thread": 16
+        },
+        {
+          "dynamic_shared_bytes": 0,
+          "instances": 9,
+          "kernel": "parallel_nsa_kernel_mask",
+          "max_ms": 2.772568,
+          "min_ms": 2.77097,
+          "registers_per_thread": 16
+        }
+      ]
+    }
+  ],
+  "raw_report_readability": {
+    "ncu_error": "ERR_NVGPUCTRPERM / RmProfilingAdminOnly=1",
+    "ncu_reports": 0,
+    "original_nsys_reports": 3,
+    "successful_independent_reexports": 3
+  },
+  "telemetry": {
+    "active_slowdown_counts": {
+      "clocks_event_reasons.hw_slowdown": 0,
+      "clocks_event_reasons.hw_thermal_slowdown": 0,
+      "clocks_event_reasons.sw_thermal_slowdown": 0
+    },
+    "memory_clock_mhz": {
+      "max": 2619.0,
+      "min": 2619.0
+    },
+    "power_w": {
+      "max": 368.86,
+      "min": 60.28
+    },
+    "samples": 200,
+    "sm_clock_mhz": {
+      "max": 1785.0,
+      "median": 1785.0
+    },
+    "software_power_cap_active": 1,
+    "temperature_c": {
+      "max": 45.0,
+      "min": 30.0
+    }
+  },
+  "warmed_nsys": [
+    {
+      "cpu_submission_ms": 0.949586,
+      "gpu_span_ms_for_5_iterations": 102.258243,
+      "length": 8192,
+      "max_gpu_gap_us": 2.144,
+      "post_submission_synchronize_ms": 101.353067,
+      "stage_medians_ms": {
+        "block_mask": 0.348318,
+        "block_mask_zero_fill": 0.003168,
+        "delta_preprocess": 0.348287,
+        "dk_dv": 12.846325,
+        "dk_reduce": 0.024383,
+        "dq": 6.601546,
+        "dq_reduce": 0.329503
+      },
+      "total_gpu_gap_us": 55.040000000000006
+    },
+    {
+      "cpu_submission_ms": 1.085232,
+      "gpu_span_ms_for_5_iterations": 464.11863,
+      "length": 32768,
+      "max_gpu_gap_us": 2.048,
+      "post_submission_synchronize_ms": 463.118141,
+      "stage_medians_ms": {
+        "block_mask": 1.386876,
+        "block_mask_zero_fill": 0.02352,
+        "delta_preprocess": 1.386652,
+        "dk_dv": 61.0292,
+        "dk_reduce": 0.088864,
+        "dq": 27.51944,
+        "dq_reduce": 1.291804
+      },
+      "total_gpu_gap_us": 51.232
+    },
+    {
+      "cpu_submission_ms": 1.085214,
+      "gpu_span_ms_for_5_iterations": 1360.407558,
+      "length": 65536,
+      "max_gpu_gap_us": 2.24,
+      "post_submission_synchronize_ms": 1359.427776,
+      "stage_medians_ms": {
+        "block_mask": 2.771035,
+        "block_mask_zero_fill": 0.088447,
+        "delta_preprocess": 2.770843,
+        "dk_dv": 206.395673,
+        "dk_reduce": 0.171871,
+        "dq": 57.292271,
+        "dq_reduce": 2.603706
+      },
+      "total_gpu_gap_us": 57.216000000000015
+    }
+  ]
+}

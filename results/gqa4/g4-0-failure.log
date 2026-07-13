@@ -1,0 +1,107 @@
+COMMAND (run from /tmp/nsa-gqa4-g4-0):
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-triton-cache /tmp/nsa-gqa4-g4-0-venv/bin/python - <<'PY'
+import json
+import torch
+import triton
+from native_sparse_attention.ops.parallel import parallel_nsa_block_mask, parallel_nsa_bwd_preprocess, parallel_nsa_fwd
+from phase1.selected_attention_cases import make_block_selection
+from phase1.selected_attention_stages import launch_dkv
+
+torch.manual_seed(17)
+torch.cuda.manual_seed_all(17)
+B,T,H,HQ,K,V,BS,S = 1,193,4,16,192,128,64,16
+q = torch.randn((B,T,HQ,K), device="cuda", dtype=torch.bfloat16)
+k = torch.randn((B,T,H,K), device="cuda", dtype=torch.bfloat16)
+v = torch.randn((B,T,H,V), device="cuda", dtype=torch.bfloat16)
+do = torch.randn((B,T,HQ,V), device="cuda", dtype=torch.bfloat16)
+indices, counts = make_block_selection(batch=B, length=T, kv_heads=H,
+    block_size=BS, topk=S, pattern="sink", variable_counts=True,
+    unsorted=True, device="cuda", seed=17)
+scale = K ** -0.5
+print(json.dumps({"q":list(q.shape),"k":list(k.shape),"v":list(v.shape),
+    "do":list(do.shape),"indices":list(indices.shape),"counts":list(counts.shape),
+    "G":HQ//H,"BK":triton.next_power_of_2(K),"BV":128,"grid":[1,4,4]}))
+o, lse = parallel_nsa_fwd(q, k, v, indices, counts, BS, scale)
+delta = parallel_nsa_bwd_preprocess(o, do)
+block_mask = parallel_nsa_block_mask(indices, counts, None, BS)
+print(json.dumps({"forward":"pass","delta":list(delta.shape),
+    "block_mask":list(block_mask.shape),"launch":"dK/dV"}))
+launch_dkv(q, k, v, lse, delta, do, block_mask, BS, scale)
+torch.cuda.synchronize()
+PY
+
+EXPECTED SHAPES:
+q=[1,193,16,192] k=[1,193,4,192] v=[1,193,4,128] dO=[1,193,16,128]
+grid=(NV=1, NS=4, B*Hkv=4), constants G=4 BK=256 BV=128 BS=64
+
+STDOUT/STDERR:
+{"q": [1, 193, 16, 192], "k": [1, 193, 4, 192], "v": [1, 193, 4, 128], "do": [1, 193, 16, 128], "indices": [1, 193, 4, 16], "counts": [1, 193, 4], "G": 4, "BK": 256, "BV": 128, "grid": [1, 4, 4]}
+{"forward": "pass", "delta": [1, 193, 16], "block_mask": [1, 193, 4, 4], "launch": "dK/dV"}
+Traceback (most recent call last):
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/language/core.py", line 43, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/language/core.py", line 2054, in dot
+    res = _semantic.dot(input, other, acc, input_precision, max_num_imprecise_acc, out_dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/language/semantic.py", line 1528, in dot
+    assert lhs.shape[-2].value >= min_dot_size[0] and lhs.shape[-1].value >= min_dot_size[2] \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Input shapes should have M >= 1, N >= 1 and K >= 16
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 20, in <module>
+  File "/tmp/nsa-gqa4-g4-0/phase1/selected_attention_stages.py", line 40, in launch_dkv
+    parallel_nsa_bwd_kernel_dkv[(nv, num_blocks, batch * kv_heads)](
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/jit.py", line 370, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 459, in run
+    return self.fn.run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 240, in run
+    benchmark()
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 229, in benchmark
+    timings = {config: self._bench(*args, config=config, **kwargs) for config in pruned_configs}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 229, in <dictcomp>
+    timings = {config: self._bench(*args, config=config, **kwargs) for config in pruned_configs}
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 164, in _bench
+    return self.do_bench(kernel_call, quantiles=(0.5, 0.2, 0.8))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/testing.py", line 149, in do_bench
+    fn()
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 150, in kernel_call
+    self.fn.run(
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/jit.py", line 720, in run
+    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/jit.py", line 849, in _do_compile
+    kernel = self.compile(src, target=target, options=options.__dict__)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/compiler/compiler.py", line 304, in compile
+    module = src.make_ir(target, options, codegen_fns, module_map, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+triton.compiler.errors.CompilationError: at 70:20:
+            p_delta = delta + (bos + i) * HQ + i_h * G + tl.arange(0, G)
+            # [G, BV]
+            b_do = tl.load(p_do, boundary_check=(0, 1))
+            # [G]
+            b_lse = tl.load(p_lse)
+            b_delta = tl.load(p_delta)
+            # [BS, G]
+            b_s = tl.dot(b_k, tl.trans(b_q))
+            b_p = tl.exp(b_s - b_lse[None, :])
+            b_p = tl.where((i >= (i_s * BS + tl.arange(0, BS)))[:, None], b_p, 0)
+            # [BS, G] @ [G, BV] -> [BS, BV]
+            b_dv += tl.dot(b_p.to(b_do.dtype), b_do)
+                    ^
+Input shapes should have M >= 1, N >= 1 and K >= 16
+
+EXIT_STATUS=1

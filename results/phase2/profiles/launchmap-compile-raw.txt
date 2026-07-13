@@ -1,0 +1,78 @@
+$ TRITON_KERNEL_DUMP=1 TRITON_CACHE_DIR=... TRITON_DUMP_DIR=... CUDA_VISIBLE_DEVICES=0 conda run -n research python -m phase2.profile_target --length 2048 --stage backward_total --warmup 0 --iterations 1
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    360 bytes stack frame, 900 bytes spill stores, 632 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 360 bytes cumulative stack size
+ptxas info    : Compile time = 170.293 ms
+
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 254 registers, used 1 barriers
+ptxas info    : Compile time = 82.437 ms
+
+ptxas info    : 11 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_fwd_kernel' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_fwd_kernel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 45.405 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_preprocess' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_preprocess
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 15 registers, used 1 barriers
+ptxas info    : Compile time = 2.543 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_kernel_mask' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_kernel_mask
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 9 registers, used 0 barriers
+ptxas info    : Compile time = 2.798 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dq' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dq
+    1544 bytes stack frame, 2572 bytes spill stores, 2060 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 1544 bytes cumulative stack size
+ptxas info    : Compile time = 355.791 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dq' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dq
+    232 bytes stack frame, 240 bytes spill stores, 228 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 232 bytes cumulative stack size
+ptxas info    : Compile time = 126.372 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dq' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dq
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 242 registers, used 1 barriers
+ptxas info    : Compile time = 52.604 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    4840 bytes stack frame, 12512 bytes spill stores, 11312 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 4840 bytes cumulative stack size
+ptxas info    : Compile time = 922.528 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    2208 bytes stack frame, 3908 bytes spill stores, 3700 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 2208 bytes cumulative stack size
+ptxas info    : Compile time = 296.971 ms
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'parallel_nsa_bwd_kernel_dkv' for 'sm_90a'
+ptxas info    : Function properties for parallel_nsa_bwd_kernel_dkv
+    168 bytes stack frame, 172 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers, 168 bytes cumulative stack size
+ptxas info    : Compile time = 131.759 ms
+

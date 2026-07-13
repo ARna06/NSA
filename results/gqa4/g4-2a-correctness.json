@@ -1,0 +1,1806 @@
+{
+  "classification": "GQA4_CORRECT",
+  "contract": {
+    "Dqk": 192,
+    "Dv": 128,
+    "GQA": 4,
+    "Hkv": 4,
+    "Hq": 16,
+    "accumulation": "FP32",
+    "automatic_dispatch": false,
+    "batch": 1,
+    "block_sizes": [
+      32,
+      64
+    ],
+    "device": "H100 SM90",
+    "dtype": "BF16",
+    "topk": [
+      4,
+      8,
+      16
+    ],
+    "unique_active_valid_block_ids": true
+  },
+  "duplicate_full_target_rejection": {
+    "automatic_dispatch_enabled": false,
+    "exception": "ValueError",
+    "message": "GQA4 prototype requires unique active valid block IDs; duplicates must use fallback",
+    "status": "pass"
+  },
+  "environment": {
+    "capability": "9.0",
+    "cuda": "12.8",
+    "gpu": "NVIDIA H100 NVL",
+    "torch": "2.11.0+cu128"
+  },
+  "g4_1_cases_executed": 8,
+  "invalid_cuda_behavior_observed": false,
+  "rows": [
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "duplicates": false,
+      "elapsed_seconds": 0.13063985700136982,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.44321060180664,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 7.858065509935841e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.443211555480957,
+          "relative_l2_error": 1.310513937369251e-07,
+          "relative_rmse": 1.310514079477798e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.37403392791748,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.7014905097312294e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.37403392791748,
+          "relative_l2_error": 7.101479582161119e-08,
+          "relative_rmse": 7.101479582161119e-08,
+          "worst_error_location": [
+            0,
+            5,
+            1,
+            0
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 13.555213928222656,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.462407564962632e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 13.555214881896973,
+          "relative_l2_error": 1.1944644029426854e-07,
+          "relative_rmse": 1.1944644029426854e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 14.77263355255127,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 1.4055998690309934e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 14.77263355255127,
+          "relative_l2_error": 5.0062336498513105e-08,
+          "relative_rmse": 5.0062336498513105e-08,
+          "worst_error_location": [
+            0,
+            4,
+            2,
+            7
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": null,
+      "seed": 17,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": false
+    },
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "duplicates": false,
+      "elapsed_seconds": 0.047641824014135636,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.354225158691406,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 1.3720915376325138e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.354224681854248,
+          "relative_l2_error": 1.41580827062171e-07,
+          "relative_rmse": 1.41580827062171e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            15
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.53814697265625,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 2.6819718186743557e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.53814697265625,
+          "relative_l2_error": 1.0341556588855383e-07,
+          "relative_rmse": 1.0341555878312647e-07,
+          "worst_error_location": [
+            0,
+            6,
+            0,
+            3
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.135645866394043,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 3.622912799983169e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.135644912719727,
+          "relative_l2_error": 8.542230034436216e-08,
+          "relative_rmse": 8.54222932389348e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.369379997253418,
+          "max_absolute_error": 3.5762786865234375e-07,
+          "max_relative_error": 2.2397521206585225e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.369379043579102,
+          "relative_l2_error": 6.612792446958338e-08,
+          "relative_rmse": 6.612792446958338e-08,
+          "worst_error_location": [
+            0,
+            8,
+            2,
+            1
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": null,
+      "seed": 41,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": false
+    },
+    {
+      "case": "diagnostic_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "oracle_diagnostic_outside_fixed_shape",
+      "duplicates": false,
+      "elapsed_seconds": 0.046840761991916224,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.470325469970703,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 5.261517344479216e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.470324993133545,
+          "relative_l2_error": 1.1073389316607063e-07,
+          "relative_rmse": 1.1073390027149799e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            5
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.367730140686035,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 0.00010587612632662058,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.367730140686035,
+          "relative_l2_error": 7.550337954853603e-08,
+          "relative_rmse": 7.550338665396339e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.169153213500977,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.2554019122035243e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.169153213500977,
+          "relative_l2_error": 9.486841889838615e-08,
+          "relative_rmse": 9.486842600381351e-08,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.49997329711914,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.504106871332624e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.49997329711914,
+          "relative_l2_error": 5.8557283466598165e-08,
+          "relative_rmse": 5.855727636117081e-08,
+          "worst_error_location": [
+            0,
+            4,
+            0,
+            10
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": null,
+      "seed": 97,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": false
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 1.0041939160000766,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 78.026611328125,
+          "max_absolute_error": 0.014564990997314453,
+          "max_relative_error": 15.776638984680176,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 78.02099609375,
+          "relative_l2_error": 0.0033531186636537313,
+          "relative_rmse": 0.003353118896484375,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            63
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 76.51193237304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 76.51011657714844,
+          "relative_l2_error": 0.0029616854153573513,
+          "relative_rmse": 0.002961685648187995,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.9277572631836,
+          "max_absolute_error": 0.02800750732421875,
+          "max_relative_error": 13.388758659362793,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.93859100341797,
+          "relative_l2_error": 0.002438702154904604,
+          "relative_rmse": 0.002438702154904604,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            46
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.59004211425781,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 63.140647888183594,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.58951568603516,
+          "relative_l2_error": 0.0021016113460063934,
+          "relative_rmse": 0.0021016113460063934,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": {
+        "edge_count": 136,
+        "persistent_bytes": 592,
+        "validated": true
+      },
+      "seed": 17,
+      "status": "pass",
+      "unsorted": false,
+      "variable_counts": false
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.004114460010896437,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 82.41018676757812,
+          "max_absolute_error": 0.01862621307373047,
+          "max_relative_error": 235.03309631347656,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 82.41305541992188,
+          "relative_l2_error": 0.0033653154969215393,
+          "relative_rmse": 0.0033653154969215393,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            108
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 81.79568481445312,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 81.80645751953125,
+          "relative_l2_error": 0.00293968478217721,
+          "relative_rmse": 0.002939684549346566,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.48688507080078,
+          "max_absolute_error": 0.02235698699951172,
+          "max_relative_error": 18.68617820739746,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.45993041992188,
+          "relative_l2_error": 0.002519570291042328,
+          "relative_rmse": 0.0025195705238729715,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            62
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 114.2164077758789,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 114.21766662597656,
+          "relative_l2_error": 0.0021111182868480682,
+          "relative_rmse": 0.0021111182868480682,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": {
+        "edge_count": 136,
+        "persistent_bytes": 592,
+        "validated": true
+      },
+      "seed": 41,
+      "status": "pass",
+      "unsorted": false,
+      "variable_counts": false
+    },
+    {
+      "case": "target_short_t33",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.004010978998849168,
+      "length": 33,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.20259094238281,
+          "max_absolute_error": 0.015507936477661133,
+          "max_relative_error": 74.70441436767578,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.1865005493164,
+          "relative_l2_error": 0.0033310665749013424,
+          "relative_rmse": 0.0033310663420706987,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            24
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 80.80986785888672,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 122.3059310913086,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 80.79385375976562,
+          "relative_l2_error": 0.002936900593340397,
+          "relative_rmse": 0.0029369003605097532,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 116.38856506347656,
+          "max_absolute_error": 0.023529052734375,
+          "max_relative_error": 9.837135314941406,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 116.38719177246094,
+          "relative_l2_error": 0.0025275018997490406,
+          "relative_rmse": 0.0025275018997490406,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            82
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 113.22333526611328,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 43.412418365478516,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 113.2259521484375,
+          "relative_l2_error": 0.0021596357692033052,
+          "relative_rmse": 0.0021596357692033052,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": {
+        "edge_count": 136,
+        "persistent_bytes": 592,
+        "validated": true
+      },
+      "seed": 97,
+      "status": "pass",
+      "unsorted": false,
+      "variable_counts": false
+    },
+    {
+      "case": "target_boundary_t64",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.2033501740079373,
+      "length": 64,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 93.67930603027344,
+          "max_absolute_error": 0.013395071029663086,
+          "max_relative_error": 20.511829376220703,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 93.67035675048828,
+          "relative_l2_error": 0.0033535428810864687,
+          "relative_rmse": 0.003353543346747756,
+          "worst_error_location": [
+            0,
+            3,
+            3,
+            186
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 92.64149475097656,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 92.634765625,
+          "relative_l2_error": 0.0029320591129362583,
+          "relative_rmse": 0.0029320591129362583,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.39077758789062,
+          "max_absolute_error": 0.02767801284790039,
+          "max_relative_error": 161.40859985351562,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.4003448486328,
+          "relative_l2_error": 0.0025418875738978386,
+          "relative_rmse": 0.002541887341067195,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            113
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 130.1821746826172,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 92.42857360839844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 130.17941284179688,
+          "relative_l2_error": 0.002194714266806841,
+          "relative_rmse": 0.002194714266806841,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "partial_causal_block": false,
+      "pattern": "local",
+      "reverse_map": {
+        "edge_count": 384,
+        "persistent_bytes": 1584,
+        "validated": true
+      },
+      "seed": 17,
+      "status": "pass",
+      "unsorted": false,
+      "variable_counts": false
+    },
+    {
+      "case": "target_partial_t65_unsorted",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.34102869300113525,
+      "length": 65,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.8412094116211,
+          "max_absolute_error": 0.014423131942749023,
+          "max_relative_error": 182.21348571777344,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.83446502685547,
+          "relative_l2_error": 0.0033057730179280043,
+          "relative_rmse": 0.003305773250758648,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            81
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 97.84675598144531,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 97.85371398925781,
+          "relative_l2_error": 0.002897559432312846,
+          "relative_rmse": 0.002897559432312846,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 129.9729766845703,
+          "max_absolute_error": 0.022342681884765625,
+          "max_relative_error": 384.7693786621094,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 129.95758056640625,
+          "relative_l2_error": 0.002602432621642947,
+          "relative_rmse": 0.002602432621642947,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            104
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 128.11676025390625,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 128.11911010742188,
+          "relative_l2_error": 0.0022091143764555454,
+          "relative_rmse": 0.0022091143764555454,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "local",
+      "reverse_map": {
+        "edge_count": 396,
+        "persistent_bytes": 1648,
+        "validated": true
+      },
+      "seed": 41,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": false
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.71580292400904,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 104.53165435791016,
+          "max_absolute_error": 0.01540994644165039,
+          "max_relative_error": 39.095863342285156,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 104.5208969116211,
+          "relative_l2_error": 0.0033104638569056988,
+          "relative_rmse": 0.0033104638569056988,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            171
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 103.4325180053711,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.7491455078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 103.42538452148438,
+          "relative_l2_error": 0.002897573634982109,
+          "relative_rmse": 0.002897573634982109,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 140.67771911621094,
+          "max_absolute_error": 0.031096458435058594,
+          "max_relative_error": 28.012996673583984,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 140.67596435546875,
+          "relative_l2_error": 0.0025380654260516167,
+          "relative_rmse": 0.002538065891712904,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            46
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 139.79701232910156,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 103.96980285644531,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 139.79412841796875,
+          "relative_l2_error": 0.0022485775407403708,
+          "relative_rmse": 0.002248577307909727,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 777,
+        "persistent_bytes": 3188,
+        "validated": true
+      },
+      "seed": 17,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.004906749993097037,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.00259399414062,
+          "max_absolute_error": 0.016164779663085938,
+          "max_relative_error": 115.39960479736328,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.00614166259766,
+          "relative_l2_error": 0.003326882142573595,
+          "relative_rmse": 0.003326882142573595,
+          "worst_error_location": [
+            0,
+            3,
+            1,
+            62
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.2530517578125,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.262451171875,
+          "relative_l2_error": 0.002891046926379204,
+          "relative_rmse": 0.00289104669354856,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 138.9429473876953,
+          "max_absolute_error": 0.02250194549560547,
+          "max_relative_error": 498.6697692871094,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 138.9313507080078,
+          "relative_l2_error": 0.002629166468977928,
+          "relative_rmse": 0.002629166468977928,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            34
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.5181427001953,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.52059936523438,
+          "relative_l2_error": 0.00226556695997715,
+          "relative_rmse": 0.00226556695997715,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 777,
+        "persistent_bytes": 3188,
+        "validated": true
+      },
+      "seed": 41,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "target_variable_t99_sink",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.004746807011542842,
+      "length": 99,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.52197265625,
+          "max_absolute_error": 0.018993616104125977,
+          "max_relative_error": 133.85789489746094,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.50506591796875,
+          "relative_l2_error": 0.0033065734896808863,
+          "relative_rmse": 0.0033065732568502426,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            24
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 108.5378646850586,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 181.62371826171875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 108.52703094482422,
+          "relative_l2_error": 0.0028908930253237486,
+          "relative_rmse": 0.0028908932581543922,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 139.23696899414062,
+          "max_absolute_error": 0.029188156127929688,
+          "max_relative_error": 27.212440490722656,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 139.227783203125,
+          "relative_l2_error": 0.0026226332411170006,
+          "relative_rmse": 0.0026226334739476442,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            75
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 137.1837921142578,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 90.82608795166016,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 137.18565368652344,
+          "relative_l2_error": 0.002288650721311569,
+          "relative_rmse": 0.002288650721311569,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 777,
+        "persistent_bytes": 3188,
+        "validated": true
+      },
+      "seed": 97,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "target_partial_t131",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 4.127417027004412,
+      "length": 131,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 111.92889404296875,
+          "max_absolute_error": 0.014238834381103516,
+          "max_relative_error": 384.4664611816406,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 111.91792297363281,
+          "relative_l2_error": 0.003331972286105156,
+          "relative_rmse": 0.0033319725189357996,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            63
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 110.77755737304688,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1655.6044921875,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 110.77079772949219,
+          "relative_l2_error": 0.0029106545262038708,
+          "relative_rmse": 0.002910654293373227,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.3108367919922,
+          "max_absolute_error": 0.02726602554321289,
+          "max_relative_error": 465.59259033203125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.3184356689453,
+          "relative_l2_error": 0.0025191481690853834,
+          "relative_rmse": 0.0025191481690853834,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            113
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.80711364746094,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 175.48663330078125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.80349731445312,
+          "relative_l2_error": 0.0022268365137279034,
+          "relative_rmse": 0.0022268365137279034,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "uniform",
+      "reverse_map": {
+        "edge_count": 766,
+        "persistent_bytes": 3128,
+        "validated": true
+      },
+      "seed": 17,
+      "status": "pass",
+      "unsorted": false,
+      "variable_counts": true
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 1.1343362760089803,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 120.15054321289062,
+          "max_absolute_error": 0.015491724014282227,
+          "max_relative_error": 805.5427856445312,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 120.1417007446289,
+          "relative_l2_error": 0.0033172410912811756,
+          "relative_rmse": 0.0033172413241118193,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            171
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 118.833740234375,
+          "max_absolute_error": 0.008662223815917969,
+          "max_relative_error": 1487.730224609375,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 118.82748413085938,
+          "relative_l2_error": 0.002883867360651493,
+          "relative_rmse": 0.0028838671278208494,
+          "worst_error_location": [
+            0,
+            4,
+            14,
+            136
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 153.88577270507812,
+          "max_absolute_error": 0.038967132568359375,
+          "max_relative_error": 1632.2061767578125,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 153.89352416992188,
+          "relative_l2_error": 0.0025898758322000504,
+          "relative_rmse": 0.0025898755993694067,
+          "worst_error_location": [
+            0,
+            0,
+            2,
+            105
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.89248657226562,
+          "max_absolute_error": 0.010431289672851562,
+          "max_relative_error": 187.8000030517578,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.88919067382812,
+          "relative_l2_error": 0.00231813732534647,
+          "relative_rmse": 0.00231813732534647,
+          "worst_error_location": [
+            0,
+            5,
+            0,
+            30
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 1485,
+        "persistent_bytes": 6020,
+        "validated": true
+      },
+      "seed": 17,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.012093947996618226,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 122.84932708740234,
+          "max_absolute_error": 0.017811059951782227,
+          "max_relative_error": 521.084228515625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 122.85148620605469,
+          "relative_l2_error": 0.003316126298159361,
+          "relative_rmse": 0.0033161260653287172,
+          "worst_error_location": [
+            0,
+            0,
+            1,
+            108
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 122.745849609375,
+          "max_absolute_error": 0.009842157363891602,
+          "max_relative_error": 376.33843994140625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 122.75248718261719,
+          "relative_l2_error": 0.002880245912820101,
+          "relative_rmse": 0.002880245912820101,
+          "worst_error_location": [
+            0,
+            6,
+            11,
+            100
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.15887451171875,
+          "max_absolute_error": 0.02294635772705078,
+          "max_relative_error": 69.64802551269531,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.14993286132812,
+          "relative_l2_error": 0.0026578709948807955,
+          "relative_rmse": 0.0026578709948807955,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            94
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.7113037109375,
+          "max_absolute_error": 0.008848905563354492,
+          "max_relative_error": 400.9878845214844,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.71322631835938,
+          "relative_l2_error": 0.002336362609639764,
+          "relative_rmse": 0.00233636237680912,
+          "worst_error_location": [
+            0,
+            1,
+            6,
+            88
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 1485,
+        "persistent_bytes": 6020,
+        "validated": true
+      },
+      "seed": 41,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "target_failure_shape_t193",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "prototype",
+      "duplicates": false,
+      "elapsed_seconds": 0.011857218007207848,
+      "length": 193,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 123.47482299804688,
+          "max_absolute_error": 0.014319896697998047,
+          "max_relative_error": 775.677978515625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 123.46187591552734,
+          "relative_l2_error": 0.0033060703426599503,
+          "relative_rmse": 0.003306070575490594,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            124
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 123.67361450195312,
+          "max_absolute_error": 0.00983738899230957,
+          "max_relative_error": 550.027587890625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 123.66584014892578,
+          "relative_l2_error": 0.002886344911530614,
+          "relative_rmse": 0.002886344911530614,
+          "worst_error_location": [
+            0,
+            1,
+            4,
+            92
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 151.9296112060547,
+          "max_absolute_error": 0.03506946563720703,
+          "max_relative_error": 272.4345397949219,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 151.9166717529297,
+          "relative_l2_error": 0.0026492681354284286,
+          "relative_rmse": 0.002649267902597785,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            117
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 149.7011260986328,
+          "max_absolute_error": 0.011491775512695312,
+          "max_relative_error": 549.7587890625,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 149.70254516601562,
+          "relative_l2_error": 0.0023645644541829824,
+          "relative_rmse": 0.002364564221352339,
+          "worst_error_location": [
+            0,
+            1,
+            2,
+            17
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": {
+        "edge_count": 1485,
+        "persistent_bytes": 6020,
+        "validated": true
+      },
+      "seed": 97,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "fallback_duplicate",
+      "duplicates": true,
+      "elapsed_seconds": 0.06582702299056109,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 8.536345481872559,
+          "max_absolute_error": 7.152557373046875e-07,
+          "max_relative_error": 5.002118996344507e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 8.536345481872559,
+          "relative_l2_error": 2.0236819864294375e-07,
+          "relative_rmse": 2.0236821285379847e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 9.75719928741455,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 2.0616431356756948e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 9.75719928741455,
+          "relative_l2_error": 6.999508883609451e-08,
+          "relative_rmse": 6.999508173066715e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            11
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.18858814239502,
+          "max_absolute_error": 1.9073486328125e-06,
+          "max_relative_error": 6.259134352148976e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.18858814239502,
+          "relative_l2_error": 1.9924361538414814e-07,
+          "relative_rmse": 1.9924360117329343e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 15.943158149719238,
+          "max_absolute_error": 2.384185791015625e-07,
+          "max_relative_error": 1.3748714081884827e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 15.943158149719238,
+          "relative_l2_error": 5.091802890433428e-08,
+          "relative_rmse": 5.09180253516206e-08,
+          "worst_error_location": [
+            0,
+            1,
+            3,
+            0
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": null,
+      "seed": 17,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "fallback_duplicate",
+      "duplicates": true,
+      "elapsed_seconds": 0.06550068699289113,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.9455437660217285,
+          "max_absolute_error": 4.76837158203125e-07,
+          "max_relative_error": 1.0599876986816525e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.9455437660217285,
+          "relative_l2_error": 2.19235062104417e-07,
+          "relative_rmse": 2.1923507631527173e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 5.60230016708374,
+          "max_absolute_error": 2.086162567138672e-07,
+          "max_relative_error": 8.509466169925872e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 5.602299690246582,
+          "relative_l2_error": 8.819981900387575e-08,
+          "relative_rmse": 8.81998261093031e-08,
+          "worst_error_location": [
+            0,
+            2,
+            1,
+            5
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.614871978759766,
+          "max_absolute_error": 5.960464477539062e-07,
+          "max_relative_error": 1.0265704077028204e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.614871978759766,
+          "relative_l2_error": 1.285718411736525e-07,
+          "relative_rmse": 1.285718411736525e-07,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            4
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 11.84929084777832,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.2067044963259832e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 11.84929084777832,
+          "relative_l2_error": 4.899867178664863e-08,
+          "relative_rmse": 4.899867178664863e-08,
+          "worst_error_location": [
+            0,
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": null,
+      "seed": 41,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    },
+    {
+      "case": "duplicate_multiset_t9",
+      "component_status": {
+        "dk": "pass",
+        "dq": "pass",
+        "dv": "pass",
+        "output": "pass"
+      },
+      "cuda_synchronize_completed": true,
+      "disposition": "fallback_duplicate",
+      "duplicates": true,
+      "elapsed_seconds": 0.06550077999418136,
+      "length": 9,
+      "metrics": {
+        "dk": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.127787113189697,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.1087258573970757e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.127786636352539,
+          "relative_l2_error": 2.3348097499820142e-07,
+          "relative_rmse": 2.3348098920905613e-07,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        "dq": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 6.398577690124512,
+          "max_absolute_error": 1.1920928955078125e-07,
+          "max_relative_error": 1.1464564522611909e-05,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 6.398577690124512,
+          "relative_l2_error": 6.117469553146293e-08,
+          "relative_rmse": 6.117469553146293e-08,
+          "worst_error_location": [
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        "dv": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.31536865234375,
+          "max_absolute_error": 9.5367431640625e-07,
+          "max_relative_error": 2.233633495052345e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.31536865234375,
+          "relative_l2_error": 1.4825414496044687e-07,
+          "relative_rmse": 1.4825415917130158e-07,
+          "worst_error_location": [
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "output": {
+          "actual_inf_count": 0,
+          "actual_nan_count": 0,
+          "actual_norm": 12.753774642944336,
+          "max_absolute_error": 1.7881393432617188e-07,
+          "max_relative_error": 3.822527560259914e-06,
+          "reference_inf_count": 0,
+          "reference_nan_count": 0,
+          "reference_norm": 12.753774642944336,
+          "relative_l2_error": 4.090928840128072e-08,
+          "relative_rmse": 4.090928484856704e-08,
+          "worst_error_location": [
+            0,
+            2,
+            0,
+            10
+          ]
+        }
+      },
+      "partial_causal_block": true,
+      "pattern": "sink",
+      "reverse_map": null,
+      "seed": 97,
+      "status": "pass",
+      "unsorted": true,
+      "variable_counts": true
+    }
+  ],
+  "seeded_runs": 18,
+  "thresholds_unchanged_from_phase1": {
+    "dk": 0.02,
+    "dq": 0.02,
+    "dv": 0.02,
+    "output": 0.015
+  }
+}

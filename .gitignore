@@ -4,3 +4,14 @@
 *.ptx
 *.cubin
 *.fatbin
+.vscode
+.pytest_cache
+# Local profiler output; keep machine-readable summaries visible.
+results/phase2/profiles/*.nsys-rep
+results/phase2/profiles/*.ncu-rep
+results/phase2/profiles/*.sqlite
+results/phase2/profiles/triton-cache*/
+results/phase2/profiles/triton-dump*/
+
+# Third-party Phase 2C source checkouts are recorded by commit in results.
+third_party/

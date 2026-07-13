@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/home/scdlds_abhikrana/project-files/NSA/results/phase2/verification-raw/verification_benchmark.py", line 137, in <module>
+    main()
+  File "/home/scdlds_abhikrana/project-files/NSA/results/phase2/verification-raw/verification_benchmark.py", line 87, in main
+    warm = benchmark_case(replace(case, warmup=1, repeats=1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/project-files/NSA/phase1/benchmark_selected_backward.py", line 113, in benchmark_case
+    block_mask = parallel_nsa_block_mask(indices, counts, None, case.block_size)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/native_sparse_attention/ops/parallel.py", line 1120, in parallel_nsa_block_mask
+    parallel_nsa_kernel_mask[(T, B, H*S)](
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/jit.py", line 370, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/autotuner.py", line 459, in run
+    return self.fn.run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/runtime/jit.py", line 743, in run
+    launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/compiler/compiler.py", line 482, in launch_metadata
+    self._init_handles()
+  File "/home/scdlds_abhikrana/miniconda3/envs/research/lib/python3.11/site-packages/triton/compiler/compiler.py", line 465, in _init_handles
+    self.module, self.function, self.n_regs, self.n_spills, self.n_max_threads = driver.active.utils.load_binary(
+                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Triton Error [CUDA]: an illegal memory access was encountered
+ERROR conda.cli.main_run:execute(148): `conda run python results/phase2/verification-raw/verification_benchmark.py` failed. (See above for error)
+
+exit_status=1

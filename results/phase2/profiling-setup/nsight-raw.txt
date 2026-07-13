@@ -1,0 +1,15 @@
+$ command -v nsys; command -v ncu (default PATH)
+nsys: not found on default PATH
+ncu: not found on default PATH
+
+$ module load cuda-12.8; command -v nsys/ncu
+/Datastorage/apps/codes/cuda-12.8/bin/nsys
+/Datastorage/apps/codes/cuda-12.8/bin/ncu
+
+$ nsys --version
+NVIDIA Nsight Systems version 2024.6.2.225-246235244400v0
+
+$ ncu --version
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)

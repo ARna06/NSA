@@ -1,0 +1,1 @@
+{'status': 'ENVIRONMENT_VERIFIED', 'platform': 'Linux-4.18.0-513.5.1.el8_9.x86_64-x86_64-with-glibc2.28', 'python': '3.11.15', 'torch': '2.11.0+cu128', 'triton': '3.6.0', 'torch_cuda': '12.8', 'transformers': '4.48.3', 'datasets': '5.0.0', 'einops': '0.8.2', 'ninja': '1.13.0', 'pytest': '9.1.1', 'driver': '570.124.06', 'gpu': 'NVIDIA H100 NVL', 'capability': (9, 0)}

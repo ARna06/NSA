@@ -1,0 +1,73 @@
+$ nsys status -e
+Timestamp counter supported: Yes
+
+CPU Profiling Environment Check
+Root privilege: disabled
+Linux Kernel Paranoid Level = 2
+Linux Distribution = rocky
+Linux Kernel Version = 4.18.0-513.5.1.el8_9.x86_64: OK
+Linux perf_event_open syscall available: OK
+Sampling trigger event available: OK
+Intel(c) Last Branch Record support: Available
+CPU Profiling Environment (process-tree): OK
+CPU Profiling Environment (system-wide): Fail
+
+See the product documentation at https://docs.nvidia.com/nsight-systems for more information,
+including information on how to set the Linux Kernel Paranoid Level.
+
+$ ncu --list-sets
+---------- --------------------------------------------------------------------------- ------- -----------------
+Identifier Sections                                                                    Enabled Estimated Metrics
+---------- --------------------------------------------------------------------------- ------- -----------------
+basic      LaunchStats, Occupancy, SpeedOfLight, WorkloadDistribution                  yes     190              
+detailed   ComputeWorkloadAnalysis, LaunchStats, MemoryWorkloadAnalysis, MemoryWorkloa no      557              
+           dAnalysis_Chart, Occupancy, SourceCounters, SpeedOfLight, SpeedOfLight_Roof                          
+           lineChart, WorkloadDistribution                                                                      
+full       ComputeWorkloadAnalysis, InstructionStats, LaunchStats, MemoryWorkloadAnaly no      5895             
+           sis, MemoryWorkloadAnalysis_Chart, MemoryWorkloadAnalysis_Tables, NumaAffin                          
+           ity, Nvlink_Tables, Nvlink_Topology, Occupancy, PmSampling, SchedulerStats,                          
+            SourceCounters, SpeedOfLight, SpeedOfLight_HierarchicalDoubleRooflineChart                          
+           , SpeedOfLight_HierarchicalHalfRooflineChart, SpeedOfLight_HierarchicalSing                          
+           leRooflineChart, SpeedOfLight_HierarchicalTensorRooflineChart, SpeedOfLight                          
+           _RooflineChart, WarpStateStats, WorkloadDistribution                                                 
+nvlink     Nvlink, Nvlink_Tables, Nvlink_Topology                                      no      52               
+pmsampling PmSampling, PmSampling_WarpStates                                           no      186              
+roofline   SpeedOfLight, SpeedOfLight_HierarchicalDoubleRooflineChart, SpeedOfLight_Hi no      5260             
+           erarchicalHalfRooflineChart, SpeedOfLight_HierarchicalSingleRooflineChart,                           
+           SpeedOfLight_HierarchicalTensorRooflineChart, SpeedOfLight_RooflineChart, W                          
+           orkloadDistribution                                                                                  
+
+$ nsys profile --help (selected options)
+	--cpuctxsw=
+	   For example, if --sample=process-tree, then --cpuctxsw=process-tree.
+	   If --sample=none and a target application is launched, the default is 'process-tree',
+	--cuda-memory-usage=
+	-f, --force-overwrite=
+	   Note that this switch is applicable only when --trace=mpi is specified.
+	   Note that both switches are applicable only when --trace=nvtx is specified.
+	-o, --output=
+	   Note that this switch is applicable only when --trace=opengl is specified.
+	-s, --sample=
+	-t, --trace=
+	   Note that this switch is applicable only when --trace=vulkan is specified.
+
+$ ncu --help (selected options)
+  --target-processes arg (=all)         Select the processes you want to profile:
+  --target-processes-filter arg         Set the comma separated expressions to filter which processes are profiled.
+  --kill arg (=0)                       Terminate the target application when the requested --launch-count was 
+  --set arg                             Identifier of section set to collect. If not specified, the basic set is 
+  --section-folder arg                  Search path for section files. Not recursive.
+  --section-folder-recursive arg        Search path for section files. Recursive.
+  --section-folder-restore              Restore stock files to the default section folder or the folder specified by 
+                                        --section-folder.
+                                                              for this mode are --launch-count and --launch-skip.
+                                        --kernel-name-base).
+  -k [ --kernel-name ] arg              Filter the kernel in one of the following ways:
+  --kernel-name-base arg (=function)    Set the basis for --kernel-name, --kernel-id and kernel-name:
+  -c [ --launch-count ] arg             Limit the number of collected profile results. The count is only incremented 
+  -s [ --launch-skip ] arg (=0)         Set the number of kernel launches to skip before starting to profile. The count
+  --launch-skip-before-match arg (=0)   Set the number of kernel launches to skip before starting to profile. The count
+  --section arg                         Collect the section by providing section identifier in one of the following 
+  -o [ --export ] arg                   Set the output file for writing the profile results. If not set, a temporary 
+                                         Metrics specified with --metrics and specified section file with --section are
+  --print-kernel-base arg (=demangled)  Set the basis for kernel name output. See --kernel-name-base for options.

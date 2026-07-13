@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "exactly_one_primary_target": true,
+    "expected_profiler_metric_changes": true,
+    "explicit_correctness_gates": true,
+    "falsifiable_bottleneck_hypothesis": true,
+    "numerical_thresholds": true,
+    "performance_thresholds": true,
+    "preprocessing_accounting": true,
+    "public_api_unchanged": true,
+    "restricted_initial_shape_set": true,
+    "rollback_criteria": true,
+    "strongest_valid_baseline_comparison": true,
+    "workspace_accounting": true
+  },
+  "correctness_thresholds_relative_rmse": {
+    "O": 0.015,
+    "dK": 0.02,
+    "dQ": 0.02,
+    "dV": 0.02
+  },
+  "document": "results/phase2/design-decision.md",
+  "performance_thresholds_ms": {
+    "T16k_control_max": 41.846,
+    "T32k_end_to_end_max": 82.066,
+    "T64k_end_to_end_max": 244.702
+  },
+  "readiness": "ready for explicit Phase 3 approval with hardware-counter limitations retained",
+  "rollback": "retain original dispatch byte-for-byte; remove isolated experimental helper/call if any gate fails",
+  "selected_prototype": "A1 deterministic compact reverse-query map with unchanged KV-block-owned dK/dV math and no splitting",
+  "target": {
+    "Dqk": 192,
+    "Dv": 128,
+    "GQA": 16,
+    "Hkv": 4,
+    "Hq": 64,
+    "T": [
+      32768,
+      65536
+    ],
+    "adjacent_control_T": 16384,
+    "block_size": 64,
+    "dtype": "BF16",
+    "selection": "uniform/fixed/sorted/unique",
+    "topk": 16
+  }
+}

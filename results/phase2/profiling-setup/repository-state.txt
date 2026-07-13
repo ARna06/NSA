@@ -1,0 +1,18 @@
+$ date --iso-8601=seconds
+2026-07-11T15:27:12+05:30
+
+$ git status --short --branch
+## phase2a-profiling
+?? .vscode/
+?? fla-native-sparse-attention/
+?? phase1/
+?? results/
+
+$ git rev-parse HEAD
+4b95fabc87623e995d904502617bb6be928ec89e
+
+$ git -C fla-native-sparse-attention status --short --branch
+## main...origin/main
+
+$ git -C fla-native-sparse-attention rev-parse HEAD
+bd67af59b90afa34b25f61d2922e612d10dba3bd

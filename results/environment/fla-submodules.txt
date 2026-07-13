@@ -1,0 +1,30 @@
+$ git submodule update --init --recursive
+Submodule '3rdparty/flame' (https://github.com/fla-org/flame.git) registered for path '3rdparty/flame'
+Submodule '3rdparty/flash-linear-attention' (https://github.com/fla-org/flash-linear-attention) registered for path '3rdparty/flash-linear-attention'
+Submodule '3rdparty/torchtitan' (https://github.com/pytorch/torchtitan.git) registered for path '3rdparty/torchtitan'
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flame'...
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flash-linear-attention'...
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/torchtitan'...
+From https://github.com/fla-org/flame
+ * branch            b3c9e3004517b5b9e15a5defcda0f0e9292d7118 -> FETCH_HEAD
+Submodule path '3rdparty/flame': checked out 'b3c9e3004517b5b9e15a5defcda0f0e9292d7118'
+Submodule '3rdparty/flash-linear-attention' (https://github.com/fla-org/flash-linear-attention.git) registered for path '3rdparty/flame/3rdparty/flash-linear-attention'
+Submodule '3rdparty/lm-evaluation-harness' (https://github.com/EleutherAI/lm-evaluation-harness) registered for path '3rdparty/flame/3rdparty/lm-evaluation-harness'
+Submodule '3rdparty/torchtitan' (https://github.com/pytorch/torchtitan.git) registered for path '3rdparty/flame/3rdparty/torchtitan'
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flame/3rdparty/flash-linear-attention'...
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flame/3rdparty/lm-evaluation-harness'...
+Cloning into '/home/scdlds_abhikrana/project-files/NSA/fla-native-sparse-attention/3rdparty/flame/3rdparty/torchtitan'...
+Submodule path '3rdparty/flame/3rdparty/flash-linear-attention': checked out '71fe07f9737441551fe967125309ac9e6d973238'
+Submodule path '3rdparty/flame/3rdparty/lm-evaluation-harness': checked out 'c8489857893959bd12a53c03b61291aad38c95f4'
+Submodule path '3rdparty/flame/3rdparty/torchtitan': checked out '0da8901b1918fc21b5d43bbc693a120fc4281378'
+Submodule path '3rdparty/flash-linear-attention': checked out '7a21647cf63d8ac396947300b8777767067e6269'
+Submodule path '3rdparty/torchtitan': checked out '0da8901b1918fc21b5d43bbc693a120fc4281378'
+elapsed_seconds=37.94 exit_status=0
+
+$ git submodule status --recursive
+ b3c9e3004517b5b9e15a5defcda0f0e9292d7118 3rdparty/flame (b3c9e30)
+ 71fe07f9737441551fe967125309ac9e6d973238 3rdparty/flame/3rdparty/flash-linear-attention (v0.1.0~44)
+ c8489857893959bd12a53c03b61291aad38c95f4 3rdparty/flame/3rdparty/lm-evaluation-harness (v0.4.8-11-gc8489857)
+ 0da8901b1918fc21b5d43bbc693a120fc4281378 3rdparty/flame/3rdparty/torchtitan (v0.1.0~192)
+ 7a21647cf63d8ac396947300b8777767067e6269 3rdparty/flash-linear-attention (v0.1.0~17)
+ 0da8901b1918fc21b5d43bbc693a120fc4281378 3rdparty/torchtitan (v0.1.0~192)

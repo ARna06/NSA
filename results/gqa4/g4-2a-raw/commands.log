@@ -1,0 +1,15 @@
+Phase G4-2A commands (run from /tmp/nsa-gqa4-g4-0 unless noted)
+
+Correctness and workspace:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-2a-cache /tmp/nsa-gqa4-g4-0-venv/bin/python gqa4/run_g4_2a_correctness.py --g4-1-cases /home/scdlds_abhikrana/project-files/NSA/results/gqa4/g4-1-cases.json --output-dir /home/scdlds_abhikrana/project-files/NSA/results/gqa4
+
+Frozen GQA16 A1 matrix:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-2a-cache /tmp/nsa-gqa4-g4-0-venv/bin/python phase3/a1/run_correctness.py --output-dir /home/scdlds_abhikrana/project-files/NSA/results/gqa4/g4-2a-raw/gqa16-a1
+
+Frozen GQA16/A1/dispatcher tests:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-2a-cache /tmp/nsa-gqa4-g4-0-venv/bin/python -m pytest -q phase3/a1/test_a1.py phase3/remediation/test_remediation.py phase4/test_dispatcher.py
+
+Phase 1 support boundary:
+CUDA_VISIBLE_DEVICES=1 PYTHONPATH=fla-native-sparse-attention:. TRITON_CACHE_DIR=/tmp/nsa-gqa4-g4-2a-cache /tmp/nsa-gqa4-g4-0-venv/bin/python -m pytest -q phase1/test_expected_failures.py
+
+Physical GPU 1 was exposed as process-local cuda:0 because physical GPU 0 was occupied by an unrelated process.

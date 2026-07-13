@@ -1,0 +1,787 @@
+
+  {
+    "schemaVersion": 1,
+    "deviceProperties": [
+    {
+      "id": 0, "name": "NVIDIA H100 NVL", "totalGlobalMem": 99961274368,
+      "computeMajor": 9, "computeMinor": 0,
+      "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 2048,
+      "regsPerBlock": 65536, "warpSize": 32,
+      "sharedMemPerBlock": 49152, "numSms": 132
+    , "regsPerMultiprocessor": 65536, "sharedMemPerBlockOptin": 232448, "sharedMemPerMultiprocessor": 233472
+    }
+    ],
+      "trace_id": "123C74F7D0834AC690EB60E18AC4024F",
+      "cuda_driver_version": 12080,
+      "cupti_version": 26,
+      "profile_memory": 1,
+      "record_shapes": 1,
+      "cuda_runtime_version": 12080,
+  "displayTimeUnit": "ms",
+  "baseTimeNanoseconds": 1782967788000000000,
+  "traceEvents": [
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::select", "pid": 407495, "tid": 407495,
+    "ts": 829704223498.203, "dur": 10.303,
+    "args": {
+      "External id": 1025,"Record function id": 0, "Sequence number": 0, "Input Dims": [[1, 8192, 64, 128], [], []], "Input Strides": [[67108864, 8192, 128, 1], [], []], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Concrete Inputs": ["", "3", "0"], "Ev Idx": 0, "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 407495, "tid": 407495,
+    "ts": 829704223504.454, "dur": 1.734,
+    "args": {
+      "External id": 1026,"Record function id": 0, "Concrete Inputs": ["", "[1, 8192, 64]", "[67108864, 8192, 128]", "0"], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", "Scalar"], "Input Strides": [[67108864, 8192, 128, 1], [], [], []], "Ev Idx": 1, "Input Dims": [[1, 8192, 64, 128], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 407495, "tid": 407495,
+    "ts": 829704223514.350, "dur": 20.140,
+    "args": {
+      "External id": 1027,"Record function id": 0, "Concrete Inputs": ["", "6", "", "", "False", ""], "Input type": ["c10::BFloat16", "Scalar", "", "", "Scalar", ""], "Input Strides": [[67108864, 8192, 128], [], [], [], [], []], "Ev Idx": 2, "Input Dims": [[1, 8192, 64], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 407495, "tid": 407495,
+    "ts": 829704223516.578, "dur": 17.444,
+    "args": {
+      "External id": 1028,"Record function id": 0, "Concrete Inputs": ["[1, 8192, 64]", "[524288, 64, 1]", "6", "0", "", "False"], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", "Scalar"], "Input Strides": [[], [], [], [], [], []], "Ev Idx": 3, "Input Dims": [[], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 407495, "tid": 407495,
+    "ts": 829704224497.969, "dur": 7.402,
+    "args": {
+      "External id": 1029,"Record function id": 0, "Concrete Inputs": ["[1, 1, 8192, 64, 192]", "15", "", "", "False", ""], "Input type": ["ScalarList", "Scalar", "", "", "Scalar", ""], "Input Strides": [[], [], [], [], [], []], "Ev Idx": 4, "Input Dims": [[], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::sum", "pid": 407495, "tid": 407495,
+    "ts": 829704224588.549, "dur": 26.597,
+    "args": {
+      "External id": 1030,"Record function id": 0, "Sequence number": 0, "Input Dims": [[1, 1, 8192, 64, 192], [], [], []], "Input Strides": [[100663296, 100663296, 12288, 192, 1], [], [], []], "Input type": ["c10::BFloat16", "ScalarList", "Scalar", ""], "Concrete Inputs": ["", "[0]", "False", ""], "Ev Idx": 5, "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 407495, "tid": 407495,
+    "ts": 829704224596.934, "dur": 1.475,
+    "args": {
+      "External id": 1031,"Record function id": 0, "Concrete Inputs": ["", "[1, 1, 8192, 64, 192]", "[0, 100663296, 12288, 192, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Strides": [[100663296, 12288, 192, 1], [], [], []], "Ev Idx": 6, "Input Dims": [[1, 8192, 64, 192], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::zeros", "pid": 407495, "tid": 407495,
+    "ts": 829704224631.137, "dur": 15.741,
+    "args": {
+      "External id": 1032,"Record function id": 0, "Concrete Inputs": ["[1, 8192, 4, 128]", "11", "", "", "False"], "Input type": ["ScalarList", "Scalar", "", "", "Scalar"], "Input Strides": [[], [], [], [], []], "Ev Idx": 7, "Input Dims": [[], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 407495, "tid": 407495,
+    "ts": 829704224632.782, "dur": 2.653,
+    "args": {
+      "External id": 1033,"Record function id": 0, "Concrete Inputs": ["[1, 8192, 4, 128]", "11", "", "", "False", ""], "Input type": ["ScalarList", "Scalar", "", "", "Scalar", ""], "Input Strides": [[], [], [], [], [], []], "Ev Idx": 8, "Input Dims": [[], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::zero_", "pid": 407495, "tid": 407495,
+    "ts": 829704224636.524, "dur": 10.097,
+    "args": {
+      "External id": 1034,"Record function id": 0, "Concrete Inputs": [""], "Input type": ["bool"], "Input Strides": [[4194304, 512, 128, 1]], "Ev Idx": 9, "Input Dims": [[1, 8192, 4, 128]]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::fill_", "pid": 407495, "tid": 407495,
+    "ts": 829704224638.211, "dur": 7.876,
+    "args": {
+      "External id": 1035,"Record function id": 0, "Concrete Inputs": ["", "0"], "Input type": ["bool", "Scalar"], "Input Strides": [[4194304, 512, 128, 1], []], "Ev Idx": 10, "Input Dims": [[1, 8192, 4, 128], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 407495, "tid": 407495,
+    "ts": 829704224677.664, "dur": 2.748,
+    "args": {
+      "External id": 1036,"Record function id": 0, "Concrete Inputs": ["[1, 1, 8192, 4, 192]", "15", "", "", "False", ""], "Input type": ["ScalarList", "Scalar", "", "", "Scalar", ""], "Input Strides": [[], [], [], [], [], []], "Ev Idx": 11, "Input Dims": [[], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 407495, "tid": 407495,
+    "ts": 829704224687.204, "dur": 2.196,
+    "args": {
+      "External id": 1037,"Record function id": 0, "Concrete Inputs": ["[1, 8192, 4, 128]", "15", "", "", "False", ""], "Input type": ["ScalarList", "Scalar", "", "", "Scalar", ""], "Input Strides": [[], [], [], [], [], []], "Ev Idx": 12, "Input Dims": [[], [], [], [], [], []]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::sum", "pid": 407495, "tid": 407495,
+    "ts": 829704224741.624, "dur": 12.969,
+    "args": {
+      "External id": 1038,"Record function id": 0, "Sequence number": 0, "Input Dims": [[1, 1, 8192, 4, 192], [], [], []], "Input Strides": [[6291456, 6291456, 768, 192, 1], [], [], []], "Input type": ["c10::BFloat16", "ScalarList", "Scalar", ""], "Concrete Inputs": ["", "[0]", "False", ""], "Ev Idx": 13, "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 407495, "tid": 407495,
+    "ts": 829704224746.234, "dur": 0.623,
+    "args": {
+      "External id": 1039,"Record function id": 0, "Concrete Inputs": ["", "[1, 1, 8192, 4, 192]", "[0, 6291456, 768, 192, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Strides": [[6291456, 768, 192, 1], [], [], []], "Ev Idx": 14, "Input Dims": [[1, 8192, 4, 192], [], [], []]
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704223520.600,
+    "args": {
+      "Total Allocated": 499384320, "finished": false, "Ev Idx": 15, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060359917568, "Bytes": 2097152
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224502.986,
+    "args": {
+      "Total Allocated": 700710912, "finished": false, "Ev Idx": 16, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060158590976, "Bytes": 201326592
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224593.086,
+    "args": {
+      "Total Allocated": 902037504, "finished": false, "Ev Idx": 17, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060510912512, "Bytes": 201326592
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224617.626,
+    "args": {
+      "Total Allocated": 700710912, "finished": false, "Ev Idx": 18, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060158590976, "Bytes": -201326592
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224634.400,
+    "args": {
+      "Total Allocated": 704905216, "finished": false, "Ev Idx": 19, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060125036544, "Bytes": 4194304
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224679.363,
+    "args": {
+      "Total Allocated": 717488128, "finished": false, "Ev Idx": 20, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060871622656, "Bytes": 12582912
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224688.507,
+    "args": {
+      "Total Allocated": 725876736, "finished": false, "Ev Idx": 21, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140059793686528, "Bytes": 8388608
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224743.894,
+    "args": {
+      "Total Allocated": 738459648, "finished": false, "Ev Idx": 22, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140059990818816, "Bytes": 12582912
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224755.824,
+    "args": {
+      "Total Allocated": 725876736, "finished": false, "Ev Idx": 23, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060871622656, "Bytes": -12582912
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224757.094,
+    "args": {
+      "Total Allocated": 723779584, "finished": false, "Ev Idx": 24, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060359917568, "Bytes": -2097152
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704224757.877,
+    "args": {
+      "Total Allocated": 719585280, "finished": false, "Ev Idx": 25, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060125036544, "Bytes": -4194304
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704258415.501,
+    "args": {
+      "Total Allocated": 711196672, "finished": false, "Ev Idx": 26, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140059793686528, "Bytes": -8388608
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704258415.971,
+    "args": {
+      "Total Allocated": 698613760, "finished": false, "Ev Idx": 27, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140059990818816, "Bytes": -12582912
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 407495, "tid": 407495,
+    "ts": 829704258416.325,
+    "args": {
+      "Total Allocated": 497287168, "finished": false, "Ev Idx": 28, "Total Reserved": 1216348160, "Device Type": 1, "Device Id": 0, "Addr": 140060510912512, "Bytes": -201326592
+    }
+  },
+  {
+    "ph": "X", "cat": "overhead", "name": "Activity Buffer Request", "pid": -1, "tid": 0,
+    "ts": 829704223564.900, "dur": 895.037
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "parallel_nsa_bwd_kernel_preprocess", "pid": 0, "tid": 7,
+    "ts": 829704224481.862, "dur": 349.151,
+    "args": {
+            "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3640,      "registers per thread": 16,      "shared memory": 16,      "blocks per SM": 3971.878906,      "warps per SM": 15887.515625,      "grid": [524288, 1, 1],      "block": [128, 1, 1],      "est. achieved occupancy %": 100
+    }
+  },
+  {
+    "ph": "f", "id": 3640, "pid": 0, "tid": 7, "ts": 829704224481.862,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_driver", "name": "cuLaunchKernelEx", "pid": 407495, "tid": 407495,
+    "ts": 829704224465.550, "dur": 15.554,
+    "args": {
+            "cbid": 652, "correlation": 3640
+    }
+  },
+  {
+    "ph": "s", "id": 3640, "pid": 407495, "tid": 407495, "ts": 829704224465.550,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "parallel_nsa_bwd_kernel_dq", "pid": 0, "tid": 7,
+    "ts": 829704224832.165, "dur": 6607.347,
+    "args": {
+            "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3659,      "registers per thread": 242,      "shared memory": 61440,      "blocks per SM": 248.242432,      "warps per SM": 992.969727,      "grid": [8192, 1, 4],      "block": [128, 1, 1],      "est. achieved occupancy %": 0
+    }
+  },
+  {
+    "ph": "f", "id": 3659, "pid": 0, "tid": 7, "ts": 829704224832.165,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_driver", "name": "cuLaunchKernelEx", "pid": 407495, "tid": 407495,
+    "ts": 829704224573.312, "dur": 7.118,
+    "args": {
+            "cbid": 652, "correlation": 3659
+    }
+  },
+  {
+    "ph": "s", "id": 3659, "pid": 407495, "tid": 407495, "ts": 829704224573.312,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<c10::BFloat16, at::native::func_wrapper_t<c10::BFloat16, at::native::sum_functor<c10::BFloat16, float, c10::BFloat16>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, c10::BFloat16, 4, 8> >(at::native::ReduceOp<c10::BFloat16, at::native::func_wrapper_t<c10::BFloat16, at::native::sum_functor<c10::BFloat16, float, c10::BFloat16>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, c10::BFloat16, 4, 8>)", "pid": 0, "tid": 7,
+    "ts": 829704231440.664, "dur": 330.176,
+    "args": {
+      "External id": 1030,      "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3669,      "registers per thread": 54,      "shared memory": 16,      "blocks per SM": 1489.454590,      "warps per SM": 5957.818359,      "grid": [196608, 1, 1],      "block": [128, 1, 1],      "est. achieved occupancy %": 56
+    }
+  },
+  {
+    "ph": "f", "id": 3669, "pid": 0, "tid": 7, "ts": 829704231440.664,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 407495, "tid": 407495,
+    "ts": 829704224607.064, "dur": 5.987,
+    "args": {
+      "External id": 1030,      "cbid": 211, "correlation": 3669
+    }
+  },
+  {
+    "ph": "s", "id": 3669, "pid": 407495, "tid": 407495, "ts": 829704224607.064,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)", "pid": 0, "tid": 7,
+    "ts": 829704231772.087, "dur": 3.137,
+    "args": {
+      "External id": 1035,      "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3683,      "registers per thread": 16,      "shared memory": 0,      "blocks per SM": 15.515152,      "warps per SM": 62.060608,      "grid": [2048, 1, 1],      "block": [128, 1, 1],      "est. achieved occupancy %": 97
+    }
+  },
+  {
+    "ph": "f", "id": 3683, "pid": 0, "tid": 7, "ts": 829704231772.087,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 407495, "tid": 407495,
+    "ts": 829704224641.252, "dur": 3.863,
+    "args": {
+      "External id": 1035,      "cbid": 211, "correlation": 3683
+    }
+  },
+  {
+    "ph": "s", "id": 3683, "pid": 407495, "tid": 407495, "ts": 829704224641.252,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "parallel_nsa_kernel_mask", "pid": 0, "tid": 7,
+    "ts": 829704231776.312, "dur": 348.351,
+    "args": {
+            "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3694,      "registers per thread": 16,      "shared memory": 0,      "blocks per SM": 3971.878906,      "warps per SM": 15887.515625,      "grid": [8192, 1, 64],      "block": [128, 1, 1],      "est. achieved occupancy %": 100
+    }
+  },
+  {
+    "ph": "f", "id": 3694, "pid": 0, "tid": 7, "ts": 829704231776.312,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_driver", "name": "cuLaunchKernelEx", "pid": 407495, "tid": 407495,
+    "ts": 829704224668.841, "dur": 3.113,
+    "args": {
+            "cbid": 652, "correlation": 3694
+    }
+  },
+  {
+    "ph": "s", "id": 3694, "pid": 407495, "tid": 407495, "ts": 829704224668.841,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "parallel_nsa_bwd_kernel_dkv", "pid": 0, "tid": 7,
+    "ts": 829704232125.847, "dur": 26258.797,
+    "args": {
+            "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3720,      "registers per thread": 255,      "shared memory": 61440,      "blocks per SM": 3.878788,      "warps per SM": 15.515152,      "grid": [1, 128, 4],      "block": [128, 1, 1],      "est. achieved occupancy %": 0
+    }
+  },
+  {
+    "ph": "f", "id": 3720, "pid": 0, "tid": 7, "ts": 829704232125.847,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_driver", "name": "cuLaunchKernelEx", "pid": 407495, "tid": 407495,
+    "ts": 829704224732.198, "dur": 3.747,
+    "args": {
+            "cbid": 652, "correlation": 3720
+    }
+  },
+  {
+    "ph": "s", "id": 3720, "pid": 407495, "tid": 407495, "ts": 829704224732.198,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<c10::BFloat16, at::native::func_wrapper_t<c10::BFloat16, at::native::sum_functor<c10::BFloat16, float, c10::BFloat16>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, c10::BFloat16, 4, 8> >(at::native::ReduceOp<c10::BFloat16, at::native::func_wrapper_t<c10::BFloat16, at::native::sum_functor<c10::BFloat16, float, c10::BFloat16>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, c10::BFloat16, 4, 8>)", "pid": 0, "tid": 7,
+    "ts": 829704258385.924, "dur": 23.712,
+    "args": {
+      "External id": 1038,      "queued": 0, "device": 0, "context": 1,      "stream": 7, "correlation": 3730,      "registers per thread": 54,      "shared memory": 16,      "blocks per SM": 93.090912,      "warps per SM": 372.363647,      "grid": [12288, 1, 1],      "block": [128, 1, 1],      "est. achieved occupancy %": 56
+    }
+  },
+  {
+    "ph": "f", "id": 3730, "pid": 0, "tid": 7, "ts": 829704258385.924,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 407495, "tid": 407495,
+    "ts": 829704224749.948, "dur": 3.577,
+    "args": {
+      "External id": 1038,      "cbid": 211, "correlation": 3730
+    }
+  },
+  {
+    "ph": "s", "id": 3730, "pid": 407495, "tid": 407495, "ts": 829704224749.948,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaDeviceSynchronize", "pid": 407495, "tid": 407495,
+    "ts": 829704224771.813, "dur": 33641.298,
+    "args": {
+            "cbid": 165, "correlation": 3736
+    }
+  },
+  {
+    "ph": "s", "id": 3736, "pid": 407495, "tid": 407495, "ts": 829704224771.813,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaDeviceSynchronize", "pid": 407495, "tid": 407495,
+    "ts": 829704258426.750, "dur": 2.101,
+    "args": {
+            "cbid": 165, "correlation": 3740
+    }
+  },
+  {
+    "ph": "s", "id": 3740, "pid": 407495, "tid": 407495, "ts": 829704258426.750,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 0,
+    "args": {
+      "labels": "CPU"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 0,
+    "args": {
+      "sort_index": 407495
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 0, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 0, "tid": 0,
+    "args": {
+      "labels": "GPU 0"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 0, "tid": 0,
+    "args": {
+      "sort_index": 5000000
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 1, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 1, "tid": 0,
+    "args": {
+      "labels": "GPU 1"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 1, "tid": 0,
+    "args": {
+      "sort_index": 5000001
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 2, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 2, "tid": 0,
+    "args": {
+      "labels": "GPU 2"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 2, "tid": 0,
+    "args": {
+      "sort_index": 5000002
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 3, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 3, "tid": 0,
+    "args": {
+      "labels": "GPU 3"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 3, "tid": 0,
+    "args": {
+      "sort_index": 5000003
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 4, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 4, "tid": 0,
+    "args": {
+      "labels": "GPU 4"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 4, "tid": 0,
+    "args": {
+      "sort_index": 5000004
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 5, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 5, "tid": 0,
+    "args": {
+      "labels": "GPU 5"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 5, "tid": 0,
+    "args": {
+      "sort_index": 5000005
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 6, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 6, "tid": 0,
+    "args": {
+      "labels": "GPU 6"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 6, "tid": 0,
+    "args": {
+      "sort_index": 5000006
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 7, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 7, "tid": 0,
+    "args": {
+      "labels": "GPU 7"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 7, "tid": 0,
+    "args": {
+      "sort_index": 5000007
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 8, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 8, "tid": 0,
+    "args": {
+      "labels": "GPU 8"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 8, "tid": 0,
+    "args": {
+      "sort_index": 5000008
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 9, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 9, "tid": 0,
+    "args": {
+      "labels": "GPU 9"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 9, "tid": 0,
+    "args": {
+      "sort_index": 5000009
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 10, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 10, "tid": 0,
+    "args": {
+      "labels": "GPU 10"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 10, "tid": 0,
+    "args": {
+      "sort_index": 5000010
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 11, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 11, "tid": 0,
+    "args": {
+      "labels": "GPU 11"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 11, "tid": 0,
+    "args": {
+      "sort_index": 5000011
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 12, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 12, "tid": 0,
+    "args": {
+      "labels": "GPU 12"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 12, "tid": 0,
+    "args": {
+      "sort_index": 5000012
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 13, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 13, "tid": 0,
+    "args": {
+      "labels": "GPU 13"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 13, "tid": 0,
+    "args": {
+      "sort_index": 5000013
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 14, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 14, "tid": 0,
+    "args": {
+      "labels": "GPU 14"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 14, "tid": 0,
+    "args": {
+      "sort_index": 5000014
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 829704223436.024, "pid": 15, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 829704223436.024, "pid": 15, "tid": 0,
+    "args": {
+      "labels": "GPU 15"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 15, "tid": 0,
+    "args": {
+      "sort_index": 5000015
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 829704223436.024, "pid": 0, "tid": 7,
+    "args": {
+      "name": "stream 7 "
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 0, "tid": 7,
+    "args": {
+      "sort_index": 7
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 407495,
+    "args": {
+      "name": "thread 407495 (python)"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 407495,
+    "args": {
+      "sort_index": 407495
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 407495,
+    "args": {
+      "name": "thread 407495 (python)"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 829704223436.024, "pid": 407495, "tid": 407495,
+    "args": {
+      "sort_index": 407495
+    }
+  },
+  {
+    "ph": "X", "cat": "Trace", "ts": 829704223407.320, "dur": 35026.534,
+    "pid": "Spans", "tid": "PyTorch Profiler",
+    "name": "PyTorch Profiler (0)",
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 829704223407.320,
+    "pid": "Spans", "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "name": "Iteration Start: PyTorch Profiler", "ph": "i", "s": "g",
+    "pid": "Traces", "tid": "Trace PyTorch Profiler", "ts": 829704223407.320
+  },
+  {
+    "name": "Record Window End", "ph": "i", "s": "g",
+    "pid": "", "tid": "", "ts": 829704258566.429
+  }
+  ],
+  "traceName": "results/phase3/remediation/counter-free-profile/traces/pytorch/t8k-sink_heavy-baseline.json"
+}

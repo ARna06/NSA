@@ -1,0 +1,3 @@
+$ CUDA_VISIBLE_DEVICES=0 conda run -n research python -m phase2.run_reproduction
+{"cases": 4, "all_within_10_percent": true}
+elapsed_seconds=72.17 exit_status=0

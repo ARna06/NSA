@@ -1,0 +1,2 @@
+No G4-2A correctness, A1 regression, or pytest process remained.
+The process scan matched only its own inspection shell (PID 786395), which had exited before this record was finalized.
